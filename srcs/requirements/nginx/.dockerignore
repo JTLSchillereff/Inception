@@ -1,0 +1,9 @@
+.env
+.env.*
+secrets
+*.key
+*.pem
+*.log
+.git
+.gitkeep
+**/.gitkeep

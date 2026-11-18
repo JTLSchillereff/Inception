@@ -1,0 +1,129 @@
+# Decision log
+
+Record the date, chosen behavior, reason, evidence, and practical consequences. A proposal is not an accepted or verified implementation.
+
+## Established by the subject
+
+- Source: supplied Inception subject v5.4.
+- Required environment: a VM running a Compose-managed stack.
+- Mandatory services: NGINX, WordPress + PHP-FPM, MariaDB, each built locally and isolated in its own container.
+- Entry point: HTTPS on NGINX port 443 only, with TLS 1.2 and/or 1.3.
+- Persistent storage: two named volumes, with data under `/home/<login>/data`.
+
+## Workspace preparation — 2026-11-09
+
+**Chosen:** keep the original subject and assets in place, implementation under `srcs/`, required guides at the root, and supporting notes under `docs/`. Keep actual secrets and runtime artifacts ignored. Complete the mandatory stack before bonuses.
+
+**Reason:** preserve traceability to the supplied subject and keep the submission structure recognizable while accumulating useful learning material.
+
+**Observed limitation:** Docker is not available on PATH in this editor environment. `git status` reports that this directory is not a Git repository; `.git` is a mounted read-only directory without usable metadata. No attempt was made to replace it. These observations apply to initialization and should be rechecked when the environment changes.
+
+## Learner identity and VM setup — 2026-11-10
+
+**Accepted:** the learner explicitly confirmed the 42 login `jleal`. Use `jleal.42.fr` for the website and `/home/jleal/data` for persistent data on the VM. README attribution and the nonconfidential environment example now use this identity.
+
+**Environment:** VirtualBox on Windows for home development; VirtualBox on Ubuntu at 42. The learner reports successful SSH access to the `inception` VM and supplied output identifying Debian 12 Bookworm, user `jleal`, and SSH state `active`. These are learner-reported results, not checks executed by the assistant. See [evaluation evidence](EVALUATION.md).
+
+**Docker setup evidence:** the learner subsequently supplied Docker Client and Server version `29.9.3` (`linux/amd64`), containerd `v2.4.2`, Compose `v5.7.0`, and Docker service state `active`. Engine installation and daemon connectivity are verified from that supplied output; no application has been built or run.
+
+**Pending:** confirmation of the actual NAT/SSH forwarding rule, website networking, and transfer validation on a 42 machine. Container base selection is separate from the guest OS selection.
+
+## Source transfer and container base — 2026-11-10
+
+**Source transfer verified from learner-provided output:** Windows PowerShell `scp -P 2222` copied the 360 KB source archive successfully. The learner reconnected to the VM, extracted it into `/home/jleal/Inception`, and listed the expected root documents and source/reference directories. The initial archive omits Git metadata; it is a source copy, and a proper submission checkout is still pending. See [evaluation evidence](EVALUATION.md).
+
+**Chosen base:** use `debian:12-slim` for all three custom service Dockerfiles. Official sources checked on 2026-11-10: [Debian releases](https://www.debian.org/releases/) identifies Debian 13 Trixie as stable and Debian 12 Bookworm as oldstable; the [official Debian image listing](https://hub.docker.com/_/debian) includes `12-slim` among the Bookworm slim tags. Thus Debian 12 is the penultimate stable major release at this check.
+
+**Reason and consequences:** one distribution reduces packaging and configuration differences among services. The numeric release tag stays on Debian 12 instead of following the stable alias; security rebuilds can update the image behind the tag. The learner successfully pulled `debian:12-slim` with digest `sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc`. The base is a minimal container filesystem, separate from the Debian guest installer. Package installation and all custom image builds still require validation inside the VM. Recheck the release requirement if implementation is delayed across a Debian stable release.
+
+## MariaDB source and incremental orchestration — 2026-11-10
+
+**Status: MariaDB build, startup, SQL, volume location, automatic crash recovery, and crash-probe retention verified from learner-provided VM output.** This service was first implemented alone in `srcs/docker-compose.yml`, driven by the root Makefile; source now also includes WordPress/PHP-FPM. Separate stop/start and recreation probe outputs have not been supplied. NGINX is pending, and no host ports are published yet.
+
+**Build and execution:** custom `mariadb:inception` image from `debian:12-slim`, installing Debian's `mariadb-server` and `mariadb-client` packages. `pull_policy: build` ensures the application image is locally built. The entrypoint hands over using `exec mariadbd`; the daemon runs in the foreground as the `mysql` OS user. Compose defines the `inception` bridge network and `unless-stopped` restart policy. The ordinary local volume `inception_mariadb_data` mounts at `/var/lib/mysql`.
+
+**Initialization:** only an empty data directory is initialized with `mariadb-install-db --skip-test-db`. A network-disabled temporary server is probed at most 30 times, each probe limited to two seconds. SQL creates the WordPress database and its dedicated SQL user, grants database-scoped permissions, and sets the local root password while preserving Unix-socket root authentication. After orderly temporary-server shutdown, an initialization marker is written. Future starts preserve the existing data. An existing nonempty directory without the marker fails for investigation rather than being reset. An interrupted first initialization can require manual recovery; no automatic deletion is implemented.
+
+**Secrets and checks:** ignored host password files contain 64 hex characters generated by `make secrets`; only filenames are logged. Compose grants file access to MariaDB. The entrypoint reads files itself and never exports passwords. Hex validation and constrained database/user names keep SQL interpolation explicit. The health check performs `SELECT 1` over TCP as the application SQL user, using a temporary mode-0600 client file under `/run/mysqld` rather than password arguments/environment variables. That authenticated check and recovery after a crash passed; dedicated stop/start/recreation outputs remain unreported.
+
+**Sources checked:** [Debian Bookworm MariaDB package](https://packages.debian.org/bookworm/mariadb-server), [MariaDB initialization](https://mariadb.com/docs/server/clients-and-utilities/deployment-tools/mariadb-install-db), [MariaDB authentication](https://mariadb.com/docs/server/security/user-account-management/authentication-from-mariadb-10-4), and [Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/). WordPress website accounts are separate from these SQL accounts and are still pending.
+
+## WordPress/PHP-FPM stage — 2026-11-10
+
+**Status: source implemented; PHP lint, image build, and runtime checks pending in the VM.** Add custom image `wordpress:inception` from `debian:12-slim`, installing Debian's PHP 8.2 FPM/CLI and required extensions. Pin WordPress source to 7.1.4 and WP-CLI to 2.12.0. Official sources checked on this date: [WordPress releases](https://wordpress.org/download/releases/), [WP-CLI release](https://github.com/wp-cli/wp-cli/releases/tag/v2.12.0), [Debian PHP-FPM](https://packages.debian.org/bookworm/php8.2-fpm), and [WordPress/PHP compatibility](https://make.wordpress.org/hosting/handbook/server-environment/). The build performs PHP lint and FPM configuration validation; none has run in this editor because PHP and Docker are absent.
+
+**Runtime:** PHP-FPM runs in the foreground on internal port 9000 with `www-data` workers; no web server is installed in its container. Compose waits for MariaDB health and mounts ordinary named volume `inception_wordpress_data` at `/var/www/html`. There are still no published ports; NGINX/TLS is the next stage. `clear_env=no` preserves explicitly supplied public service settings for PHP; no password values are environment variables.
+
+**Initialization:** seed an empty website volume from the source downloaded into the image, create a password-free configuration file and persistent random authentication salts, then wait at most 30 bounded probes for database access. WP-CLI installs the HTTPS-configured site and creates the two example website accounts, `site_owner` as administrator and `site_reader` as subscriber. Reject administrator names containing `admin` in any case. Website passwords arrive via WP-CLI stdin prompts, per the [official installation example](https://developer.wordpress.org/cli/commands/core/install/). A completion marker prevents repeated user creation or password resets; existing content/configuration/salts are retained. Core source updates in a new image do not automatically replace persisted website files. Automatic core updates are disabled for explicit version control in this learning stack; updates require a deliberate maintenance operation.
+
+**Worker secret access:** host files stay mode 0600. The root entrypoint reads and validates the Compose secrets and copies only the DB secret to `/run/wordpress/db_password`, mode 0400 owned by `www-data`, on a tmpfs mount. PHP reads that file at runtime. WordPress never receives the database-root secret. Website administrator and subscriber secrets remain root-readable bootstrap inputs.
+
+**Readiness:** a FastCGI request executes an out-of-webroot health script through the real PHP-FPM worker, loads WordPress, verifies installation and an actual database query, and returns a fixed marker. `make wp-check` runs it directly; `make wp-users` lists usernames/roles only. CLI helpers run as `www-data`. Browser access, actual accounts/roles, repeated startup, uploads, and website-volume persistence remain unverified.
+
+## NGINX and local TLS — 2026-11-10
+
+**Status: source prepared; VM build, NGINX configuration test, startup, HTTPS, protocol, and browser checks pending.** Build custom `nginx:inception` from `debian:12-slim` using Debian's NGINX package. Run its entrypoint with `exec nginx -g 'daemon off;'`. The entrypoint substitutes only `DOMAIN_NAME` into the server template, preserving NGINX variables, and executes `nginx -t` after TLS secrets are mounted. Compose publishes only `443:443`; NGINX shares website storage read-only and receives only TLS files. Password secrets stay with their intended services.
+
+**HTTPS and application routing:** a single server listens on 443 and permits only TLS 1.2 and TLS 1.3. Static files are served from `/var/www/html`; PHP files are forwarded to `wordpress:9000` through FastCGI with the HTTPS context. Requests for hidden/configuration/salt files and uploaded PHP-like files are denied. Docker's embedded DNS resolver and a variable FastCGI destination allow re-resolution after the WordPress container changes IP. No HTTP port 80 or extra application port is published.
+
+**Certificate choice:** `make tls` generates a one-year self-signed RSA certificate and unencrypted mode-0600 private key in ignored host files. The DNS SAN matches `DOMAIN_NAME`, which the helpers read as a literal hostname from `.env` without executing it as shell. Existing valid pairs are retained; expiry, hostname/trust, and matching public keys are checked before reuse. The certificate is local, so browsers initially report an untrusted issuer. No public CA or DNS ownership is required for this local setup. The NGINX and host HTTPS checks trust this certificate explicitly and verify the name instead of using an insecure client flag.
+
+**Home access:** Windows VirtualBox NAT will forward Windows loopback 443 to VM 443, and Windows hosts mapping will associate `jleal.42.fr` with `127.0.0.1`. Existing SSH forwarding remains separate VM management. These HTTPS steps have not been verified yet. At 42, use a reachable guest address (for example via a host-only adapter alongside NAT) and map the domain to it. That Linux access method needs verification: forwarding host port 443 from an unprivileged VirtualBox process on Linux is restricted. Do not assume the Windows forwarding rule transfers unchanged.
+
+**Sources checked on 2026-11-10:** [Debian NGINX package](https://packages.debian.org/bookworm/nginx), [NGINX TLS](https://nginx.org/en/docs/http/ngx_http_ssl_module.html), [NGINX FastCGI](https://nginx.org/en/docs/http/ngx_http_fastcgi_module.html), [Docker DNS](https://docs.docker.com/engine/network/#dns-services), [OpenSSL certificate requests](https://docs.openssl.org/3.0/man1/openssl-req/), and [VirtualBox networking](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html).
+
+## Named-volume storage approach — 2026-11-10
+
+**Status: daemon data root and first named-volume location verified from learner-provided output.** Docker uses `/home/jleal/data/docker`; the MariaDB volume uses local-driver mountpoint `/home/jleal/data/docker/volumes/inception_mariadb_data/_data` with options `null`. Website storage and persistence tests remain pending. The example is [srcs/docker-daemon.json.example](../srcs/docker-daemon.json.example); setup steps are in [DEV_DOC.md](../DEV_DOC.md#named-volume-storage-setup-on-the-fresh-vm).
+
+**Reason:** this places named-volume backing directories beneath the subject's required `/home/jleal/data` path without selecting bind-backed local volumes. This is our interpretation of the supplied subject's wording; actual paths and volume options must be demonstrated during validation.
+
+**Consequences:** this is a daemon-wide setting for the dedicated VM, applied before project images, containers, or volumes are created. Changing it does not migrate existing Docker objects; an already-used VM requires a separate migration plan. With the containerd image store used by fresh Docker 29+ installations, images and container snapshots can remain in `/var/lib/containerd`; the named-volume storage follows Docker's `data-root`. There is no need to relocate containerd for the subject's two volume paths. See [Docker daemon storage documentation](https://docs.docker.com/engine/daemon/), checked on 2026-11-10.
+
+**Verification:** restart, active state, and `DockerRootDir` checks succeeded in learner-provided output. Separate `dockerd --validate` output has not been supplied. Inspect both Compose-created volumes later for actual mountpoints under that root and absence of bind options. Application persistence remains a separate runtime check.
+
+## NGINX validation update — 2026-11-13
+
+**Verified from learner-provided VM output:** TLS generation and helper validation, quiet Compose validation, all three custom image builds, three healthy containers, only NGINX port 443 published, and certificate-verified HTTPS homepage status 200. This supersedes the pending NGINX build/startup and basic HTTPS status recorded in the 2026-11-10 entries. Existing MariaDB and WordPress containers were retained; this is not a recreation/persistence check. Windows forwarding/resolution, browser login, explicit TLS protocol tests, and full-stack persistence/recovery remain pending. See [evaluation evidence](EVALUATION.md).
+
+## Windows access validation update — 2026-11-13
+
+Windows system resolution to `127.0.0.1`, HTTPS forwarding with a 200 response, and browser homepage/admin dashboard access are now learner-confirmed. This supersedes the pending Windows access status above. The Windows curl diagnostic used `-k`; the exact browser certificate exception/trust action was not supplied. Explicit TLS version enforcement, content uploads, full-stack lifecycle checks, and Ubuntu/42 access remain pending.
+
+## TLS enforcement validation update — 2026-11-13
+
+Supplied VM output confirms both NGINX and PHP-FPM configuration tests succeeded. OpenSSL 3.0.22 negotiated TLS 1.2 and TLS 1.3 with certificate/hostname verification OK; TLS 1.0 and TLS 1.1 received server protocol-version alerts (70). The legacy probes lowered only their client security level to permit attempting those protocols. This supersedes the pending explicit TLS enforcement status above. Content creation/uploads and full-stack lifecycle checks remain pending.
+
+## Persistence validation update — 2026-11-18
+
+**Verified from learner-provided VM output and browser report:** stop/start and forced recreation of all three containers recovered health, authenticated SQL/FastCGI, and certificate-verified HTTPS. Account IDs/roles, authentication-salt fingerprint, and original upload/thumbnail fingerprints matched before and after recreation; the test post and image loaded afterward. Both named volumes were retained. This supersedes the earlier pending persistence/recreation status. No new storage design was introduced. NGINX/WordPress automatic crash recovery, runtime inspection, and submission checks remain pending; see [evaluation evidence](EVALUATION.md).
+
+## Open decisions
+
+| Decision | What must be established |
+| --- | --- |
+| VM | Debian 12, Docker 29.9.3, and Compose v5.7.0 reported; verify networking mode, reachable IP, and how the browser resolves the domain. |
+| Base image validation | `debian:12-slim` selected with dated official release/tag evidence; verify VM pull, digest, package names, and custom builds. |
+| Named-volume backing | Docker data root is active under `/home/jleal/data/docker`; create and inspect the two ordinary named volumes, then verify persistence. |
+| Secrets | Exact local filenames, Compose secret names, service access, and how custom entrypoints read them. |
+| TLS | Generation/provisioning, certificate subject alternative name, key storage, renewal/recreation, and browser trust instructions. |
+| Readiness and recovery | Health checks, bounded bootstrap waits, restart policy, and evidence of crash recovery. |
+| Make targets | Final names and behavior, including preservation of data during normal shutdown. |
+
+### Storage interpretation to resolve before coding
+
+The subject explicitly requires Docker named volumes, forbids bind mounts for the two persistent stores, and requires their data under a chosen host directory. Docker's default named-volume location does not establish that last condition.
+
+A named volume using local-driver options `type: none`, `o: bind`, and `device: /home/...` still uses a bind operation beneath the volume abstraction. Do not silently assume that satisfies this wording. A Docker daemon data-root change affects the whole VM and is also a significant design choice. Investigate the available approach against the supplied subject and local evaluation guidance, record the rationale, and inspect actual volume type/options and host data location when verifying it.
+
+## Entry template
+
+```text
+Date:
+Decision:
+Status: proposed / accepted / verified / superseded
+Reason:
+Alternatives and consequences:
+Source or relevant subject section:
+Validation evidence:
+```

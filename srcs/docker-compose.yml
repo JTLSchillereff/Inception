@@ -1,0 +1,119 @@
+# Mandatory services. Full-stack runtime checks are still pending in the VM.
+name: inception
+
+services:
+  mariadb:
+    image: mariadb:inception
+    pull_policy: build
+    build:
+      context: ./requirements/mariadb
+    environment:
+      DB_NAME: ${DB_NAME:?Set DB_NAME in srcs/.env}
+      DB_USER: ${DB_USER:?Set DB_USER in srcs/.env}
+    secrets:
+      - db_root_password
+      - db_password
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    networks:
+      - inception
+    restart: unless-stopped
+    stop_grace_period: 30s
+    tmpfs:
+      - /run/mysqld
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/db-healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  wordpress:
+    image: wordpress:inception
+    pull_policy: build
+    build:
+      context: ./requirements/wordpress
+    environment:
+      DB_NAME: ${DB_NAME:?Set DB_NAME in srcs/.env}
+      DB_USER: ${DB_USER:?Set DB_USER in srcs/.env}
+      DB_HOST: ${DB_HOST:-mariadb}
+      DOMAIN_NAME: ${DOMAIN_NAME:?Set DOMAIN_NAME in srcs/.env}
+      WP_TITLE: ${WP_TITLE:-Inception}
+      WP_ADMIN_USER: ${WP_ADMIN_USER:?Set WP_ADMIN_USER in srcs/.env}
+      WP_ADMIN_EMAIL: ${WP_ADMIN_EMAIL:?Set WP_ADMIN_EMAIL in srcs/.env}
+      WP_USER: ${WP_USER:?Set WP_USER in srcs/.env}
+      WP_USER_EMAIL: ${WP_USER_EMAIL:?Set WP_USER_EMAIL in srcs/.env}
+    secrets:
+      - db_password
+      - wp_admin_password
+      - wp_user_password
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    volumes:
+      - wordpress_data:/var/www/html
+    networks:
+      - inception
+    restart: unless-stopped
+    stop_grace_period: 30s
+    tmpfs:
+      - /run/wordpress
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/wordpress-healthcheck"]
+      interval: 10s
+      timeout: 8s
+      retries: 6
+      start_period: 30s
+
+  nginx:
+    image: nginx:inception
+    pull_policy: build
+    build:
+      context: ./requirements/nginx
+    environment:
+      DOMAIN_NAME: ${DOMAIN_NAME:?Set DOMAIN_NAME in srcs/.env}
+    secrets:
+      - tls_certificate
+      - tls_private_key
+    depends_on:
+      wordpress:
+        condition: service_healthy
+    volumes:
+      - wordpress_data:/var/www/html:ro
+    networks:
+      - inception
+    ports:
+      - "443:443"
+    restart: unless-stopped
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/nginx-healthcheck"]
+      interval: 10s
+      timeout: 8s
+      retries: 6
+      start_period: 15s
+
+networks:
+  inception:
+    name: inception
+    driver: bridge
+
+volumes:
+  mariadb_data:
+    name: inception_mariadb_data
+  wordpress_data:
+    name: inception_wordpress_data
+
+secrets:
+  db_root_password:
+    file: ../secrets/db_root_password.txt
+  db_password:
+    file: ../secrets/db_password.txt
+  wp_admin_password:
+    file: ../secrets/wp_admin_password.txt
+  wp_user_password:
+    file: ../secrets/wp_user_password.txt
+  tls_certificate:
+    file: ../secrets/tls_certificate.crt
+  tls_private_key:
+    file: ../secrets/tls_private.key
