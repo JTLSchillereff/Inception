@@ -27,6 +27,8 @@ make https-check
 
 `make secrets` and `make tls` require OpenSSL and preserve existing valid credentials. `sudo make` validates Compose, builds all three custom images, and waits for health. First startup creates `site_owner` (administrator) and `site_reader` (subscriber) using the example settings; their roles are confirmed by learner output. NGINX publishes only HTTPS port 443; VM startup and the HTTPS homepage check passed on 2026-11-13. Configure browser resolution and VM forwarding using [USER_DOC.md](USER_DOC.md); expected access is `https://jleal.42.fr/` with a locally generated self-signed certificate. The learner confirmed homepage access and administrator login in the Windows browser on 2026-11-13.
 
+Before submission, run `make audit-secrets` in the VM to check reachable committed history against the current local password/key files without displaying their contents. See [scope and exit codes](secrets/README.md).
+
 ## Project description
 
 Docker isolates each service while Compose describes how the services connect. Source files live in `srcs/requirements/{nginx,wordpress,mariadb}/`, each with its own Dockerfile, `conf/`, and `tools/`. NGINX is the only mandatory service reachable from outside the stack, through port 443. Website and database data persist in separate named volumes under `/home/jleal/data` on the VM.

@@ -227,3 +227,5 @@ Both stores must be Docker named volumes with data under `/home/jleal/data` on t
 ## Validation
 
 Follow [the evaluation checklist](docs/EVALUATION.md). Record commands, environment versions, expected results, and actual outcomes without secret values. No runtime checks have run in the initial editor environment because Docker is unavailable on PATH. The editor Git limitation was resolved on 2026-11-24; status, history, and diffs can now be inspected here. VM pulls and runtime validation remain separate checks.
+
+For the current-credential history check, run `make audit-secrets` inside the VM. It scans all commits reachable through local refs using secret-file patterns and displays matching filenames only. See [secret audit scope and exit codes](secrets/README.md). When checking a separate submission checkout, its copy of the helper can read the existing VM secret directory as an optional argument; do not copy credentials into submission source.

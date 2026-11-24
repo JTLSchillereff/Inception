@@ -64,7 +64,7 @@ Submission preparation is in progress. The mandatory runtime checks already have
 | --- | --- |
 | Fresh VM health | Passed 2026-11-24 from supplied VM output at `91afc5f`: clean Git status, quiet Compose validation, all services healthy, only NGINX 443 published, authenticated SQL/FastCGI, both required roles, and certificate-verified HTTPS 200. |
 | Home browser | Learner-confirmed again on 2026-11-24: homepage, administrator login, and existing test post/image work. Certificate exception/trust method was not specified. |
-| Editor audit | Required source files, reachable history, and subject/assets preservation inspected on 2026-11-24; see [evidence](EVALUATION.md). VM-local credential-value scan remains separate. |
+| Editor audit | Required source files, reachable history, and subject/assets preservation inspected on 2026-11-24; see [evidence](EVALUATION.md). VM-local credential-value scan remains separate: pull the preparation update and run `make audit-secrets`. |
 | Ubuntu/42 access | Pending until the VM is available there: verify reachable guest IP, domain resolution, HTTPS, and browser/admin access. |
 | Peer review and defense | Pending: explain the request path, images/containers, PID 1, networking, secrets/bootstrap, named-volume backing, and a small live change. |
 | Submission repository | Separate from GitHub. The learner plans to copy source and remove supplementary files; audit the exact final tree/history and repair any links to removed documents. |

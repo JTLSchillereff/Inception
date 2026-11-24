@@ -2,7 +2,7 @@ DOCKER ?= docker
 COMPOSE = $(DOCKER) compose --env-file srcs/.env -f srcs/docker-compose.yml
 
 .DEFAULT_GOAL := all
-.PHONY: all secrets tls config build up stop start restart down logs status db-check wp-check wp-users https-check
+.PHONY: all secrets tls config build up stop start restart down logs status db-check wp-check wp-users https-check audit-secrets
 
 all: up
 
@@ -52,3 +52,6 @@ wp-users:
 
 https-check:
 	sh srcs/tools/check-https.sh
+
+audit-secrets:
+	sh srcs/tools/audit-git.sh

@@ -65,6 +65,8 @@ Nonconfidential configuration lives in ignored `srcs/.env`. `make secrets` gener
 
 WordPress first-start setup creates an administrator and another user. The example settings select `site_owner` as administrator and `site_reader` as subscriber. Administrator names containing `admin` in any case are rejected. Database accounts are separate from these website accounts. Initial emails are local example values; outgoing email is not configured. Existing website accounts, password changes, content, and authentication salts are preserved on later starts.
 
+Before submission, run `make audit-secrets` in the VM to check committed history against the current local credentials without displaying their contents. A passing check prints `PASS`; missing files or Git errors fail the check. See [audit scope](secrets/README.md).
+
 Use the WordPress administration panel to manage website users after installation. Database password changes must update both MariaDB and the application's configuration; changing a local secret file alone must not be described as a completed password rotation. The exact implemented procedure remains to be documented.
 
 ## Check service health

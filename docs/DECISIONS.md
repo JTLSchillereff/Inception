@@ -142,6 +142,10 @@ The subject requires named volumes, forbids service bind mounts for these stores
 
 **Accepted workflow:** preserve the subject/assets and useful evidence in this learning checkout. Inspect required files, links, ignore rules, secrets, and history again in the exact submission copy. Record fresh VM/browser results and peer review only after they occur. New preparation commits require another ordinary push/pull checkpoint.
 
+## Repeatable credential-history audit — 2026-11-24
+
+**Accepted:** replace copy/pasted multiline audit commands with `srcs/tools/audit-git.sh`, invoked by `make audit-secrets`. Two question-card attempts were difficult to copy reliably. The helper reads local files as patterns, prints matching filenames only, distinguishes clean/match/error exits, and fails if required files or Git history are unavailable. It can read a separate secret directory when inspecting the final submission checkout. This changes tooling only; no running service or persisted data is modified.
+
 ## Entry template
 
 ```text
