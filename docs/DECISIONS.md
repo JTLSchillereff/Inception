@@ -110,6 +110,14 @@ Supplied VM output confirms both NGINX and PHP-FPM configuration tests succeeded
 
 **Verified from learner-provided output:** `git rev-parse HEAD` and `git ls-remote --heads origin main` both identify `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. This establishes that the VM committed tip is on the chosen GitHub remote's `main` branch and supersedes the earlier pending/failed-push status. The root commit remains recorded as `e9ce0ba`; no later commit message is inferred. The matching-hash output does not expose the actual authentication protocol/key, and no private key or token has been recorded. GitHub backup completion is distinct from final submission to any separate 42 evaluation repository. Later-note synchronization, Ubuntu/42 access, peer review, and final evaluation-repository checks remain pending.
 
+## Editor checkout and shared Git workflow — 2026-11-24
+
+**Accepted and verified in the editor environment:** use the existing `/home/jordanleal/42/Projects/Inception` directory as the local checkout of `git@github.com:JTLSchillereff/Inception.git`. No `.git` entry existed at setup time. Git metadata was initialized, remote history fetched, and local `main` attached to `origin/main` without checking out over existing files. This supersedes the initial missing/unusable editor Git limitation; no second editor copy was created.
+
+**Evidence:** the SSH remote read identified `main` at `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Initial status showed seven modified documentation files and matching application source. A subsequent local inspection found commit `ee1a489` (`first push from WSL`) and a clean working tree, with local `main` aligned to the local `origin/main` reference. That later commit was observed, not created by the assistant; no fresh VM check or remote read of that later tip was performed.
+
+**Workflow:** edit/review, commit, and push here; check the VM working tree and run `git pull --ff-only` in `/home/jleal/Inception`. Keep secrets/configuration/runtime data local and ignored. Validate implementation changes inside the VM. The [developer guide](../DEV_DOC.md#synchronizing-the-editor-checkout-and-vm) contains the procedure. A subsequent VM pull and final evaluation-repository checks remain pending.
+
 ## Open decisions
 
 | Decision | What must be established |

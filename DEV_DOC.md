@@ -1,6 +1,6 @@
 # Developer documentation
 
-**Status:** the mandatory stack has supplied passing VM evidence for builds, Compose, service configuration, HTTPS/TLS, browser access, users, network/process/secret mounts, named-volume locations, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. Make target expansion and required documentation have been reviewed; standalone lifecycle/log targets have the validation limits listed in [USER_DOC.md](USER_DOC.md). Local VM root commit `e9ce0ba` now contains the 53 project files. The initial secret-path and current-password/private-key content audit passed. GitHub `main` and VM HEAD now match at `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Synchronization of later notes, Ubuntu/42 access, peer review, and final evaluation-repository checks after changes remain pending. See [current progress](docs/PLAN.md#next-session).
+**Status:** the mandatory stack has supplied passing VM evidence for builds, Compose, service configuration, HTTPS/TLS, browser access, users, network/process/secret mounts, named-volume locations, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. Make target expansion and required documentation have been reviewed; standalone lifecycle/log targets have the validation limits listed in [USER_DOC.md](USER_DOC.md). Local VM root commit `e9ce0ba` now contains the 53 project files. The initial secret-path and current-password/private-key content audit passed. The last supplied VM/GitHub match was `682140d7bf1b31dfa6541bd60eebbcfee7ef1811` on 2026-11-18. As of 2026-11-24, the editor directory is also a working checkout of the same GitHub repository; use the [Git synchronization workflow](DEV_DOC.md#synchronizing-the-editor-checkout-and-vm). A subsequent VM pull has not been verified. Synchronization of later notes, Ubuntu/42 access, peer review, and final evaluation-repository checks after changes remain pending. See [current progress](docs/PLAN.md#next-session).
 
 ## Environment from scratch
 
@@ -94,9 +94,25 @@ Expected results: root `/home/jleal/data/docker` and service state `active`. Rec
 
 Fresh Docker 29+ installations use a containerd image store by default, so image layers and container snapshots can remain under `/var/lib/containerd`. Docker's `data-root` controls the named-volume location needed here. See [Docker daemon storage](https://docs.docker.com/engine/daemon/) and [daemon configuration validation](https://docs.docker.com/reference/cli/dockerd/#daemon-configuration-file).
 
-## Initial source transfer from WSL to the VM
+## Synchronizing the editor checkout and VM
 
-**Status: all three service stages are present in the VM and built successfully; later workspace edits require explicit transfer.** The VM working directory is `/home/jleal/Inception`; see [evaluation evidence](docs/EVALUATION.md). The editor workspace's mounted `.git` metadata is unusable. Transfer source, then establish a usable Git checkout before submission. The command below selects known source/reference paths and omits real environment configuration, key files, and the rest of `secrets/`. Use an archive and a separate PowerShell file transfer so SSH authentication has an interactive terminal. Extracting source updates preserves excluded local configuration and credentials.
+**Established on 2026-11-24:** the existing editor directory `/home/jordanleal/42/Projects/Inception` is now a Git checkout of `git@github.com:JTLSchillereff/Inception.git`, with `main` tracking `origin/main`. It uses the VM repository's history, and all existing files were preserved. No additional editor copy is needed. The initial archive procedure below is historical; use Git for ongoing updates.
+
+Before editing, check `git status --short --branch` and use `git pull --ff-only` when the working tree is clean. After editing, review `git diff`, stage only the intended files, inspect `git diff --cached`, commit with a descriptive message, and run `git push origin main`. Keep `srcs/.env`, secrets, private keys, and runtime data ignored and local to each environment.
+
+Then, in the VM's existing checkout:
+
+```sh
+cd /home/jleal/Inception
+git status --short --branch
+git pull --ff-only
+```
+
+Review and resolve any local VM changes before pulling; do not discard them to force synchronization. A failed fast-forward requires inspecting the branch difference. Documentation-only pulls need no service rebuild. For implementation updates, run the relevant build/configuration/runtime checks inside the VM and record their results in `docs/EVALUATION.md`. Pulling source does not itself rebuild or restart the stack.
+
+## Initial source transfer from WSL to the VM (historical)
+
+**Historical procedure:** this archive bootstrapped the VM before Git was configured. Both environments now have usable checkouts; use the Git workflow above for subsequent updates. The VM working directory is `/home/jleal/Inception`; see [evaluation evidence](docs/EVALUATION.md). The command below selects known source/reference paths and omits real environment configuration, key files, and the rest of `secrets/`. Use an archive and a separate PowerShell file transfer so SSH authentication has an interactive terminal. Extracting source updates preserves excluded local configuration and credentials.
 
 Run from the repository root in a WSL terminal:
 
@@ -123,7 +139,7 @@ cd ~/Inception
 ls -la
 ```
 
-Windows can access WSL files using their Windows network paths; see [Microsoft's Windows/WSL filesystem documentation](https://learn.microsoft.com/en-us/windows/wsl/filesystems). The file transfer uses [OpenSSH scp](https://man.openbsd.org/scp), where uppercase `-P` selects the port. The destination is a source copy, not a Git clone. Keep subsequent changes synchronized explicitly; this initial copy does not set up automatic synchronization.
+Windows can access WSL files using their Windows network paths; see [Microsoft's Windows/WSL filesystem documentation](https://learn.microsoft.com/en-us/windows/wsl/filesystems). The file transfer uses [OpenSSH scp](https://man.openbsd.org/scp), where uppercase `-P` selects the port. This initial transfer produced a source copy without Git metadata. The VM repository was subsequently established and pushed to GitHub; the editor checkout now shares that history. Use the synchronization workflow above for ongoing updates.
 
 ## Initial environment and base pull inside the VM
 
@@ -184,7 +200,7 @@ Use `sudo docker volume ls` and `sudo docker volume inspect inception_mariadb_da
 
 ## How configuration and secrets reach MariaDB
 
-`srcs/.env.example` is the public template. `cp -n` creates the VM-local `srcs/.env` if absent. Subsequent source archives exclude that local file and password files, so extracting source updates preserves the VM's configuration. Updating the example does not update an existing `.env` automatically.
+`srcs/.env.example` is the public template. `cp -n` creates the VM-local `srcs/.env` if absent. Git ignores that local file and password files; normal source pulls preserve the VM's local configuration. Updating the example does not update an existing `.env` automatically.
 
 The Makefile passes `--env-file srcs/.env` to Compose. Compose substitutes the public settings used in each service's explicit `environment` block; defining a variable in `.env` alone does not inject it into containers. In particular, `DATA_PATH` does not configure Docker's daemon: `/etc/docker/daemon.json` controls actual named-volume backing.
 
@@ -210,4 +226,4 @@ Both stores must be Docker named volumes with data under `/home/jleal/data` on t
 
 ## Validation
 
-Follow [the evaluation checklist](docs/EVALUATION.md). Record commands, environment versions, expected results, and actual outcomes without secret values. No runtime checks have run in the initial editor environment because Docker is unavailable on PATH. Its mounted `.git` directory also lacks usable repository metadata, so Git status and history need verification in the actual checkout.
+Follow [the evaluation checklist](docs/EVALUATION.md). Record commands, environment versions, expected results, and actual outcomes without secret values. No runtime checks have run in the initial editor environment because Docker is unavailable on PATH. The editor Git limitation was resolved on 2026-11-24; status, history, and diffs can now be inspected here. VM pulls and runtime validation remain separate checks.

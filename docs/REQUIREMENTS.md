@@ -48,7 +48,7 @@ Source: [Inception v5.4](../inception.md). Checkboxes describe completion, not m
 - [x] Root `DEV_DOC.md` explains setup, configuration/secrets, Make/Compose commands, management, data paths, and persistence, with dated validation evidence and remaining limits (reviewed 2026-11-18).
 - [ ] All commands and paths in submission documentation match the tested implementation.
 
-Documentation content has been reviewed against source and supplied evidence. The updated guides must still be transferred to the VM and included in the actual submission repository. Supplied VM commands are distinguished from source-reviewed/dry-run targets; final submission checkout/history, Ubuntu/42 access, and peer review remain pending.
+Documentation content has been reviewed against source and supplied evidence. The editor directory is now a working checkout of the same GitHub repository (2026-11-24). Synchronize updated guides through reviewed commits/pushes here and `git pull --ff-only` in the VM; a subsequent VM pull and inclusion in the actual submission repository remain unverified. Supplied VM commands are distinguished from source-reviewed/dry-run targets; final submission checkout/history, Ubuntu/42 access, and peer review remain pending.
 
 ## Optional bonuses
 

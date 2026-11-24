@@ -33,4 +33,4 @@ Validate in proportion to the change. For implementation changes, use Compose co
 
 ## Current workspace limits
 
-At initialization, Docker is not available on PATH and the mounted `.git` directory does not provide usable Git metadata. Source and documentation work can proceed. Do not overwrite `.git` or claim commits were created; perform Git and runtime checks in a properly provisioned checkout/VM when available.
+As of 2026-11-24, this directory is a working Git checkout of `git@github.com:JTLSchillereff/Inception.git`, with `main` tracking `origin/main`. Existing files were preserved when attaching the remote history; no second editor checkout was created. The initial unusable/missing Git metadata limitation is superseded. Edit and review here, commit and push intended changes, then use `git pull --ff-only` in `/home/jleal/Inception` on the VM after checking its working tree. Keep real configuration, secrets, and runtime data local and ignored. Git synchronization does not establish VM runtime validation; run stack checks inside the VM. Docker was unavailable in the initial editor environment; recheck availability when needed.
