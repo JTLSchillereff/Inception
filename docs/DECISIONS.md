@@ -127,7 +127,7 @@ Earlier dated entries preserve what was known at each stage; later validation su
 | VM and access | Windows homepage/admin access passed; Ubuntu/42 networking and browser access remain pending. |
 | Base images | All services use `debian:12-slim`; release evidence, VM pull/digest, and custom builds are recorded. Recheck the release requirement if implementation crosses another Debian stable release. |
 | Named-volume backing | Accepted and verified: daemon data root `/home/jleal/data/docker`, two ordinary local named volumes with options `null`, and retained data across recreation. |
-| Secrets | Local ignored files, service-scoped Compose grants, and custom secret-file readers are implemented and inspected. Final VM credential-value and submission-history checks remain pending. |
+| Secrets | Local ignored files, service-scoped Compose grants, and custom secret-file readers are implemented and inspected. The VM current-credential scan passed across six reachable commits on 2026-11-24; the separate submission-history check remains pending. |
 | TLS | Local self-signed certificate with matching DNS SAN; generation, hostname/key validation, and TLS restrictions passed. Confirm browser access at 42. |
 | Readiness and recovery | Bounded bootstrap checks, foreground daemons/PID 1, `unless-stopped`, and automatic crash recovery passed for all services. |
 | Make targets | Source and dry-run review passed. Routine build/config/stop/health targets have VM evidence; standalone start/restart/down/logs retain their stated validation limits. |

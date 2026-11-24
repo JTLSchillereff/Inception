@@ -1,6 +1,6 @@
 # Validation and defense
 
-**Service runtime status:** all mandatory service checks have passing learner-provided VM evidence: custom builds and Compose/configuration, TLS/HTTPS/browser access, users, named-volume locations and persistence through recreation, network/process/secret inspection, automatic crash recovery for all three services, and tested private-file/routing protection. On 2026-11-24 the learner reported that the VM checkout is synchronized with the editor version. Fresh VM configuration/health/users/HTTPS checks passed on 2026-11-24. Home browser access is also learner-confirmed again on 2026-11-24. Ubuntu/42 access, peer review/defense rehearsal, VM credential-value auditing, and the separate evaluation repository remain pending. Docker is unavailable in the editor environment. Historical entries below describe their dated scope; later results supersede earlier pending service status.
+**Service runtime status:** all mandatory service checks have passing learner-provided VM evidence: custom builds and Compose/configuration, TLS/HTTPS/browser access, users, named-volume locations and persistence through recreation, network/process/secret inspection, automatic crash recovery for all three services, and tested private-file/routing protection. On 2026-11-24 the learner reported that the VM checkout is synchronized with the editor version. Fresh VM configuration/health/users/HTTPS checks passed on 2026-11-24. Home browser access is also learner-confirmed again on 2026-11-24. The VM current-credential scan also passed across six reachable commits. Ubuntu/42 access, peer review/defense rehearsal, and the separate evaluation repository remain pending. Docker is unavailable in the editor environment. Historical entries below describe their dated scope; later results supersede earlier pending service status.
 
 ## Before runtime
 
@@ -8,7 +8,7 @@
 - [x] Validate Compose syntax without dumping secrets into the terminal (supplied `sudo make config` and `Compose configuration OK`, 2026-11-18).
 - [x] Inspect custom Dockerfiles, explicit base tags, service/image names, and build contexts (source review and supplied custom builds; source rechecked 2026-11-24).
 - [x] Check only NGINX 443 is published; inspect network definitions and absence of forbidden networking options (source and supplied VM inspection, 2026-11-18).
-- [ ] Inspect secret handling, ignored files, tracked files, and actual Git history for confidential material.
+- [x] Inspect local secret handling, ignore rules, tracked paths, and reachable Git history (editor path/pattern review plus supplied VM current-credential scan across six commits, 2026-11-24). Final submission tree/history remains a separate pending check.
 - [x] Verify that no keepalive workarounds or infinite entrypoint loops exist (source entrypoints use bounded readiness checks and `exec`; supplied VM PID 1 checks show the real daemons, 2026-11-18).
 
 ## Inside the VM
@@ -614,3 +614,19 @@ After the learner flagged the question-card script formatting as difficult to co
 **Assistant-executed validation:** POSIX shell syntax passes. Temporary Git repositories with synthetic credentials confirmed clean-history success, safe invocation from outside the project directory, an external credential-directory path containing spaces, rejection of missing/empty files and empty history, detection of a committed credential, and detection of that credential after removal at HEAD. Captured output was checked for absence of every synthetic secret value. The fixtures were temporary and did not touch real project credentials, containers, or persisted data.
 
 **Scope:** this is repository inspection tooling, not a service/container change. Existing image build definitions and runtime service settings are unchanged. VM execution against real local credential files remains pending. The helper scans committed history; uncommitted/staged material, unknown older credentials, and the exact final submission still need their relevant reviews. Use the short pull/Make commands instead of copying the earlier question-card scripts.
+
+### 2026-11-24 — VM current-credential history audit passed
+
+The learner supplied successful output from `make audit-secrets` inside `/home/jleal/Inception`:
+
+```text
+sh srcs/tools/audit-git.sh
+PASS: current secret-file patterns absent from 6 commits.
+Scope: committed files reachable through local Git refs.
+```
+
+**Result:** no fixed-string patterns from the four current VM password files or TLS private-key file matched the six reachable commits inspected. Required credential-file checks and Git enumeration completed successfully; this supersedes the pending/failed pasted-command audit status above. No secret values were displayed.
+
+**Scope:** this is learner-provided VM evidence for the repository history inspected at that checkpoint, not an assistant-run VM command, a general detector for unknown historical credentials, or a scan of uncommitted material. It does not validate the separate assigned submission repository. Record later source/credential changes and audit that exact final tree/history before submission. Documentation-only recording of this result needs no service rebuild or repeat of the passing stack tests.
+
+**Next:** rehearse the defense and a small live change, obtain peer review, verify Ubuntu/42 VM/domain/browser access when available there, and audit the final submission copy after supplementary-file removal. Keep those checklist items open until they are actually completed.

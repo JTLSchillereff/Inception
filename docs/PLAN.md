@@ -4,9 +4,9 @@
 
 The mandatory stack has passing learner-provided VM evidence for custom builds, quiet Compose validation, NGINX/PHP-FPM configuration, TLS restrictions, HTTPS/browser/admin access, both WordPress users, named-volume locations, network/process/secret mounts, persistence through stop/start and forced recreation, automatic crash recovery for all three services, and tested routing/private-file protection. Post `https://jleal.42.fr/?p=6`, its original JPG, both account IDs/roles, and salt/upload fingerprints survived the tested lifecycle operations. Last supplied runtime state is all three services healthy.
 
-Git is usable in both the VM and the editor checkout, with the shared GitHub history on `main`. On 2026-11-24, the learner reported that the VM repository is up to date with this version. Treat this as learner-reported synchronization; new preparation commits still need the usual push/pull checkpoint. Initial credential-value auditing passed for the root commit. A source/history audit of the editor checkout is recorded in [EVALUATION.md](EVALUATION.md); current VM credential values and the final evaluation copy require their own checks.
+Git is usable in both the VM and the editor checkout, with the shared GitHub history on `main`. On 2026-11-24, the learner reported that the VM repository is up to date with this version. Treat this as learner-reported synchronization; new preparation commits still need the usual push/pull checkpoint. Initial credential-value auditing passed for the root commit. A source/history audit of the editor checkout is recorded in [EVALUATION.md](EVALUATION.md). The learner supplied a passing VM current-credential scan across six reachable commits on 2026-11-24. The final evaluation copy requires its own checks.
 
-The learner is currently on Windows at home and will copy reviewed source into a separate assigned submission repository, removing supplementary material there. Keep the learning/reference material in this workspace. Fresh VM configuration/health/users/HTTPS checks passed on 2026-11-24. Remaining work is VM credential-value auditing, Ubuntu/42 access, peer review and defense rehearsal, and the required-file/link/secret/history audit of that final copy. The supplied subject is version 5.4.
+The learner is currently on Windows at home and will copy reviewed source into a separate assigned submission repository, removing supplementary material there. Keep the learning/reference material in this workspace. Fresh VM configuration/health/users/HTTPS checks passed on 2026-11-24. The VM current-credential history audit also passed across six reachable commits. Remaining work is Ubuntu/42 access, peer review and defense rehearsal, and the required-file/link/secret/history audit of that final copy. The supplied subject is version 5.4.
 
 ## Milestones
 
@@ -22,6 +22,7 @@ The learner is currently on Windows at home and will copy reviewed source into a
 - [x] Push the VM repository to GitHub `JTLSchillereff/Inception`; verify remote `main` and local HEAD both equal `682140d7bf1b31dfa6541bd60eebbcfee7ef1811` (learner-provided output, 2026-11-18). Later-note synchronization remains a separate checkpoint; the editor Git limitation was subsequently resolved on 2026-11-24.
 - [x] Connect the existing editor directory to the same GitHub history in place; verify `main` tracks `origin/main` and preserve all local files (assistant checks, 2026-11-24).
 - [x] Record learner-reported VM/editor synchronization (2026-11-24); preparation changes made afterward require a new push/pull checkpoint.
+- [x] Run the reusable credential-history audit inside the VM: supplied `make audit-secrets` output reports PASS across six reachable commits (2026-11-24).
 - [ ] Validate Ubuntu/42 VM networking after export/import; the current mandatory stack and Windows browser path work.
 - [x] Select `debian:12-slim` and record official release/tag evidence checked on 2026-11-10. All three custom image builds passed in supplied VM output.
 - [x] Pull the Debian base inside the VM and record the learner-provided digest.
@@ -64,7 +65,7 @@ Submission preparation is in progress. The mandatory runtime checks already have
 | --- | --- |
 | Fresh VM health | Passed 2026-11-24 from supplied VM output at `91afc5f`: clean Git status, quiet Compose validation, all services healthy, only NGINX 443 published, authenticated SQL/FastCGI, both required roles, and certificate-verified HTTPS 200. |
 | Home browser | Learner-confirmed again on 2026-11-24: homepage, administrator login, and existing test post/image work. Certificate exception/trust method was not specified. |
-| Editor audit | Required source files, reachable history, and subject/assets preservation inspected on 2026-11-24; see [evidence](EVALUATION.md). VM-local credential-value scan remains separate: pull the preparation update and run `make audit-secrets`. |
+| Editor audit | Required source files, reachable history, and subject/assets preservation inspected on 2026-11-24; see [evidence](EVALUATION.md). VM `make audit-secrets` also passed across six reachable commits; the separate final submission still needs its own audit. |
 | Ubuntu/42 access | Pending until the VM is available there: verify reachable guest IP, domain resolution, HTTPS, and browser/admin access. |
 | Peer review and defense | Pending: explain the request path, images/containers, PID 1, networking, secrets/bootstrap, named-volume backing, and a small live change. |
 | Submission repository | Separate from GitHub. The learner plans to copy source and remove supplementary files; audit the exact final tree/history and repair any links to removed documents. |

@@ -36,8 +36,8 @@ Source: [Inception v5.4](../inception.md). Checkboxes describe completion, not m
 - [x] Real services run in the foreground with appropriate PID 1/signal behavior (2026-11-18: `mariadbd`, `php-fpm8.2`, and `nginx` as PID 1; prompt full-stack stop timings).
 - [x] Entrypoints do not use infinite loops or keepalive workarounds (`tail -f`, `sleep infinity`, shell as the main process); source uses bounded readiness checks and `exec`, and supplied PID 1 checks show the real daemons.
 - [x] Environment variables and a local `.env` are used as required (VM copy and successful Compose launches supplied).
-- [x] Passwords are absent from the reviewed Dockerfiles/tracked source; real environment/secret paths are excluded. Initial local root-commit tree inspection and the exact-value scan against current password/private-key files passed (learner-confirmed exit 1, 2026-11-18); audit later changes before final submission.
-- [x] Secret handling is documented in `secrets/README.md` and `DEV_DOC.md`; supplied inspection confirms scoped, read-only Compose secret-file mounts. The initial root-commit secret-path/current-value audit passed; later changes and final remote submission remain separate checks.
+- [x] Passwords are absent from the reviewed Dockerfiles/tracked source; real environment/secret paths are excluded. Initial root-commit inspection passed on 2026-11-18; VM `make audit-secrets` now also reports PASS against current password/private-key file patterns across six reachable commits (2026-11-24). Audit later changes and the final submission separately.
+- [x] Secret handling is documented in `secrets/README.md` and `DEV_DOC.md`; supplied inspection confirms scoped, read-only Compose secret-file mounts. The initial root-commit audit passed; the reusable VM current-credential scan also passed across six reachable commits on 2026-11-24. Later changes and the final remote submission remain separate checks.
 
 ## Required documentation
 
@@ -63,6 +63,6 @@ Only assess after the mandatory part works perfectly. Each added service needs i
 ## Submission and defense
 
 - [ ] Required files are included in the actual evaluation submission Git repository (local root commit `e9ce0ba` contained the 53 expected files; supplied GitHub/VM hashes matched `682140d7bf1b31dfa6541bd60eebbcfee7ef1811` on 2026-11-18. VM/editor synchronization is learner-reported on 2026-11-24; the separate 42 evaluation-repository copy still needs verification).
-- [ ] No secrets or runtime data appear in final submitted files/history (initial local root-commit file-path/current-secret-value audit passed; editor reachable-history path/pattern review is recorded on 2026-11-24; VM credential-value and final submission checks remain pending).
+- [ ] No secrets or runtime data appear in final submitted files/history (initial local root-commit file-path/current-secret-value audit passed; editor reachable-history path/pattern review is recorded on 2026-11-24; VM current-credential scan passed across six reachable commits on 2026-11-24; final submission checks remain pending).
 - [ ] A peer has reviewed behavior and the learner can explain the implementation.
 - [ ] The learner can perform a small live modification and explain its effect.
