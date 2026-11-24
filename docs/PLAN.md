@@ -4,7 +4,9 @@
 
 The mandatory stack has passing learner-provided VM evidence for custom builds, quiet Compose validation, NGINX/PHP-FPM configuration, TLS restrictions, HTTPS/browser/admin access, both WordPress users, named-volume locations, network/process/secret mounts, persistence through stop/start and forced recreation, automatic crash recovery for all three services, and tested routing/private-file protection. Post `https://jleal.42.fr/?p=6`, its original JPG, both account IDs/roles, and salt/upload fingerprints survived the tested lifecycle operations. Last supplied runtime state is all three services healthy.
 
-Git is now usable in both the VM and the existing editor directory. On 2026-11-24, the editor checkout was attached in place to `git@github.com:JTLSchillereff/Inception.git`, with `main` tracking `origin/main`; existing files were preserved. Use the [Git synchronization workflow](../DEV_DOC.md#synchronizing-the-editor-checkout-and-vm) for subsequent changes. A VM pull of later editor commits remains unverified. Initial root commit `e9ce0ba` contained 53 project files; tree inspection and the corrected scan against current passwords/private key passed for that initial commit. The learner created GitHub repository `JTLSchillereff/Inception`; supplied local/remote hashes verified on 2026-11-18 that remote `main` matched the VM committed tip `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Make target expansions and required guides were source-reviewed, with unexecuted standalone targets identified explicitly. Remaining work: synchronize later editor notes at the next documentation checkpoint, validate Ubuntu/42 access, complete peer review/defense rehearsal, and perform the final required-file/secret/history audit in the actual evaluation repository after later changes. The supplied subject is version 5.4.
+Git is usable in both the VM and the editor checkout, with the shared GitHub history on `main`. On 2026-11-24, the learner reported that the VM repository is up to date with this version. Treat this as learner-reported synchronization; new preparation commits still need the usual push/pull checkpoint. Initial credential-value auditing passed for the root commit. A source/history audit of the editor checkout is recorded in [EVALUATION.md](EVALUATION.md); current VM credential values and the final evaluation copy require their own checks.
+
+The learner is currently on Windows at home and will copy reviewed source into a separate assigned submission repository, removing supplementary material there. Keep the learning/reference material in this workspace. Fresh VM configuration/health/users/HTTPS checks passed on 2026-11-24. Remaining work is VM credential-value auditing, Ubuntu/42 access, peer review and defense rehearsal, and the required-file/link/secret/history audit of that final copy. The supplied subject is version 5.4.
 
 ## Milestones
 
@@ -19,6 +21,7 @@ Git is now usable in both the VM and the existing editor directory. On 2026-11-2
 - [x] Audit initial local commit paths and scan for current password/private-key values (tree inspection plus learner-confirmed corrected scan exit 1).
 - [x] Push the VM repository to GitHub `JTLSchillereff/Inception`; verify remote `main` and local HEAD both equal `682140d7bf1b31dfa6541bd60eebbcfee7ef1811` (learner-provided output, 2026-11-18). Later-note synchronization remains a separate checkpoint; the editor Git limitation was subsequently resolved on 2026-11-24.
 - [x] Connect the existing editor directory to the same GitHub history in place; verify `main` tracks `origin/main` and preserve all local files (assistant checks, 2026-11-24).
+- [x] Record learner-reported VM/editor synchronization (2026-11-24); preparation changes made afterward require a new push/pull checkpoint.
 - [ ] Validate Ubuntu/42 VM networking after export/import; the current mandatory stack and Windows browser path work.
 - [x] Select `debian:12-slim` and record official release/tag evidence checked on 2026-11-10. All three custom image builds passed in supplied VM output.
 - [x] Pull the Debian base inside the VM and record the learner-provided digest.
@@ -42,8 +45,8 @@ Git is now usable in both the VM and the existing editor directory. On 2026-11-2
 - [x] Finish NGINX denied-private-file/routing checks (2026-11-18: post/login/JPG 200, private files/uploaded-PHP path 403, missing PHP 404). Configuration, TLS, recreation, and crash recovery also pass.
 - [x] Complete runtime inspection of Compose networking, mounts, service-scoped secrets, restart policies, and foreground processes (learner-supplied inspection, 2026-11-18). Automatic crash recovery now has passing evidence for all three services.
 - [x] Review remaining root Makefile targets against documented behavior with successful `make -n` expansion (2026-11-18). Routine build/start, stop, config, health, and account commands have VM evidence; standalone start/restart/down/logs remain source-reviewed/dry-run only.
-- [x] Complete mandatory service runtime checks inside the VM, including TLS, users, network/mounts/PID 1, persistence, automatic crash recovery, and tested routing/private-file protection. Make/documentation source review has passed; documentation transfer and final submission checks remain separate and pending.
-- [x] Review README/operator/developer instructions against source, supplied VM evidence, and the confirmed login; distinguish executed procedures from source-reviewed/dry-run targets (2026-11-18). Transfer to the VM and final submission copy remain pending.
+- [x] Complete mandatory service runtime checks inside the VM, including TLS, users, network/mounts/PID 1, persistence, automatic crash recovery, and tested routing/private-file protection. Make/documentation source review has passed; the final submission copy and final checks remain separate and pending.
+- [x] Review README/operator/developer instructions against source, supplied VM evidence, and the confirmed login; distinguish executed procedures from source-reviewed/dry-run targets (2026-11-18). VM synchronization is now learner-reported; inclusion in the final submission copy remains pending.
 - [ ] Review requirements with a peer and rehearse the defense.
 - [ ] Consider bonuses only after the mandatory stack passes all checks.
 
@@ -55,27 +58,20 @@ Useful study order: images and containers → PID 1 and foreground processes →
 
 ## Next session
 
-Mandatory runtime validation and the initial local Git audit passed. The last supplied VM/GitHub match on 2026-11-18 was `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Continue with Ubuntu/42 access and peer review/defense preparation. Incorporate subsequent editor-only notes at the next deliberate documentation checkpoint, then check the final evaluation repository after later changes.
+Submission preparation is in progress. The mandatory runtime checks already have passing evidence; do not repeat crash/recreation tests unless a change or failure justifies them. The learner reports the VM checkout is synchronized and is currently using Windows at home.
 
-| Item | Last confirmed state |
+| Checkpoint | State / next action |
 | --- | --- |
-| VM access from WSL | `ssh.exe -p 2222 jleal@127.0.0.1`; authentication method not established for assistant tools. |
-| Guest and project | Debian 12; `/home/jleal/Inception`; learner login `jleal`. |
-| Runtime | Docker Engine 29.9.3, Compose v5.7.0; all three containers healthy at the final supplied check. |
-| Browser | `https://jleal.42.fr/` and `/wp-admin/` load on Windows; administrator `site_owner`, subscriber `site_reader`. |
-| Windows route | System resolver returns `127.0.0.1`; Windows HTTPS through VM forwarding returns 200. Exact rule edits and browser certificate exception/trust action were not supplied. |
-| Storage | Docker data root `/home/jleal/data/docker`; both ordinary named-volume mountpoints verified beneath it. No volumes were removed. |
-| Credentials | Existing VM-local files under `secrets/` and `srcs/.env`; retain them and do not copy confidential contents into evidence. |
-| Source synchronization | Editor directory is now the GitHub checkout, with `main` tracking `origin/main` (2026-11-24). Review, commit, and push here; pull with `git pull --ff-only` in the existing VM checkout. Later VM synchronization has not been verified. |
-| Assistant access limit | Windows `ssh.exe` fails in the assistant tool environment with a WSL interop socket error; use the learner's working interactive VM session. |
-| Submission | GitHub `JTLSchillereff/Inception` remote `main` and VM HEAD both verified at `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Initial root-commit secret-path/current-value scan passed; one local JPG was untracked. Actual 42 evaluation-repository checks, peer review, and Ubuntu/42 access remain pending. |
+| Fresh VM health | Passed 2026-11-24 from supplied VM output at `91afc5f`: clean Git status, quiet Compose validation, all services healthy, only NGINX 443 published, authenticated SQL/FastCGI, both required roles, and certificate-verified HTTPS 200. |
+| Home browser | Learner-confirmed again on 2026-11-24: homepage, administrator login, and existing test post/image work. Certificate exception/trust method was not specified. |
+| Editor audit | Required source files, reachable history, and subject/assets preservation inspected on 2026-11-24; see [evidence](EVALUATION.md). VM-local credential-value scan remains separate. |
+| Ubuntu/42 access | Pending until the VM is available there: verify reachable guest IP, domain resolution, HTTPS, and browser/admin access. |
+| Peer review and defense | Pending: explain the request path, images/containers, PID 1, networking, secrets/bootstrap, named-volume backing, and a small live change. |
+| Submission repository | Separate from GitHub. The learner plans to copy source and remove supplementary files; audit the exact final tree/history and repair any links to removed documents. |
+| Preparation changes | Review/commit/push editor changes, check the VM working tree, then `git pull --ff-only`. Documentation/comment-only changes need no rebuild. |
 
-1. If starting a new session, run `cd /home/jleal/Inception`, `sudo make status`, and `make https-check` to establish current health.
-2. Runtime inspection passed: all three services use the `inception` bridge network, no links, real daemon PID 1 processes, `unless-stopped` restart policies, named data volumes, and scoped read-only secret-file mounts. Do not repeat unless configuration changes or a concern arises.
-3. All three services have supplied passing automatic crash-recovery evidence. Certificate-verified curl post/image requests after the crash checks return 200; browser post/image access was last confirmed after recreation.
-4. Private-file/routing checks, quiet VM Compose validation, Make dry runs, and documentation review passed. The documentation archive transfer was reported done; root commit `e9ce0ba` includes documentation. Synchronize later documentation through reviewed editor commits/pushes and a VM `git pull --ff-only`, preserving ignored `.env`, secrets, and runtime data.
-5. The earlier VM push and the new editor checkout setup are verified; a subsequent VM pull remains pending. Next validate Ubuntu/42 VM/domain/browser access and rehearse the defense with a peer. Before final evaluation, synchronize any later documentation checkpoint and check required files/secret/history coverage in the actual evaluation repository after changes. The editor now has usable Git metadata; preserve this checkout and use the shared GitHub history. Finish the mandatory part before bonuses.
+Keep VM-local `srcs/.env`, ignored `secrets/` files, and both existing volumes. Do not copy credentials/runtime data into the submission repository. Required files include the root `README.md`, `USER_DOC.md`, `DEV_DOC.md`, `Makefile`, and all application source under `srcs/`; retain sanitized examples, ignore rules, and `secrets/README.md`. The original subject and `inception_assets/` remain preserved in this learning repository.
 
-The VM baseline/result files are `/tmp/inception-before-recreate.txt` and `/tmp/inception-after-recreate.txt`; their sorted comparison passed. These temporary files may be lost on VM reboot. The durable evidence is recorded in [EVALUATION.md](EVALUATION.md).
+The existing VM access command from WSL is `ssh.exe -p 2222 jleal@127.0.0.1`; previous assistant tools could not use Windows SSH because of a WSL interop error. Use the learner's working VM terminal for current checks. Expected browser URL is `https://jleal.42.fr/`; website accounts are `site_owner` (administrator) and `site_reader` (subscriber).
 
-Detailed supplied results and the persistence reproduction procedure are in [EVALUATION.md](EVALUATION.md). No bonuses are implemented. The last observed stack was running; no shutdown was requested or performed by the assistant.
+Persistence baseline/result files were `/tmp/inception-before-recreate.txt` and `/tmp/inception-after-recreate.txt`; their sorted comparison passed. They may disappear after reboot; durable evidence is in [EVALUATION.md](EVALUATION.md). No bonuses are implemented.

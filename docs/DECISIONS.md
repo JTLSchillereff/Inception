@@ -118,23 +118,29 @@ Supplied VM output confirms both NGINX and PHP-FPM configuration tests succeeded
 
 **Workflow:** edit/review, commit, and push here; check the VM working tree and run `git pull --ff-only` in `/home/jleal/Inception`. Keep secrets/configuration/runtime data local and ignored. Validate implementation changes inside the VM. The [developer guide](../DEV_DOC.md#synchronizing-the-editor-checkout-and-vm) contains the procedure. A subsequent VM pull and final evaluation-repository checks remain pending.
 
-## Open decisions
+## Current decisions and remaining checks
 
-| Decision | What must be established |
+Earlier dated entries preserve what was known at each stage; later validation supersedes their pending service status.
+
+| Decision | Current state / remaining check |
 | --- | --- |
-| VM | Debian 12, Docker 29.9.3, and Compose v5.7.0 reported; verify networking mode, reachable IP, and how the browser resolves the domain. |
-| Base image validation | `debian:12-slim` selected with dated official release/tag evidence; verify VM pull, digest, package names, and custom builds. |
-| Named-volume backing | Docker data root is active under `/home/jleal/data/docker`; create and inspect the two ordinary named volumes, then verify persistence. |
-| Secrets | Exact local filenames, Compose secret names, service access, and how custom entrypoints read them. |
-| TLS | Generation/provisioning, certificate subject alternative name, key storage, renewal/recreation, and browser trust instructions. |
-| Readiness and recovery | Health checks, bounded bootstrap waits, restart policy, and evidence of crash recovery. |
-| Make targets | Final names and behavior, including preservation of data during normal shutdown. |
+| VM and access | Windows homepage/admin access passed; Ubuntu/42 networking and browser access remain pending. |
+| Base images | All services use `debian:12-slim`; release evidence, VM pull/digest, and custom builds are recorded. Recheck the release requirement if implementation crosses another Debian stable release. |
+| Named-volume backing | Accepted and verified: daemon data root `/home/jleal/data/docker`, two ordinary local named volumes with options `null`, and retained data across recreation. |
+| Secrets | Local ignored files, service-scoped Compose grants, and custom secret-file readers are implemented and inspected. Final VM credential-value and submission-history checks remain pending. |
+| TLS | Local self-signed certificate with matching DNS SAN; generation, hostname/key validation, and TLS restrictions passed. Confirm browser access at 42. |
+| Readiness and recovery | Bounded bootstrap checks, foreground daemons/PID 1, `unless-stopped`, and automatic crash recovery passed for all services. |
+| Make targets | Source and dry-run review passed. Routine build/config/stop/health targets have VM evidence; standalone start/restart/down/logs retain their stated validation limits. |
 
-### Storage interpretation to resolve before coding
+### Storage interpretation — resolved for this implementation
 
-The subject explicitly requires Docker named volumes, forbids bind mounts for the two persistent stores, and requires their data under a chosen host directory. Docker's default named-volume location does not establish that last condition.
+The subject requires named volumes, forbids service bind mounts for these stores, and requires data below `/home/jleal/data`. This implementation uses Docker's daemon data root beneath that directory and ordinary named volumes; it does not use local-driver `o: bind` options. Both backing paths/options and persistence were inspected in the VM. Preserve that daemon setting when moving the VM.
 
-A named volume using local-driver options `type: none`, `o: bind`, and `device: /home/...` still uses a bind operation beneath the volume abstraction. Do not silently assume that satisfies this wording. A Docker daemon data-root change affects the whole VM and is also a significant design choice. Investigate the available approach against the supplied subject and local evaluation guidance, record the rationale, and inspect actual volume type/options and host data location when verifying it.
+## Submission preparation — 2026-11-24
+
+**Learner-reported:** the VM repository is up to date with the editor version. Current access is Windows at home. The learner intends to copy the reviewed source into a separate assigned submission repository and remove supplementary files there.
+
+**Accepted workflow:** preserve the subject/assets and useful evidence in this learning checkout. Inspect required files, links, ignore rules, secrets, and history again in the exact submission copy. Record fresh VM/browser results and peer review only after they occur. New preparation commits require another ordinary push/pull checkpoint.
 
 ## Entry template
 

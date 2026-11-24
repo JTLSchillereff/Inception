@@ -1,4 +1,4 @@
-# Mandatory services. Full-stack runtime checks are still pending in the VM.
+# Mandatory services; recorded VM validation is in docs/EVALUATION.md.
 name: inception
 
 services:

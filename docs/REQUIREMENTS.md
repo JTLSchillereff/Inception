@@ -48,7 +48,7 @@ Source: [Inception v5.4](../inception.md). Checkboxes describe completion, not m
 - [x] Root `DEV_DOC.md` explains setup, configuration/secrets, Make/Compose commands, management, data paths, and persistence, with dated validation evidence and remaining limits (reviewed 2026-11-18).
 - [ ] All commands and paths in submission documentation match the tested implementation.
 
-Documentation content has been reviewed against source and supplied evidence. The editor directory is now a working checkout of the same GitHub repository (2026-11-24). Synchronize updated guides through reviewed commits/pushes here and `git pull --ff-only` in the VM; a subsequent VM pull and inclusion in the actual submission repository remain unverified. Supplied VM commands are distinguished from source-reviewed/dry-run targets; final submission checkout/history, Ubuntu/42 access, and peer review remain pending.
+Documentation content has been reviewed against source and supplied evidence. VM/editor synchronization is learner-reported on 2026-11-24. Standalone `start`, `restart`, `down`, and `logs` targets retain their documented source-review/dry-run limits. Final guide verification applies to the actual submission copy, including links if supplementary documents are removed; fresh VM checks passed on 2026-11-24; Ubuntu/42 access and peer review remain pending; home browser access is learner-confirmed again on 2026-11-24.
 
 ## Optional bonuses
 
@@ -62,7 +62,7 @@ Only assess after the mandatory part works perfectly. Each added service needs i
 
 ## Submission and defense
 
-- [ ] Required files are included in the actual evaluation submission Git repository (local root commit `e9ce0ba` contained the 53 expected files; GitHub `main` now matches VM HEAD at `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Final 42 evaluation-repository verification and later-note synchronization remain pending).
-- [ ] No secrets or runtime data appear in final submitted files/history (initial local root-commit file-path/current-secret-value audit passed; later documentation checkpoint and final remote/submission verification remain pending).
+- [ ] Required files are included in the actual evaluation submission Git repository (local root commit `e9ce0ba` contained the 53 expected files; supplied GitHub/VM hashes matched `682140d7bf1b31dfa6541bd60eebbcfee7ef1811` on 2026-11-18. VM/editor synchronization is learner-reported on 2026-11-24; the separate 42 evaluation-repository copy still needs verification).
+- [ ] No secrets or runtime data appear in final submitted files/history (initial local root-commit file-path/current-secret-value audit passed; editor reachable-history path/pattern review is recorded on 2026-11-24; VM credential-value and final submission checks remain pending).
 - [ ] A peer has reviewed behavior and the learner can explain the implementation.
 - [ ] The learner can perform a small live modification and explain its effect.
