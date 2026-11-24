@@ -1,6 +1,6 @@
 # Validation and defense
 
-**Service runtime status: all three services are healthy according to learner-provided VM output.** Custom builds, Compose validation, configuration checks, TLS restrictions, HTTPS, browser login, SQL/FastCGI, and named-volume locations pass. On 2026-11-18, stop/start and forced container recreation recovered all three services. The learner supplied matching account IDs/roles, authentication-salt and upload-file fingerprints, and confirmed the test post and image still load after recreation. MariaDB automatic crash recovery passed earlier. Runtime inspection now confirms the bridge network, no links/host networking, real daemons as PID 1, restart policies, named data volumes, and service-scoped read-only secret mounts. WordPress automatic crash recovery now also passes (restart count 0 to 1, healthy, FastCGI/database and HTTPS checks successful). NGINX automatic crash recovery now also passes (restart count 0 to 1, all three services healthy, HTTPS 200). Certificate-verified post/login/JPG delivery, private-file/uploaded-PHP denials, and missing-PHP routing now also pass. Quiet Compose validation was rechecked successfully on 2026-11-18. Make target expansion and documentation have been reviewed; local/remote Git setup, the submission secrets/history audit, documentation transfer, Ubuntu/42 access, and peer review remain pending. Docker, PHP, and NGINX are unavailable in the editor environment. Empty checkboxes are not passing results.
+**Service runtime status: all three services are healthy according to learner-provided VM output.** Custom builds, Compose validation, configuration checks, TLS restrictions, HTTPS, browser login, SQL/FastCGI, and named-volume locations pass. On 2026-11-18, stop/start and forced container recreation recovered all three services. The learner supplied matching account IDs/roles, authentication-salt and upload-file fingerprints, and confirmed the test post and image still load after recreation. MariaDB automatic crash recovery passed earlier. Runtime inspection now confirms the bridge network, no links/host networking, real daemons as PID 1, restart policies, named data volumes, and service-scoped read-only secret mounts. WordPress automatic crash recovery now also passes (restart count 0 to 1, healthy, FastCGI/database and HTTPS checks successful). NGINX automatic crash recovery now also passes (restart count 0 to 1, all three services healthy, HTTPS 200). Certificate-verified post/login/JPG delivery, private-file/uploaded-PHP denials, and missing-PHP routing now also pass. Quiet Compose validation was rechecked successfully on 2026-11-18. Make target expansion and documentation have been reviewed; local VM Git setup is now verified by root commit `e9ce0ba` on `master` (53 files). The commit file list excludes real environment/secret files. The learner confirmed exit code 1 from the corrected committed-content scan against the four current password files and TLS private key, so those values were not found in the root commit. GitHub `main` is now verified at the same tip as the VM HEAD: `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Later editor-note synchronization, Ubuntu/42 access, the final evaluation-repository check, and peer review remain pending. Docker, PHP, and NGINX are unavailable in the editor environment. Empty checkboxes are not passing results.
 
 ## Before runtime
 
@@ -446,6 +446,92 @@ The learner supplied successful `sudo make config` output (`docker compose --env
 **Assistant source review:** `make -n all secrets tls config build stop start restart down logs status db-check wp-check wp-users https-check` succeeded in the editor workspace. All target expansions match the documented implementation and use the intended Compose/env paths. This is a Make dry run, not runtime execution of each target. In particular, standalone `start`, `restart`, `down`, and `logs` remain source-reviewed/dry-run commands; the health-waiting Compose `start` and forced-recreation paths have separate supplied VM evidence. No unnecessary stop/removal cycle was performed for this review. Docker remains absent from the editor PATH, and editor Git metadata is still unusable; it was not modified.
 
 README and operator/developer documentation have been reviewed for English, required sections/comparisons, actual service behavior, commands, and accurate AI disclosure. Previously pending persistence/recovery/routing statements are superseded by the dated evidence. Documentation transfer and the submission Git/secrets audit remain pending. The prepared transfer archive `/tmp/inception-docs-2026-11-18.tar` was verified against its 12-entry path/type whitelist and current file contents. It contains only `README.md`, `USER_DOC.md`, `DEV_DOC.md`, `docs/`, and `.gitignore`; it excludes application configuration, real secrets, runtime data, and Git metadata. Packaging does not establish transfer to the VM.
+
+### 2026-11-18 — Documentation transfer / Git setup reported complete; verification pending
+
+After receiving WSL `scp.exe`, VM archive extraction, Git initialization, and follow-up ignore/staging instructions, the learner replied `Done`. This is a learner-reported completion, not supplied command evidence. No transfer transcript, Git status, staged-file list, or ignore-check output was supplied. Confirm the actual VM repository/staging state and secret exclusions before recording initialization/staging as verified or making a first commit. No commit or remote repository has been reported. This new evidence entry is saved in the editor workspace after the reported transfer and is not automatically synchronized to the VM.
+
+### 2026-11-18 — Staging and secret-scan instructions reported done
+
+The learner replied `done` after instructions to inspect `git status --short`, tracked environment/secret paths, ignore rules, and scan the Git index for the actual local password/private-key file contents using `git grep --cached -l -F -f ...`. No output or explicit clean-scan result was supplied. Record this as learner-reported completion only; the assistant has not independently confirmed staged filenames, matching secret paths, or the scan exit/result. The scan was designed to print filenames only, never confidential values. The next instructed step is a local initial commit conditional on no secret matches and only `secrets/README.md` among the tracked environment/secret paths. No commit hash, history audit, or remote has been reported yet. These later evidence updates remain in the editor workspace until another explicit synchronization.
+
+### 2026-11-18 — Initial commit needs Git author identity
+
+The learner supplied `git commit -m "Implement mandatory Inception stack and validation docs"` output reporting `Author identity unknown` and failure to auto-detect an email address. This attempt created no commit. Configure `user.name` and `user.email` locally in the VM project repository, using the learner's chosen author identity, then retry the commit and inspect its hash. Do not infer an author email from the VM username/hostname or require global Git settings. Staged-secret checks were previously reported done without output; this author error is not evidence that those checks passed.
+
+### 2026-11-18 — Initial VM Git commit created (learner-provided output)
+
+The learner configured repository-local author identity and supplied successful root-commit output:
+
+```text
+[master (root-commit) e9ce0ba] Implement mandatory Inception stack and validation docs
+53 files changed, 2462 insertions(+)
+e9ce0ba (HEAD -> master) Implement mandatory Inception stack and validation docs
+```
+
+The supplied create-mode list contains the root Makefile and required English guides, `.gitignore`, `AGENTS.md`, supporting documentation, the preserved subject/assets, `srcs/.env.example`, Compose/daemon examples, and all custom service Dockerfiles/configuration/helpers. Under `secrets/`, only `secrets/README.md` appears; no real `srcs/.env`, password files, TLS private key, or runtime-data path appears in that list. This verifies creation of a usable local VM repository and inclusion of the expected project paths, rather than merely reporting a command as done. File paths alone do not prove absence of confidential values inside committed files; scan the actual commit against the current local password/private-key files before any push. Earlier staged-scan instructions were reported done without their output.
+
+The earlier author-identity failure is resolved. The commit was created by the learner in the VM, not by assistant tools in the editor workspace; the editor's mounted `.git` metadata remains untouched. No remote URL/push has been supplied. The documentation archive transfer was previously reported done, and the commit includes the documentation files, but later editor evidence updates are not automatically part of `e9ce0ba`; synchronize them deliberately. A clean working tree and full commit-history secret scan have not yet been supplied.
+
+### 2026-11-18 — Committed secret paths confirmed; content-scan retry required
+
+The learner supplied `git status --short` showing one untracked file, `gettyimages-170462856-612x612.jpg`. It is outside the committed file list and need not be deleted for this audit. `git ls-tree -r --name-only HEAD -- srcs/.env secrets` prints only `secrets/README.md`, confirming that the real environment and secret files are absent from these tracked paths in the current commit.
+
+The pasted `git grep` command lost its shell continuation backslashes. Git ran without any patterns and failed with `fatal: no pattern given`; Bash then attempted each `-f` line as a separate command. The subsequent captured status was 127 from the last failed `-f` command, not a valid Git content-scan result. No clean committed-content scan can be claimed from this output. Retry the full `git grep -l -F -f ... HEAD -- .` command on one physical line and immediately print its exit status. For this Git grep check, 1 means no match, 0 means matching filenames were found, and other values indicate an error. Do not print actual secret-file contents.
+
+### 2026-11-18 — Committed-content scan passed (learner-reported exit status)
+
+After receiving the corrected single-line Git command, the learner confirmed scan exit code `1`. The command checked the committed tree at `HEAD` against all four current local password files and the TLS private key, using fixed-string patterns read from files and listing matching filenames only:
+
+```sh
+git grep -l -F -f secrets/db_password.txt -f secrets/db_root_password.txt -f secrets/wp_admin_password.txt -f secrets/wp_user_password.txt -f secrets/tls_private.key HEAD -- .
+printf 'Scan exit code: %s\n' "$?"
+```
+
+**Result:** no matches for those current confidential values in the committed tree, based on the learner-reported exit status. The supplied commit was the local root commit `e9ce0ba` on `master`; no additional history was reported. Combined with its 53-file list, tree inspection showing only `secrets/README.md` under the confidential paths, and source review of secret-file handling, the planned initial local secrets audit passes within that scope. This exact-value check is not a general detector for arbitrary unknown credentials; repeat the relevant audit after later source/secret changes before submission. The root working copy contains an untracked JPG, which was not included in this commit. No secret values were pasted into the conversation/evidence.
+
+Remaining work: synchronize the accumulated documentation/evidence to the VM and commit those documentation-only updates, select/configure the intended remote/submission repository, validate Ubuntu/42 access, and complete peer review/defense preparation. The last reported runtime state is healthy; no new shutdown or service changes were performed during the Git work.
+
+### 2026-11-18 — GitHub destination selected; SSH setup pending
+
+The learner reports creating `https://github.com/JTLSchillereff/Inception.git` and explicitly requests pushing the existing VM repository there, renaming the branch to `main`. They then ask which SSH key to add for pushing from the VM. The intended SSH remote is `git@github.com:JTLSchillereff/Inception.git`. This establishes the destination and authorization to push, but no remote configuration, branch rename, authentication test, documentation-checkpoint commit, or successful push output has been supplied yet.
+
+The Git client runs in the VM, so the relevant credential is the VM user's SSH key pair under `~/.ssh/`; add only its public `.pub` file to GitHub as an authentication key. Reuse an existing suitable key, or generate Ed25519 if none exists; keep its private file in the VM and outside the project. After registration, test with `ssh -T git@github.com`, verifying the first-connection host fingerprint against GitHub's published fingerprints. Configure `origin` with the SSH URL and perform the authorized ordinary push, without force-pushing. GitHub's official generation/addition/testing instructions were checked on 2026-11-18:
+
+- [Generate a key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+- [Add the public key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+- [Test SSH authentication](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)
+
+Assistant tools cannot operate the VM's usable Git checkout from this editor session; the learner must run these Git/SSH commands in the existing VM session. The editor's unusable mounted `.git` remains untouched.
+
+### 2026-11-18 — GitHub HTTPS push rejected; SSH remote switch pending
+
+The learner supplied `git remote add origin https://github.com/JTLSchillereff/Inception.git`, `git branch -M main`, and two failed `git push -u origin main` attempts. Both pushes used HTTPS and were rejected with `Invalid username or token` and `Password authentication is not supported for Git operations`. No successful push has occurred in supplied evidence. The existing `origin` is configured for HTTPS; adding an SSH public key alone would not change this URL or these credential prompts.
+
+The learner previously inspected `/etc/ssh`, whose listed `ssh_host_*` files are the VM's server host keys. GitHub client authentication should instead use the `jleal` user's public key under `/home/jleal/.ssh/`, with its private key retained there. No user-key generation/registration or successful `ssh -T git@github.com` result has been supplied. Next change the existing remote with `git remote set-url origin git@github.com:JTLSchillereff/Inception.git`, test SSH authentication, and only retry the authorized push once the test identifies the expected GitHub account. The GitHub SSH test normally exits 1 even on successful authentication, so do not gate the push on that command's zero exit status alone. Use the authentication message to assess the result. Do not record or paste passwords/tokens/private keys. This Git work has not changed running services or volumes.
+
+### 2026-11-18 — SSH/push completion reported; remote hash verification pending
+
+The learner replied `done` after instructions to switch existing `origin` to the GitHub SSH URL, test authentication, and push `main`. No SSH success message, push transcript, or remote commit hash was supplied, so record completion as learner-reported. Assistant web attempts to fetch the GitHub repository and raw `main/README.md` both failed with `Cache miss`; these failures do not establish repository visibility, absence, or push success/failure. No assistant Git push was performed, and the editor metadata remains untouched.
+
+Verify from the VM with `git rev-parse HEAD` and `git ls-remote --heads origin main`. Matching full commit hashes establish that the intended remote branch contains the local committed tip. If they differ or authentication fails, inspect that specific result before making further changes. Later editor-only documentation entries are not automatically in the VM commit/remote; their synchronization remains a separate checkpoint. Ubuntu/42 access and peer review/defense preparation also remain pending.
+
+### 2026-11-18 — GitHub main matches the VM HEAD (learner-provided output)
+
+The learner supplied:
+
+```text
+$ git rev-parse HEAD
+682140d7bf1b31dfa6541bd60eebbcfee7ef1811
+$ git ls-remote --heads origin main
+682140d7bf1b31dfa6541bd60eebbcfee7ef1811        refs/heads/main
+```
+
+**Result:** the current local committed tip and remote `main` match exactly. This verifies the authorized push to the selected GitHub repository, `JTLSchillereff/Inception`, without relying on the earlier ambiguous `done` or failed web fetches. Initial commit `e9ce0ba` is the previously recorded root; the latest verified local/remote tip is now `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. The tip's commit message and full changed-file list were not supplied; do not invent them. Authentication succeeded for the remote read, but these two outputs alone do not reveal the remote protocol or exact SSH key used.
+
+No new service changes, shutdown, volume removal, or assistant-created Git commits occurred. The actual Git operations ran in the learner's VM; the editor workspace's unusable mounted `.git` is unchanged. This evidence entry and subsequent editor-note updates are newer than the reported documentation checkpoint and need deliberate synchronization when the next documentation checkpoint is made. Do not create an endless commit cycle merely to put a commit's own hash into its own documentation.
+
+Current handoff: mandatory service runtime checks pass, local Git is usable, initial root-commit secret-path/current-value checks pass within their recorded scope, and the GitHub backup matches the VM committed tip. Remaining pre-evaluation work is Ubuntu/42 VM/domain/browser access, peer review/defense rehearsal, and final documentation/secret/history/required-file checks in the actual evaluation submission repository after any later changes. No bonuses have been implemented. Last supplied stack state was all three containers healthy; Git operations did not stop them.
 
 ### Content and stop/start persistence procedure — retained for reproduction
 

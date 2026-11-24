@@ -36,8 +36,8 @@ Source: [Inception v5.4](../inception.md). Checkboxes describe completion, not m
 - [x] Real services run in the foreground with appropriate PID 1/signal behavior (2026-11-18: `mariadbd`, `php-fpm8.2`, and `nginx` as PID 1; prompt full-stack stop timings).
 - [x] Entrypoints do not use infinite loops or keepalive workarounds (`tail -f`, `sleep infinity`, shell as the main process); source uses bounded readiness checks and `exec`, and supplied PID 1 checks show the real daemons.
 - [x] Environment variables and a local `.env` are used as required (VM copy and successful Compose launches supplied).
-- [ ] Passwords are absent from Dockerfiles and tracked project files; real credentials and keys are ignored.
-- [x] Secret handling is documented in `secrets/README.md` and `DEV_DOC.md`; supplied inspection confirms scoped, read-only Compose secret-file mounts. The submission secrets/history audit remains separate and pending.
+- [x] Passwords are absent from the reviewed Dockerfiles/tracked source; real environment/secret paths are excluded. Initial local root-commit tree inspection and the exact-value scan against current password/private-key files passed (learner-confirmed exit 1, 2026-11-18); audit later changes before final submission.
+- [x] Secret handling is documented in `secrets/README.md` and `DEV_DOC.md`; supplied inspection confirms scoped, read-only Compose secret-file mounts. The initial root-commit secret-path/current-value audit passed; later changes and final remote submission remain separate checks.
 
 ## Required documentation
 
@@ -62,7 +62,7 @@ Only assess after the mandatory part works perfectly. Each added service needs i
 
 ## Submission and defense
 
-- [ ] Required files are included in the actual submission Git repository.
-- [ ] No secrets or runtime data appear in the submitted files or Git history.
+- [ ] Required files are included in the actual evaluation submission Git repository (local root commit `e9ce0ba` contained the 53 expected files; GitHub `main` now matches VM HEAD at `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. Final 42 evaluation-repository verification and later-note synchronization remain pending).
+- [ ] No secrets or runtime data appear in final submitted files/history (initial local root-commit file-path/current-secret-value audit passed; later documentation checkpoint and final remote/submission verification remain pending).
 - [ ] A peer has reviewed behavior and the learner can explain the implementation.
 - [ ] The learner can perform a small live modification and explain its effect.

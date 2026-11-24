@@ -98,6 +98,18 @@ Supplied VM output confirms both NGINX and PHP-FPM configuration tests succeeded
 
 **Verified from learner-provided VM output and browser report:** stop/start and forced recreation of all three containers recovered health, authenticated SQL/FastCGI, and certificate-verified HTTPS. Account IDs/roles, authentication-salt fingerprint, and original upload/thumbnail fingerprints matched before and after recreation; the test post and image loaded afterward. Both named volumes were retained. This supersedes the earlier pending persistence/recreation status. No new storage design was introduced. NGINX/WordPress automatic crash recovery, runtime inspection, and submission checks remain pending; see [evaluation evidence](EVALUATION.md).
 
+## Local VM Git repository established — 2026-11-18
+
+**Verified from learner-provided output:** the VM source copy is now a local Git repository, with root commit `e9ce0ba` on `master` containing 53 project files. The learner configured author identity locally after the first commit attempt failed; global Git configuration was not required. The commit list includes only `srcs/.env.example` and `secrets/README.md` for the environment/secret paths. This supersedes the earlier missing-VM-Git status, while the editor workspace's unusable mounted `.git` remains untouched. Committed-content secret verification, remote setup, and later-documentation synchronization remain pending. See [evaluation evidence](EVALUATION.md).
+
+## GitHub destination and SSH access — 2026-11-18
+
+**Accepted:** the learner created GitHub repository `JTLSchillereff/Inception` and explicitly authorized pushing the existing VM repository there, using branch `main`. Their follow-up requests SSH authentication from the VM; use remote URL `git@github.com:JTLSchillereff/Inception.git`. GitHub registration uses the VM user's public SSH key, while the private key remains under the VM user's `~/.ssh/`, outside project source and application secrets. Key registration, authentication, remote configuration, branch rename, and the push are planned, not verified. This GitHub copy does not establish submission to a separate 42 evaluation repository. See [evaluation evidence](EVALUATION.md).
+
+## GitHub push verified — 2026-11-18
+
+**Verified from learner-provided output:** `git rev-parse HEAD` and `git ls-remote --heads origin main` both identify `682140d7bf1b31dfa6541bd60eebbcfee7ef1811`. This establishes that the VM committed tip is on the chosen GitHub remote's `main` branch and supersedes the earlier pending/failed-push status. The root commit remains recorded as `e9ce0ba`; no later commit message is inferred. The matching-hash output does not expose the actual authentication protocol/key, and no private key or token has been recorded. GitHub backup completion is distinct from final submission to any separate 42 evaluation repository. Later-note synchronization, Ubuntu/42 access, peer review, and final evaluation-repository checks remain pending.
+
 ## Open decisions
 
 | Decision | What must be established |
