@@ -44,6 +44,8 @@ Base-image selection, initialization, storage, and local certificate handling ar
 
 ## Repository guide
 
+For study and quick lookup during evaluation, use the [evaluation cheat sheet](docs/CHEATSHEET.md): architecture, commands, short theory answers, implementation choices, and troubleshooting.
+
 | Path | Purpose |
 | --- | --- |
 | `inception.md`, `inception_assets/` | Original requirements and diagrams; retain unchanged. |
@@ -56,6 +58,7 @@ Base-image selection, initialization, storage, and local certificate handling ar
 | `docs/REFERENCES.md` | Official documentation and reading questions. |
 | `docs/EVALUATION.md` | Planned verification and recorded results. |
 | `docs/NOTES.md` | Learning notes and troubleshooting record. |
+| `docs/CHEATSHEET.md` | Compact study and evaluation reference tied to the implementation. |
 | `srcs/` | Application configuration and service build contexts. |
 | `secrets/README.md` | Instructions for ignored local credentials. |
 
@@ -64,5 +67,7 @@ Base-image selection, initialization, storage, and local certificate handling ar
 Start with the official [Docker Compose documentation](https://docs.docker.com/compose/), [Docker build practices](https://docs.docker.com/build/building/best-practices/), [NGINX TLS module](https://nginx.org/en/docs/http/ngx_http_ssl_module.html), and [PHP-FPM manual](https://www.php.net/manual/en/install.fpm.php). The [reference index](docs/REFERENCES.md) adds MariaDB, WordPress, storage, secrets, and release sources with questions to guide reading.
 
 ### AI use
+
+AI drafted the evaluation cheat sheet from the project source and recorded evidence; its command examples are references, not new VM validation.
 
 AI assisted with the subject, documentation, references, VM/Docker setup, and connecting the existing editor directory to the GitHub history while preserving local files. AI generated all three Dockerfiles, service configuration, startup/health code, password and TLS helpers, Compose source, and Makefile. Local shell/YAML/Make, template-rendering, and isolated credential-generator checks passed. The learner supplied all three image builds and healthy service states, certificate generation/validation, and HTTPS homepage success, alongside earlier account, storage, SQL/FastCGI, and database crash-recovery evidence. The learner also confirmed browser homepage access and administrator login. The learner supplied successful NGINX/PHP-FPM configuration checks and allowed/forbidden TLS protocol results. Full-stack persistence through forced recreation passed with retained accounts, salts, uploads, and browser post/image access; WordPress automatic crash recovery also passed; NGINX automatic crash recovery also passed, so all three services have recovery evidence. Private-file and routing checks also passed; the initial local Git secret-path/content audit passed; fresh VM/browser checks and the current-credential history audit passed on 2026-11-24; the separate evaluation repository, Ubuntu/42 access, and peer review remain pending. Review and understand generated material and seek peer review before evaluation.

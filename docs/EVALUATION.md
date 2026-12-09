@@ -35,6 +35,12 @@ Do not use data deletion as the default test reset. Design the initial setup, re
 
 Add an entry only after executing the check. Keep output concise and redact confidential values.
 
+### 2026-12-09 — Evaluation cheat sheet source review
+
+**Assistant-executed editor checks:** reviewed [CHEATSHEET.md](CHEATSHEET.md) against the Makefile, Compose definition, service Dockerfiles, entrypoints/configuration, and existing VM evidence. Local document links, navigation anchors, code-fence balance, and the required README first line pass. Dry-run expansion of the documented Make targets and `git diff --check` pass. The sheet includes expected results, bootstrap/persistence explanations, short theory answers, and troubleshooting; README links it and discloses AI drafting.
+
+**Scope:** documentation only. Docker is still absent from the editor PATH; no new image build, Compose runtime validation, or VM/browser check was performed. Existing validation statuses and pending peer review, defense rehearsal, Ubuntu/42 access, and final submission checks are unchanged. Documentation needs Git synchronization to the VM, with no service rebuild required.
+
 ### 2026-11-10 — VM identity and SSH (learner-reported)
 
 The learner reported successful SSH access to their VirtualBox VM and supplied:

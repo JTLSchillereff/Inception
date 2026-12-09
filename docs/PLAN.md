@@ -49,6 +49,7 @@ The learner is currently on Windows at home and will copy reviewed source into a
 - [x] Complete mandatory service runtime checks inside the VM, including TLS, users, network/mounts/PID 1, persistence, automatic crash recovery, and tested routing/private-file protection. Make/documentation source review has passed; the final submission copy and final checks remain separate and pending.
 - [x] Review README/operator/developer instructions against source, supplied VM evidence, and the confirmed login; distinguish executed procedures from source-reviewed/dry-run targets (2026-11-18). VM synchronization is now learner-reported; inclusion in the final submission copy remains pending.
 - [ ] Review requirements with a peer and rehearse the defense.
+- [x] Draft a compact [evaluation cheat sheet](CHEATSHEET.md) from source and recorded evidence (2026-12-09); rehearsal and peer review remain pending.
 - [ ] Consider bonuses only after the mandatory stack passes all checks.
 
 ## Working method
