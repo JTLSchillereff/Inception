@@ -1,0 +1,1284 @@
+﻿A picture containing outdoor, swimming
+
+Description automatically generated   
+
+THE 
+HITCHHIKER'S 
+GUIDE TO 42 LISBOA & 42 PORTO
+Last edit: December 2025
+________________
+Contents
+Welcome to 42 Lisboa and 42 Porto        4
+Part 1: General Guidelines        6
+1. The Code of Conduct        6
+2. Violation of the Code of Conduct and Strike System        8
+a. Misbehavior, Suspension, and Expulsion        9
+b. Disciplinary Sanctions (TIG and Strikes)        9
+c. Community Service - TIG        11
+3. Privacy and Intellectual Property        11
+a. Consent to the processing of personal data and assignment of image rights        12
+4. Official communication about AI tools        13
+Part 2: Life on Campus - Facilities and Rules        15
+1. Campus Access and Identification        15
+a. 42 Lisboa- Access Protocols        15
+b. 42 Porto- Access Protocols        16
+c. Student Card & Laynard        17
+2. Accessibility        17
+3. Shared Building rules        18
+4. Cluster rules and etiquette        20
+5. Pantry Rules        20
+a. 42 Lisboa - pantry rules        20
+b. 42 Porto - pantry rules        21
+6. IT Rules & Storage        22
+a. Sgoinfre        23
+7. Access to the campus during Piscine        25
+Part 3: Student Support        27
+1. Open Hours        27
+Student Well Being Specialist        28
+2. Communication        29
+a. How to report problems on Slack        29
+b. Communication Rules        30
+c. How-To Link intra account to Slack        30
+3. Medical Leave:        31
+4. Documents and Statements:        31
+a. Available Statement Types and Usage        32
+b. IEFP        33
+c. DGERT Certificate        34
+Part 4: Evaluations & Academic Integrity        35
+1. Peer-to-peer Evaluation Rules        35
+How to behave as an evaluator        36
+2. Exam Rules        37
+Registration & Access        37
+Devices & Belongings        37
+Special requests & Illness        37
+During the Exam        38
+Attendance & Cancellation for students (not applied to Piscine)        38
+3. Cheating and Fraud Policy        38
+What happens if you cheat        39
+4. The Norm V4        41
+Part 5: Student Journey        43
+1. Common Core        43
+a. Holy Graph        43
+b. Paced System        43
+c. Freeze Periods        45
+d. Group Projects        46
+e. Evaluation point sales        47
+2. Learning Agreement & Balance Meetings        48
+a. Learning Agreement        48
+b. Balance Meetings        48
+3. Events        48
+4. ASTRA        49
+5. Graduation        49
+6. After the Common Core        49
+7. Professional Work Experience - Project        49
+8. Alumni        53
+Part 6: Community and Engagement        57
+1. Community Meetings        57
+a. Ducking Ducks Pins        57
+2. Coalitions        58
+3. Students’ Association        59
+Bylaws of the Students’ Association of 42 Lisboa and 42 Porto        60
+Benefits for the Student Association        64
+4. Student Clubs        65
+5. Ford Program        69
+a. Ford Express        69
+b. Ford Program        71
+6. Achievements        73
+7. ₳ltairian Dollar & Shop        74
+Part 7: Resources & Administration        75
+1. Merchandising        75
+2. Transfer to another 42 campus        76
+3. Visiting another campus        77
+4. Benefits from being a 42 student        77
+a. Santander Academy        78
+b. Co-pilot Pro        78
+c. Hack The Box        78
+d. GitHub Education Pack        78
+e. AI Engineer - Starter Pack        79
+f. Stack Overflow        79
+g. VivaGym        79
+h. Unidays        80
+i. DELL        80
+j. Cursor        80
+k. Microsoft for Startups        80
+l. Google Cloud        81
+5. How to Donate 1% of Your IRS to 42        81
+________________
+Welcome to 42 Lisboa and 42 Porto
+Hey students! 
+You are about to dive into a great adventure. Congratulations on reaching this far: now is the time to swim hard and dream big! Let the real fun begin.
+The Hitchhiker’s Guide to 42 Lisboa and 42 Porto aims to give you the necessary information to help you float. Why a Hitchhiker's Guide? Well, like hitchhiking, the journey - enrolling in 42 Lisboa or 42 Porto - is as fun and educational as the destination and is best enjoyed if you are not alone.
+This guide is a work in progress. So, if you have any question or suggestion, do not hesitate to email them to Marvin - marvin@42lisboa.com or marvin@42porto.com! The Bocal will let you know of any changes, via Slack.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Part 1: General Guidelines
+This section establishes the culture and the boundaries of the community.
+1. The Code of Conduct
+We hope you are as excited to be part of 42 Lisboa and 42 Porto as we are. Making it inspiring, unique, and pleasant depends on all of us! We want everyone to feel welcome and respected at 42 Lisboa and 42 Porto. It is a place where we can make wonderful things happen.
+For that, there are rules and responsibilities that we should adopt. Take it as a guide to make 42 Lisboa and 42 Porto a place where you can be and become your best self.
+Be respectful
+Always treat your peers, the staff, and everyone in 42 Lisboa and 42 Porto (and in your life) with respect. We uphold a zero-tolerance policy towards harassment or discrimination of any kind based, but not exclusively, on sex, origins, ethnicity, beliefs, physical appearance, or lifestyle choices. Stay friendly even in situations of frustration, we expect you to stay friendly and to focus on helping your peers to resolve issues and learning from it.
+Be open and polite
+You will quickly notice that helping your peers makes you a better person, a more rounded professional, and a better programmer. Do not wait to be asked for help – be initiative-taking. Remember that you are all in this together: there is no competition. 
+Be honest
+Honesty always! If you must redo a project, that is completely fine, and if you cannot explain it yourself you will be considered a cheater. Please always remember you are your worst enemy! Cheating does not make any sense.
+
+
+
+
+Be mindful of the space of 42 Lisboa and 42 Porto
+The campus is going to be your second home. It means it is also your responsibility to take care of it. In this document, you will find rules to ensure we preserve and make the best use of the space: respect them always!
+Be online and offline
+Remember that you are not the only one behind a computer. If you want to ask someone something, talk with them in person. We also expect you to socialize with each other – many long-lasting relationships, both personal and professional, arise when studying. So be open and engage with your peers.
+🥽 And as you learned in your piscine:
+Don't panic!
+It will only stop you from finding answers and solutions. Be aware that you can do whatever you want to achieve. If you cannot find the answer, you know, when in doubt... The answer is... 42!
+Seek excellence!        
+You are going to work on projects. It is necessary to both understand the objective and then complete the project. Use your understanding and bring all your compassion and enthusiasm to the evaluations - this is the part when you are going to learn the most with each other.
+And now, a friendly advice: Don´t give up and learn from your mistakes!
+When navigating through technologies and innovations, it's important to understand that you won't always have all the answers immediately at your disposal. However, this shouldn't be perceived as a setback. The hallmark of great developers lies in their adeptness at handling errors, frustrations, and mistakes while persistently seeking out the optimal solutions.
+
+
+
+
+Please also keep in mind that we have zero tolerance for:
+* Messages or interactions that are insulting, violent, threatening, offensive, degrading, sexually charged, or maliciously intended, even if they are humorous.
+* Xenophobic, revisionist, war crime apologia, discriminating or inciting hatred against a person or a group of people.
+* Posting and/or sharing other people’s personal information.
+* Unwelcome sexual attention.
+* Any kind of harassment of others. In general, if someone asks you to stop, then stop.
+* Any behavior or content that breaks Portuguese law.
+* Any request for help with piracy/hacking (outside the pedagogical scope, and respecting regulation), counterfeiting, and in general, any infringement of an intellectual property right (copyright, neighboring rights, databases, designs, patents, trademarks ...).
+2. Violation of the Code of Conduct and Strike System
+We want 42 Lisboa and 42 Porto to be as safe and as pleasant of a study environment as possible for every member of our community. If you see or live in any situation where you believe someone is violating the Code of Conduct, point it out to them in a friendly way.
+If this doesn’t work or you don’t feel comfortable doing so, you can report it directly to the staff in person or by email to [marvin@42lisboa.com] or [marvin@42porto.com], or anonymously using the Whistleblower Channel (here for 42 Lisboa) (here for 42 Porto). All reports will be handled with care while respecting the privacy of those who raise a concern.
+The school operates under a formal Strike System for severe or repeated violations of the house rules.
+* The Process: A strike is only issued when at least three members of staff agree that the action is justified. Students are notified via their official email, and the strike is recorded in their internal file.
+* Expulsion Thresholds: Students are expelled after receiving 3 strikes. However, the policy for Pisciners is much stricter: they may be expelled after just 1 strike.
+* Grave Misconduct: In cases involving illegal, dangerous, destructive, or violent behavior, as well as any form of harassment, the school reserves the right to expel a student or Pisciner instantly, regardless of their strike count. Illegal acts will result in police notification.
+
+
+1. Misbehavior, Suspension, and Expulsion
+Misbehavior encompasses any action that violates the school's code of conduct and regulations. Additionally, any behavior deemed inappropriate for the school environment, even if not explicitly outlined in the rules, will not be tolerated.
+Students who fail to adhere to appropriate behavior guidelines will face consequences ranging from community service to suspension or expulsion, depending on the severity of the infraction. Prior to suspension or expulsion, a meeting with the school management will be held.
+2. Disciplinary Sanctions (TIG and Strikes)
+The following table outlines the updated consequences for misbehavior
+Infraction Type
+	Some Examples
+	Consequence for Students
+	Consequence for Pisciners
+	Minor / Occasional
+	Misusing #bocal, eating in clusters, feet on chairs, improper IT port use
+	2h Community Service (TIG)
+	2h Community Service (TIG)
+	Social / Minor Behavioral
+	Posting on walls outside designated areas, dress code violations.
+	4h TIG + 1 Strike
+	4h Community Service (TIG)
+	Repeated Social / Minor
+	Recurring minor behavioral issues.
+	Double TIG + 1 Strike
+	Double TIG
+	Significant Behavioral
+	Animals on campus, unauthorized commercial activity, sleeping/napping, IT resource misuse.
+	4h TIG + 1 Strike
+	Immediate Expulsion
+	Repeated Serious Behavioral
+	Recurring significant behavioral issues.
+	8h TIG + 1 Strike
+	-
+	Misbehavior toward Staff
+	Shouting, insults, harassment, defiance, constant rudeness.
+	60-day Suspension + 8h TIG + 2 Strikes
+	Immediate Expulsion
+	Grave Misconduct / Theft
+	Violence, harassment, illegal acts, weapons, drugs, or theft.
+	Immediate Expulsion
+	Immediate Expulsion
+	Slack Violations (Repeated)
+	Not using English, wrong avatar, or not using threads after a warning.
+	2h Community Service (TIG)
+	2h Community Service (TIG)
+	During a suspension, students will temporarily lose access to campus facilities, intra and communication platforms such as Slack. They must give their student card to the staff. Upon completion of the suspension period, a follow-up meeting with the school management team is required to discuss goals and reaffirm commitment to the school. Access privileges and the student card will be reinstated, and students may be required to schedule community service.
+If your acts lead to expulsion, all your accesses to campus, intra, and slack will permanently be deactivated. You will be asked to return your student card.  
+It is important to bear in mind that while there is no tuition associated with being a 42 student, there are costs involved for the school. In addition to infrastructure, staff, and amenities, both 42 Lisboa and 42 Porto also provide monthly insurance coverage for students on campus, and they are required to remit a fee to the 42 Network every three months throughout their active enrollment at the school.
+3. Community Service - TIG
+When a student does not follow the rules and  harms the community, the staff may decide on hours of community service - TIG. The goal is for you to give back time to the community. Usually, community service can last from 2h to 8h depending on the kind of misconduct. When you get community service, your intra account will be frozen. It will be unfrozen as soon as you schedule your community service. On the day you schedule your TIG, you should go to Bocal at 2:30pm and find out what task was assigned to you.
+
+Once you have completed your community service, you must return to Bocal to provide feedback and allow the staff to validate the completion of your community service. If there is no staff member present at Bocal at that time, you must send a message on Slack to the staff member who assigned the task to you.
+Users must follow information and decisions from the staff. Any disagreement should be sent to either marvin@42lisboa.com or marvin@42porto.com. The staff holds the right to penalize, from community service to a definitive exclusion of 42 Lisboa and 42 Porto, any person who does not respect The Hitchhiker’s Guide to the Students at 42 Lisboa and 42 Porto.
+3. Privacy and Intellectual Property
+We prioritize your privacy at 42 Lisboa and 42 Porto. Our Privacy Policy, available on our websites, outlines our careful handling of personal data for applicants and students. It details the reasons and methods for collecting and utilizing personal data, as well as individual rights. This policy applies to any personal data submitted via the website's contact form.
+42 Lisboa and 42 Porto reserves the right to make communications about and promote any work from its students, created within their course at the school. This would be used to give positive exposure to the 42 Lisboa and 42 Porto communities, but only after previously approved by the students who have created it.
+Any source code, or related products, made by you as part of your studies and through the knowledge or use of techniques, means, or data provided by 42 Lisboa and 42 Porto, remain your exclusive property.
+42 Lisboa and 42 Porto cannot claim any ownership or intellectual property over your work, or over any company you found about your studies at 42 Lisboa and 42 Porto. Similarly, 42 Lisboa and 42 Porto cannot be held accountable for any company you found about your studies at 42 Lisboa and 42 Porto.
+You are not allowed to share any private or sensitive information from 42 Lisboa and 42 Porto or any associated entities without first getting permission from the staff. This covers everything from the school logo to documents or educational materials created by 42. It also includes any files or data related to the school, its students, staff, and partners of 42 Lisboa and 42 Porto.
+If you have any questions, comments, or complaints about our Privacy Policy, write to dpo@42lisboa.com or dpo@42porto.com. 
+1. Consent to the processing of personal data and assignment of image rights
+From May 2023 onwards via apply or during the ID Check, you declared (or not) the consent and authorized that, under the terms and for the purposes of Article 79, 1 of the Portuguese Civil Code, Associação 101010 Portugal, NIPC 515722812, with headquarters at Av. Infante Dom Henrique 143 1º, 1950-406 Lisboa (hereinafter referred to as 42 Lisboa and 42 Porto), captures, uses, reproduces, and disseminates your image, obtained by any means, for the promotion of 42 Lisboa and 42 Porto.
+You further declared that you do not owe any consideration or remuneration for the assignment of your image rights, as well as for the authorization to capture, edit, fix, reproduce, and disseminate your image, under the terms referred to in the previous paragraph, and that as such, you will not require any payments or credits.
+Specifically, concerning the processing of personal data carried out for the purposes and with the grounds contained in this document, I declare to be aware of that.
+* Your data (image) will be processed exclusively for the purposes indicated above by 42 Lisboa and 42 Porto, as data controller, and, according to the legislation on the Protection of Personal Data, you may exercise the rights of access, rectification, erasure, opposition, limitation, and portability, if applicable, requesting it in writing by e-mail to reachus@42lisboa.com or contact@42porto.com whose effects will take place within thirty (30) days from the date of its reception and in any case, you must prove your identity and specify the right or the rights you intend to exercise;
+* If you believe that there has been a breach of any of your rights, you also have the right to file a complaint with the Comissão Nacional de Proteção de Dados (CNPD).
+4. Official communication about AI tools
+We bear witness to the recent truly groundbreaking progress in the field of Artificial Intelligence (AI): one cannot be indifferent to the capabilities of tools such as DALL-E, Github Copilot, or, more recently, ChatGPT. The potential to automate certain tasks and functions, which are currently performed by software developers, is obvious: nevertheless, we also truly believe it is not (yet, nor shortly, if ever) a replacement for software developers. While AI can perform some tasks faster and more accurately than humans, it is not capable of the kind of creative problem-solving and critical thinking that is essential to the art of programming. Instead, we believe it is more likely to complement the work of programmers and make their jobs more efficient and effective.
+However, both staff and students of 42 need to understand how AI can help your learning process before it harms your progression (even if it looks like you are moving forward faster). It's crucial for you to actively engage with the projects and participate in your learning process (and your peers’), rather than just relying on AI tools to give you all the answers (even if, again, it initially seems easier).
+Here are a few ways that you can learn effectively even if you access AI tools:
+Make sure to keep asking questions and seeking clarification on concepts you don't understand with the help of your peers and other sources of information. It is critical to engage with the material to promote an active understanding of concepts (plus, these tools will rarely let you know of their made-up responses);
+Don’t abstain from experimenting with code and trying out different solutions to problems. This will help you to learn through trial and error while ensuring you don’t lose the creative edge, so fundamental to the art of programming;
+We reinforce that it is essential to work together and discuss your ideas and solutions with your peers. Not only will you learn from each other, but you also develop your communication and teamwork skills - and this is crucial for the job market;
+Reflect on your coding endeavors, and think about what you have learned and how you can apply the 42 projects to real-world situations. This will help you to consolidate your knowledge and understand the relevance of what you are learning.
+Of course, keep in mind that cheating is not tolerated in any form: copying and pasting code or solutions from online sources, or other students’ work, qualifies as such. You must understand and be able to explain your solutions: be rigorous in your evaluations and require your peers to explain their solutions and how they arrived at them. This will help you to assess whether your peers truly understand the project and the tools they have used. 
+Again, it will not help you or your peers to understand a project and still move forward: it does not benefit anyone to pretend to have learned something one is barely grasping to understand.
+We are keen on the changes provoked by the AI uprising - and even quite excited to see how the programming world, and other areas of the job market, will react to it. But we are quite aware that AI is just another tool among many, and should be used in its appropriate contexts to achieve optimal results. 
+These tools are available online and are a direct support when it comes to writing software and code. The 42 curriculum is designed to help you to become the best software developer you can be; thus, the official 42 Network recommendation is to use these AI tools only when in the job market. We hope you will focus on learning all the important concepts that 42 has to offer, and later use your creativity and problem-solving skills to stand out in a market full of AI tools.
+________________
+Part 2: Life on Campus - Facilities and Rules
+A practical guide to the physical space and technical environment.
+General rule: When it comes to the proper use of the school’s resources, you should assume that anything that is not explicitly authorized is prohibited. If you are in doubt about whether a certain use is allowed or not, ask the staff first!
+1. Campus Access and Identification
+1. 42 Lisboa- Access Protocols
+The 42 Lisboa campus is located at Beato Innovation District complex inside the Factory Lisbon Building - Avenida Infante Dom Henrique nº143, 1950-406, Beato, Lisboa.
+
+At the campus entrance, there is a Lounge and pantry for events. The Students Pantry has a dining area, equipped with fridges and microwaves. 
+In the same area, you will find the Club’s Room, which can be used by students whenever available. 
+Please check the booking schedule and reserve the room in advance using this link: Club’s Room Booking Schedule 
+Right next to the pantry is the Bocal, where you can usually find the staff. On the opposite side of the space are Cluster 1 and Cluster 2. Throughout the floor, there are also 3 Phone Booths (between the Lounge and the Students Pantry) and 2 Secret Seats (between Cluster 1 and Cluster 2) for more private work with your laptop. Additionally, there are 6 bathrooms.
+Please do not use the elevator, except if you have reduced mobility. It's a good way to exercise your legs.
+The campus is a space used by a significant number of people, and everyone’s contribution is necessary to keep it clean and organized, as well as to control maintenance costs. For example: pay attention to any unnecessary lights and turn them off, please maintain your workspace and other spaces you use the cleanest possible when you leave. 
+Air conditioning controls are for Facilities only. If you need the temperature adjusted, please request it via the #42lisboa_Facilities slack channel.
+The building also has a terrace that you can access from 8am until 7pm. You can have lunch at the terrace but it's mandatory to leave everything clean. Parties at the terrace are forbidden except when promoted by 42 School Staff. 
+42 Lisboa is committed to being accessible to all people that visit or enroll in the course. Following this commitment, we can provide two colored keyboards with increased contrast and letter font size to facilitate your typing. If you want to use them, just inform Bocal.
+The campus is equipped with an elevator that allows students with reduced mobility to move between floors, as well as two mobility accessible toilets. The campus is open 24 hours, 7 days a week, 365 days per year (with some exceptions that will be communicated beforehand). Your schedule is your responsibility.
+Access to the building is strictly limited to registered students. That means that as a student, you cannot facilitate entry to people from outside 42 Lisboa, without previous authorization from the staff. If you would like to invite someone over, please ask the staff (and wait for confirmation) on the #Bocal channel. You should present your request at least 2 working days before the visit.
+Access to the Building
+* Through Avenida Dom Afonso Henrique, 143: 24h, but from 7pm until 8am the doors are closed and you need to knock so the security guard can open the door.
+* Through Rua da Manutenção 71: from 7am until 2am.
+Note: the Building (factory) exterior doors are open free from 8am till 7pm. Outside these schedules you will need to knock on the door so the security guard can open it and show him your card - if the security guard is not there, just wait a bit; he'll be there soon.
+42 School door floor Access Schedules:
+Main door floor entrance: 24h
+Facade/Exterior Doors: from 07AM till 8PM
+2. 42 Porto- Access Protocols
+The 42 Porto campus is located at Rua de Latino Coelho 85, Floor -2, in Porto. The student entrance is at Rua de Santos Pousada 1087, 4000-075 Porto. Always enter and leave the campus through this door.
+The whole campus is on one floor. You'll find Cluster 1, Cluster 2 (the silent cluster), the Auditorium, the Lounge, the pantry, the meeting rooms, two outdoor areas and bathrooms.
+Please always leave the spaces clean and respect the other people.
+Getting here
+* Metro: Marquês station (Line D) is an 8-minute walk away.
+* Bus: the closest stop is at Rua de Latino Coelho 323, a 3-minute walk away.
+* Bike: you can park your bike at Rua de Latino Coelho 465 or at the Marques Metro Station.
+Access to the Building
+The campus is open 24 hours, 7 days a week, 365 days per year (with some exceptions that will be communicated beforehand). Your schedule is your responsibility.
+Outdoor areas
+* Outdoor area next to Cluster 1: open from 8am to 7pm. It is locked after 7pm, so do not stay there after that time or you will be locked out. Smoking is not allowed in this area.
+* Outdoor area next to the pantry: this is the smoking area, and you can access it at any time. Always use the ashtrays, and keep the noise down out of respect for our neighbours.
+
+
+
+
+3. Student Card & Lanyard
+Access to the campus is done with your Student Card - your card, and your card only. In Porto, you will need it to enter through the Rua de Santos Pousada door and to access the campus on Floor -2. In Lisbon, it will give you access to the 2nd Floor.
+It is mandatory that you use your card in the lanyards that were given to you, at all times. In case of loss or if it stops working, please contact Bocal immediately to issue a new one.
+ The cost of issuing a new Student Card is 5€.
+Access to the building is limited to registered students and applicants.
+2. Accessibility
+42 is committed to becoming accessible to all people that visit or enroll in the course. We are improving our accessibility to reduced mobility, etc. Nonetheless, we know this is still ongoing work.
+Following this commitment, we can provide two colored keyboards with increased contrast and letter font size to facilitate your typing. If you want to use them, just inform Bocal.
+Access to the campus is done via a door triggered by a magnetic card. If needed, the students can ring the bell next to the door, on its left side. The toilets, as well as the pantry, are accessible.
+Note: All students will receive one pair of noise-filtering earplugs whenever they start their journey at 42. It will be given only one pair per student.  It can be used during exams as well.
+3. Shared Building rules
+The building where the 42 Lisboa & 42 Porto campuses are located is a shared space where the following rules must be respected:
+* You can't bring alcohol to the building. Use, possession, or transfer of any illicit substances whatsoever, inside the campus or in the immediate vicinity is forbidden. It is forbidden to enter the building or its immediate vicinity under the influence of alcohol or drugs.
+* The possession or use of any weapon on the premises, regardless of type, is strictly prohibited and will result in immediate and permanent exclusion from the building, with no right of appeal. 
+* When smoking, always make sure to use the available ashtrays, and never pollute the surrounding area.
+* During the night, if you go outside the school, watch out for the noise. It is forbidden to gather outside in loud conversations. Be mindful of the resident neighbors (there are other entities in the building) and absolutely cannot be disturbed.
+* No animals are admitted inside the building (except for guide dogs).
+* It is forbidden to engage in any commercial activity in the building without being previously approved by the staff.
+* You cannot post information on the walls or anywhere other than the designated areas. Whiteboards are only for programming-related topics or events promoting.
+* In Lisbon, please refrain from using the bathroom on the building’s ground floor.
+* Any theft to the detriment of the school will be the subject of legal and civil proceedings. 42 declines any responsibility in the event of loss, theft, or deterioration of any personal objects of any nature deposited by the students in its enclosure.
+* Any voluntary material damage will be subject to disciplinary sanctions and the amount of damage will be borne by those responsible.
+* Please remember to dress appropriately and always wear shoes. Always be respectful of others and mindful of their comfort and personal space. 
+We are a community! 
+* The campus is under video surveillance. According to the law, the recordings will be deleted after 30 days. However, if a security camera has recorded a particular incident, we may keep the recording long enough for the incident to be investigated.
+* There is a security and cleaning team on the building. Respect them always.
+* It is forbidden to sleep or nap in the building.
+* You cannot light or use fire at the school.
+* The fire instructions, and a map of fire extinguishers and emergency exits are posted on every floor, right next to the emergency staircase. 
+Keep all emergency signage visible and unobstructed.
+Previously announced fire drills might happen.
+   * Any accident or incident occurring in the building must be immediately communicated to the security guard and a staff member by any witness of the incident. 
+             In Porto, the first Aid Kit is available on the bookcase in the Lounge.
+ In Lisbon, the first Aid Kit is available in the storage room.
+             If you used it, let the Bocal know.
+   * We also have an AED (Automated External Defibrillator) available for emergencies. However, only staff members who have undergone the proper training are authorized to use it. 
+Please keep this pathway always clear and unobstructed.
+   * In case of a fire: Do not try to put out the fire yourself. Fire extinguishers and hose reels are used by trained staff only. Leave the area, close the doors behind you and tell a staff member immediately. Only when no staff are on campus, for example at night or at weekends, press the nearest fire alarm button yourself and call 112. 
+   * You can never use the emergency door on the campus for any reason other than its explicit purpose - emergencies.
+   * 42 Lisbon: The Self-Protection Measures are available here and should be reviewed by everyone. We will conduct one fire drill twice a year. While we’ll let you know the week it will happen, the exact day won’t be disclosed. All students are expected to be prepared and to cooperate with the staff during the evacuation.
+   * 42 Porto: The Self-Protection Measures are available here and should be reviewed by everyone. We will conduct one fire drill once a year. While we’ll let you know the week it will happen, the exact day won’t be disclosed. All students are expected to be prepared and to cooperate with the staff during the evacuation.
+   4. Cluster rules and etiquette
+The 42 campuses have cluster areas where the following rules must be respected:
+   * You cannot consume any drinks (including coffee) or food in the cluster, except for plain or unflavored sparkling water. It must be stored in a closed container (a bottle or lidded cup). This bottle must stay on the floor or in your bag. Never put it on the desk or anywhere else.
+   * Do not run or rush inside the clusters - or anywhere in the school.
+   * When working in the cluster, you are expected to regularly engage in conversations with your peers. However, remember to always respect your colleagues and avoid yelling - be mindful of the noise. If you want to listen to music, videos, or any media you must use earbuds.
+   * Cluster 2 is the silent cluster. It is a space for focused work and for students who are sensitive to noise and overstimulation. Evaluations, group projects and group conversations are not permitted there. Please respect the decibel meter and keep noise to a minimum. Move discussions or gatherings to Cluster 1 or another area of the campus. 
+   * If you are done with your day or leaving the cluster for more than 15 min, you need to log out of the computer and clean your working area. This means putting your chair back, and keeping the keyboard, mouse, and computer screen clean and tidy. 
+   * For safety reasons, please do not walk barefoot or wear flip-flops on campus.
+   * Do not put your feet on top of chairs or desks (or any other place other than the floor).
+   * Respect basic hygiene.
+   * Lost & Found: You should deliver any item that is found (by staff or students) to a staff member in the Bocal and also let everybody know on Slack by posting a photo of the item. If the Bocal is not available, please leave it at one of the cleaning stations (the small black tables). 
+
+
+   5. Pantry Rules 
+   1. 42 Lisboa - pantry rules
+   * The pantries are equipped with fridges, kettles, and microwaves where you can save and heat the food you bring to school. Take diligent care of them. The pantries also have cleaning materials for you to wash your dishes, but you must bring your dishes and cutlery.
+   * The pantry area is for you to take breaks, have a coffee or a small snack, and socialize, restoring your energy.
+   * As soon as your meal is finished, clean up with the cleaning materials supplied immediately. This includes and is not limited to, the sink, microwaves, toaster, plates, cutlery, countertop, and table.
+   * As for the fridges, it is your responsibility to make sure there isn’t old food stored there. We do not enjoy throwing things away, so help us to keep the fridge clean.
+   * Please do not leave plastic bags, open cans or bottles, or uncovered/unsealed food inside the fridge.
+Anything left in these conditions will be disposed of immediately.
+
+
+      * The fridges are emptied on Fridays between 5-6 pm. Remove your food before the date, as otherwise everything inside it is thrown away, Tupperware’s or dishes included.
+      * There is a designated box inside the fridge for refrigerated medication only. Please do not store anything else in it.
+      * Never leave garbage anywhere on the premises of the school. The school has recycling bins available in the pantry. Please be environmentally responsible: reduce, reuse, recycle, and never leave your trash behind. The trash bins inside the cluster are exclusive for disinfecting material.
+      * Please be mindful of how you use the dishwasher.
+      * Avoid using the pantry when the cleaning crew is working in it.
+
+
+Vending Machines
+      * In the Students Pantry you can find vending machines with a variety of food and beverages available.
+      *  If the machine is not working or the food is stuck, please contact the number on the machine directly to report it or request for a reimbursement.
+      * If you have suggestions for products or alternative solutions that you would like to have on the vending machines, please reach out to the facilities team on slack at 42lisboa_facilities.
+
+
+      2. 42 Porto - pantry rules
+The pantry is equipped with fridges, microwaves, a kettle, dishwashers and a water filtration system, so you can store and heat the food you bring to school. Take good care of them, and use the dishwashers with care.
+The pantry is for taking breaks, having a coffee or a meal, and socialising to restore your energy.
+      * As soon as your meal is finished, clean up straight away with the cleaning materials provided. This includes, but is not limited to, the sink, microwaves, toaster, plates, cutlery, countertop and table.
+      * Clean the microwave after using it.
+      * It is your responsibility to make sure there is no old food in the fridge. We do not enjoy throwing things away, so help us keep the fridge clean.
+      * Label your food with your name and the date.
+      * Do not leave plastic bags, open cans or bottles, or uncovered or unsealed food in the fridge. Anything left in these conditions will be thrown away immediately.
+      * The fridges are emptied and cleaned every Friday at 5pm. If you are saving your dinner there, take it out beforehand, as otherwise everything inside is thrown away, lunchboxes and dishes included.
+      * There is a box inside the fridge for refrigerated medication only. Please do not store anything else in it.
+      * Never leave rubbish anywhere on the school premises. The recycling bins are next to the vending machines. Please be environmentally responsible: reduce, reuse, recycle, and never leave your rubbish behind. The bins inside the clusters are only for disinfecting material.
+      * Avoid using the pantry when the cleaning crew is working in it.
+Vending Machines
+In the pantry, you'll find snack and coffee vending machines. If there is a problem with a machine, contact 932 664 072 directly, preferably by WhatsApp.
+If you have suggestions for products you would like to see in the vending machines, let us know in the #42porto_facilities Slack channel.
+
+
+      6. IT Rules & Storage
+We consider, as IT resources, computers, servers, wired or wireless networks, computer peripherals, or software provided by 42. The following applies to any interactions with 42 Lisboa and 42 Porto’s IT resources on-site or through an external channel. It also applies to the possible use of private IT resources through the school's Wi-Fi network.
+      * Identification is done by your “user” linked to at least one password. You are the only one responsible for your password security. 
+      * It is forbidden to use identifiers and passwords from another user, with or without their approval.
+      * 42 Lisboa and 42 Porto do not store your password. In case of loss, you will need to restore it.
+      * Any IT vulnerability or faulty behavior found must be reported to Bocal. Failure to do so and/or abuse of said vulnerability will lead to administrative sanctions.
+      * You can never plug any device into the 3.5 jack ports: it usually gets damaged and breaks easily. The school has USB to-jack adapters on each computer that you need to always use. You can also use Bluetooth headphones.
+      * You can never plug any device into the USB, HDMI or cards reader.
+      * It is forbidden to rotate the school’s computer screens.
+      * Never turn off the computers without explicit authorization from the staff.
+      * You cannot unplug, move, or turn off the hardware (power cable, ethernet, USB audio jack adapter, ...). If you want to use your keyboard or mouse, you should let the staff know beforehand in the #bocal slack channel. (only applies for students, not piscine)
+      * You can never charge your phone on the school’s computer.
+      * It is forbidden to play games on the school’s computers (even chess).
+      * Each workplace and school’s computers are essential materials for students’ progress; use them wisely.
+      * If you want to clean the screen, make sure to use the proper equipment (spray & towel) - please ask the Bocal. If the keyboard or mouse stop working, send this to the #42porto_bocal slack channel. 
+
+
+      1. Sgoinfre 
+The sgoinfre directory is intended solely for temporary storage and must not be used to store important or permanent files. All contents are systematically deleted every Monday at midnight as part of scheduled maintenance. Students are fully responsible for backing up any necessary data.
+Our shared storage is currently full - almost 3TB of usable space is being consumed, primarily by abandoned virtual machines (VMs) or random files.
+To ensure fair and efficient use of shared resources, the following policies apply:
+      * A soft storage limit of 20GB per student (no exceptions).
+      * Dynamic Storage Allocation is mandatory. Do not fill disks with random data, even when using encryption*.
+      * Delete obsolete files (such as unused ISO images) as soon as they are no longer needed.
+      * Common Core Students may only use the Storage for the following projects:
+      * Born2beroot
+      * Inception
+      * Transcendence
+      * 42 Advanced Students still have the 20GB limit, but will be subject to an activity check instead, based on:
+      * Logtime
+      * Evaluations
+      * Experience
+      * If the period of inactivity is longer than 2 months, the student’s files will also be deleted.
+*Below you have an example on how to apply this policy.
+Dynamic Storage Allocation:
+Leave the option pre-allocate full size unchecked:  
+Cancel filling the disk with bloat:
+When encrypting the disk click the cancel button as soon as possible as show below:
+  
+
+
+
+Please note:
+Users are fully responsible for backing up any necessary data before Monday. Failure to do so will result in irreversible data loss.
+
+
+7. Access to the campus during Piscine
+The Piscine may feel a bit out of the ordinary at first. The peer-to-peer learning method means that the staff cannot answer questions about the content of the curriculum, nor you. For some people, that means staying lost for a while. The best and only advice you can give them is: DON'T PANIC! It is normal and part of their learning experience.
+During the piscines, there are specific rules that are going to be applied at 42 Lisboa and 42 Porto*.
+      * Students will not be allowed on Cluster 1, as that will be reserved for Pisciners. 
+      * Cluster 2 will be fully available to students.
+      * We want pisciners to have the same experience you had, so you can not communicate with pisciners in any way. If you interact with pisciners, you will have 4 hours of community service ahead of you.
+      * You will be able to subscribe to exams during this period.   
+      * *How the clusters will be used during the Piscine is still being defined for 42 Porto as we have a new campus. We will update this section as soon as possible. 
+In the first week of the Piscine, the school will be closed, and on the last day, which includes an 8-hour exam, the school may also be closed for those hours. Please plan accordingly. The school might be closed during other periods, which you will be informed accordingly.
+________________
+Part 3: Student Support
+      1. Open Hours
+Both 24/7 campuses operate on a "your schedule is your responsibility" basis. The spirit of 42 is to find solutions on your own or ask your colleagues for help. However, that doesn't mean that the staff can't also help or give guidance, which is why we have Office Hours, a time for you to talk to the staff about your problems and concerns and also achievements, of course! You can check the schedules for office hours on the Community Meetings slides.    
+42 Lisboa and 42 Porto staff members will be available on weekdays - from 10 am to 6 pm to reply to your questions, technical problems, etc. Please reach out to us using the #bocal slack channel. Any urgent requests outside this schedule should be directed to the security of the building. 
+During Piscines, staff members will be available on weekdays from 9 AM to 6 PM. For any urgent matters on weekends, please report to Bocal or contact the security/emergency contacts provided at the school campus.
+      * If you want to talk about concerns you have about the course and/or about concerns or ambitions for your professional future, time management and aligning goals, you should talk to:
+Lisboa: Open Hours with Joana (Student Affairs Manager) for M2 to M6  
+You can find her every Tuesday from 11.30 a.m. to 1 p.m. and Thursdays from 5.30 p.m to 7 p.m on Bocal of 42 Lisboa. If for any reason you need to schedule a specific time, you can do so via this link. You can also send a private/direct messages via Slack #bocal requesting a meeting. You can always send an email to marvin@42lisboa.com
+Porto: Open Hours with Mariana (Student Affairs Manager) for M2 to M6  
+You can find her every Tuesday from 11.30 a.m. to 1 p.m. and Thursdays from 5.30 p.m to 7 p.m on Bocal of 42 Porto. If for any reason you need to schedule a specific time, you can do so via this link. You can also send a private/direct messages via Slack #bocal requesting a meeting. You can always send an email to marvin@42porto.com
+
+Student Well Being Specialist
+At 42, we care about your well-being and your mental health. That’s why, our in-house Student Counselor is developing a set of activities and workshops to help you develop mechanisms to cope with anxiety, time management, conflict management, imposter syndrome, and many other topics. Feel free to share any ideas you might have. The counseling will focus on three main areas:
+      * Full-stack approach: promote mental health and well-being, through skill development and workshops.
+      * Group sessions: group sharing activities to work on anxiety management, time management, and interpersonal communication.
+      * Because mental health is extremely important at all stages of life, we have a psychologist available to talk about various topics that you may find pertinent to help you improve your path at 42. You should speak to:
+Lisbon: Meeting with Vanessa (Student Well-being Specialist)  
+You can find her every Thursday afternoon and all day on Fridays at Bocal of 42 Lisboa. If for any reason you need to schedule a specific time, you can send a private/direct message on Slack to [@Vanessa Aires] requesting a meeting. You can always send an email to va@42lisboa.com.
+Porto: Meeting with Dulce (Student Well-being Specialist)  
+You can find her every Thursday from 6 p.m. to 9 p.m. and on Fridays from 9 a.m. to 6 p.m. at the Bocal of 42 Porto. If for any reason you need to schedule a specific time, you can send a private/direct message on Slack to [@Dulce Lopes] requesting a meeting. You can always send an email to dl@42porto.com.
+
+
+
+
+
+
+
+
+
+
+      2. Communication
+As a member of 42 Lisboa and 42 Porto, you have access to Slack, a communication tool. 42 Lisboa and 42 Porto will only use Slack, Intra, and your student e-mail for official communication: you are expected to check them at least once a day to stay up to date. Whenever there is a need to quickly reach the 42 staff, Slack is the preferable channel. If you have any concerns (non-tech related) that you would rather keep private, you can reach us by email (marvin@42lisboa.com or marvin@42porto.com) or book a meeting within the staff’s Open Hours.
+All the school’s communication is directed to the students solely. The staff does not preview any kind of communication (emails, phone calls, meetings, etc.) with the students’ parents or legal representatives.
+      1. How to report problems on Slack
+There are especially important reasons for us to require technical issues and general questions to be reported on Slack. 
+It encourages you to formulate your concern and express it in a way that others can understand. Be thorough and give us as much information as possible. Please don’t just say “I have an issue!”: you must explain what the issue is, and what you were trying to do in the first place - and this process alone will likely help you find the answer by yourself! 
+Secondly, by posting your question or concern publicly, your peers can join the discussion and offer valuable insights, potentially leading to a quicker resolution. Additionally, everyone benefits from the shared knowledge, reducing the need for repetitive questions in the future.
+To ensure efficiency, we ask that you check the #bocal Slack channel for any previously reported technical problems before making a new report. If the issue is unresolved, please post it in the channel. This helps both the staff and your colleagues keep track of ongoing issues and their solutions. Also, reading this webpage is highly recommended! 
+      2. Communication Rules
+The staff will be supervising the Slack channels. The staff’s intent is to make sure that the comments made on this tool are courteous, respectful, and in compliance with the school’s Code of Conduct. 
+      * When you communicate via Slack or email, you must always identify yourself with your Intra username. You must always have either your intra photo or no image as your avatar picture on Slack.
+      * Always communicate in English.
+      * Please use Slack threads to keep conversations organized under the same subject.
+      * Avoid sending consecutive messages. If there was a mistake in a message, edit it. 
+      * Use the #bocal channel to report issues, and don't ping staff members directly.
+      * Private/personal discussions have no place on any official channel. Keep this type of conversation in DMs or group chats.
+      * Refrain from posting unintelligible or off-topic messages or posting on multiple channels at once.
+      * Be wary of advertisements, whether commercial or not, especially without the agreement of the staff.
+
+
+      3. How-To Link intra account to Slack
+Go to https://profile.intra.42.fr/slacks - This link is also accessible from Settings > Notifications but you will have to enable email notifications to land on the slack configuration page:
+      1. Select the Slack team (workspace) you want to link.
+      2. Open Slack (let’s get this Slack ID).
+      3. Find and copy your “member ID” (= Slack ID).
+      4. Paste your Slack ID and submit.
+      5. You will receive a validation code by direct message on Slack from a bot.
+      6. Click on “Validate my account!”, copy the code from Slack and paste it on the intra page to prove that you are indeed the owner of the Slack account.
+List of notifications you will receive:
+      * Coalitions - All coalitions events.
+      * Companies - All companies events.
+      * Deadlines - All deadlines events.
+      * Events - When you subscribe/unsubscribe to an event.
+      * Exams - When you subscribe/unsubscribe to an exam event.
+      * Projects - When you subscribe/unsubscribe/retry a project.
+      * Evaluations - All evaluation events not mentioned below.
+      * Missed Evaluation - When you report someone as absent / When you are reported as absent.
+      * Automatic Evaluations - When one of your projects is graded by Moulinette.
+      * Sign in - When you sign in to the intranet.
+3. Medical Leave:
+Students who submit a valid medical leave document may be eligible for special compensation days related to their time away. To report a medical leave, you must email a valid, signed medical certificate including all required information to Marvin (marvin@42lisboa.com or marvin@42porto.com) within 15 days of the start date. Please be aware that self-declared illness forms are not accepted, and only Portuguese medical documents are valid; certificates from abroad require a CIT (Certificado de Incapacidade Temporária) requested via Portuguese Social Security. In cases of hospitalization, a medical report is also an acceptable form of documentation. Students on medical leave are strictly prohibited from coming to the campus.
+Attention: Medical Leave compensation is not cumulative with Freeze periods. If a student is on an active Freeze, any Medical Leave covering the same period will not generate additional compensation days.
+
+
+4. Documents and Statements:
+You can request your statements via 42 Statements App, an automation tool for the instant issuance of official statements and documents.
+Access the tool via the link below:
+DIRECT APP LINK        `
+View Templates: To check which statement best suits your needs, you can consult the models available
+      1. Available Statement Types and Usage
+Statement
+	Purpose and Utilization
+	Specific Rules
+	Attendance Certificate
+	Proof of Student Status: Used as evidence of active student status (acceptance is subject to the external entity's discretion). Common uses: Public transport (Andante, Navegante, CP, etc.), discount at partner gym VivaGym, and access to student benefits (like Gemini Pro).
+	Automatic approval.
+	Statement for the IEFP
+	Governmental Proof: Training declaration to be presented to governmental entities such as IEFP (Institute for Employment and Professional Training), for securing benefits.
+	Automatic approval.
+	Campus Visit Statement
+	Visit Authorization: Used to request authorization and access card for visiting the Lisbon or Porto campus.
+	See Visit Rules below.
+	Exam Participation Statement
+	Work Justification: Used to present to an employer or similar entity. Note: Student Workers have the legal right to obtain this proof to justify absence from work due to exam participation.
+	APPROVAL REQUIRED: After the request, this statement goes through a Staff approval process.
+	Crucial Rules for Filling Out Forms
+      * Username: The username must be exactly the same as the one you use on the Intra platform.
+      * Documents: The ID number and expiration date are your sole responsibility and are not auto-filled. Ensure the document is valid.
+      * Specific Statement: If you require a type of statement that is not listed, please contact Marvin for us to analyze the possibility of creating it.
+Rules for Visiting Other Campuses (Porto/Lisboa)
+To request a statement for visiting another campus:
+      1. Issue and Sign: Generate the statement in the app, print it, and sign it.
+      2. Submission: Forward the signed document via email to Marvin at the campus you wish to visit: (marvin@42porto.com or marvin@42lisboa.com).
+      3. Confirmation: Await formal visit authorization via email.
+Confirmation and Support
+After clicking Save, the statement will be sent as a PDF attachment to your student email.
+      * For questions regarding form completion or issues with statement acceptance, please contact Marvin (marvin@42porto.com or marvin@42lisboa.com), explaining the situation in detail
+b. IEFP
+IEFP - Institute for Employment and Professional Training, is the entity that supports people in a situation of unemployment, as long as they meet the criteria - check here.
+Maintenance of IEFP benefits as a student 42 - if you are already receiving unemployment benefit/social insertion income (rendimento social de inserção), you can prove that you are having certified training - and thus maintain your registration - taking a student declaration 42 - fill the statement Lisboa: here /Porto: here and send to marvin@42lisboa.com/marvin@42porto.com to be signed. 
+c. DGERT Certificate
+“Piscine” and Common Core Certificates
+      * Piscine: Once you complete your Piscine, 42 will communicate the required data and your Piscine results to DGERT. It is important to ensure that your personal information is complete and up to date, as this is required for the certificate issuance process.
+      * Common Core: Students who have completed the Common Core are also eligible to receive a DGERT Certificate. The certificate can be issued upon request, provided that the necessary student information is complete and up to date.
+      * If you need to request your DGERT Certificate or update any information required for its issuance, please contact the 42 team.
+Part 4: Evaluations & Academic Integrity
+      1. Peer-to-peer Evaluation Rules
+The rules that need to be followed are: 
+      * Evaluations MUST happen on campus, in a computer from campus
+      * You are NOT allowed to do evaluations remotely (and using your phone is doing it remotely!). Both the student and the evaluator must be physically in the school, in front of the same school’s computers. If this is not the case, the project will be annulled, and both the student and the evaluator will get community service. No, you can’t do it on your laptop, tablet, or phone. 
+      * You are also not allowed to do evaluations using a VPN (Virtual Private Network) even if it’s on the school’s computer.
+      * Only book one evaluation for each time slot.
+      * We do not authorize you to schedule multiple evaluations at the same time. Intra let’s but we don’t! If it comes to our knowledge, community service will be applied (to both the evaluators and evaluatee).
+      * If someone proposes you to do a group evaluation, you should refuse to do it and report it to the staff by email to marvin@42porto.com or marvin@42lisboa.com. 
+      * It is a part of the learning process to explain your program multiple times and to remove the side effects of “one truth”.
+      * The evaluator has to move to meet the student being evaluated (not the other way around).
+      * All projects must meet a few common criteria: students must have submitted files in the repository; those files need to be compliant with the Norm (unless explicitly waived); all programs must compile; evaluatees must be able to explain their code and line of thought.
+      * Keep in mind that if, for example, exercise 01 is wrong, all the following exercises should be marked as wrong.
+In case of doubts regarding evaluations, please re-watch the following videos:
+      * Documentation - P2P Evaluation - 01 - Before (as an evaluated student)
+      * Documentation - P2P Evaluation - 02 - Before (as evaluator)
+      * Documentation - P2P Evaluation - 03 - During the evaluation
+      * Documentation - P2P Evaluation - 04 - After (as evaluated student)
+How to behave as an evaluator
+Peer-to-peer evaluation is at the core of 42’s philosophy. It is incredibly important for the students’ professional outcomes. 42 has a great reputation worldwide due to its students’ skills, and we are committed to ensuring evaluation defenses are conducted with rigor and transparency. This is paramount to guarantee this student is ready to move on to more complex subjects and, further, to the job market. 
+As an evaluator, you are as responsible as your peers for ensuring that the person being evaluated is learning properly, therefore increasing the school’s value towards the market and the employability of all who study at 42.
+The evaluation must be conducted thoroughly, following the provided evaluation sheet. Your role as an evaluator is to assess the code exactly as it was submitted, not to help the student fix errors during the defense.
+      * If you detect an error or a missing requirement, the evaluation for that part ends there. The evaluatee cannot be given the space or time to correct their code during the evaluation process.
+      * You must only evaluate the exact code that was submitted by the evaluatee to the Vogsphere repository. Any modifications to the code are strictly forbidden, unless explicitly permitted by the evaluation sheet.
+If the project fails a test or violates a requirement on the evaluation sheet, it must be marked accordingly. Remember, allowing a peer to fix errors during defense doesn't help them—it compromises academic integrity and undermines the credibility of the entire community.
+You are expected to check the project you will evaluate beforehand. Even without formally registering for the project, all students can access the project’s subject intra to verify what are its goal and requirements. The project’s subject is also available on your evaluation page as well as any other resources made available for the evaluatee.
+The evaluator that is still at a level lower than the one of the students being assessed, may not feel able to thoroughly evaluate the code itself. However, if the evaluatee is ready to explain the project as well as they should, then the evaluator is expected to be able to verify it. This means evaluated students are expected to explain the project’s goals, and how they approached it, and to showcase their results, either using testers, visualizers, or other tools. 
+As an evaluator, it is your right (and responsibility) to request the evaluated student to explain the project to you as many times as needed. You need to understand what the project is, how it should work, and if it works as planned. If an evaluator is not comfortable with passing the student, try to ask the evaluated student to explain again, in a different way. In the end, if you are still not confident that the project was completed by your peer, explain your motives for the evaluation and write them clearly in the evaluation form on intra.
+An evaluator assessment is final. Evaluated students must never initiate any sort of conflict with evaluators. If an evaluated student thinks that they have received an unfair evaluation, the student should talk to a staff member.
+      2. Exam Rules
+Registration & Access
+When an exam is created in the intra, it will always appear as an event on the Intra page. To register for an exam, you must subscribe to the event on Intra (do not subscribe to the project itself). Students who are not enrolled for the exam event are not permitted on the cluster where the exam is held during school exams.
+Students who aren't enrolled in the exam will not be allowed on the cluster where the exam is happening during the school exams.
+
+Materials Allowed: All students receive one pair of noise-filtering earplugs when they start at 42; only one pair per student is distributed. Earplugs may be used during exams. You can bring only a pen or pencil; the staff will provide a blank paper that will be at each desk. Any additional item must have been previously discussed and approved by the staff.
+You can bring a closed bottle of water that must be kept on the ground. Any other items need to be previously discussed and approved by the staff.
+
+
+Entry & Punctuality
+Not complying with any of the following rules results in the exclusion from the current exam and may be followed by additional sanctions:
+      * Do not rush in or make noise when you enter the cluster.
+      * Arrive at least 30 minutes before the exam. Once the exam starts, no further entry is permitted under any circumstances. Late arrivals will be refused entry.
+      * You must have your lanyard and student card with you - students are not allowed to enter without them.
+Devices & Belongings
+      * Phones, watches, and all other electronic devices must be turned off and left in your bag, which is to be left in the cluster lobby. 
+Special requests & Illness
+      * If you have special needs or medical conditions, inform the staff at least one day in advance and again upon arrival. If you are unwell, notify staff before the exam begins to receive guidance on whether you should participate.
+During the Exam
+      * Mute your computer upon arrival at the exam room.
+      * It is forbidden to lower the computer screen during the exam.
+      * After the exam starts you cannot move around without the staff's permission except to leave the exam. When you leave, close your session on the computer, stow your chair, and clean up your table.
+      * During the exam, students will be provided with a blank sheet of paper for note-taking purposes - this sheet must be handed to the staff at the end of your exam.
+      * Bathroom use is forbidden during the first hour; use the restroom before entering.
+      * If you finish within 20 minutes of the exam’s end, remain seated until it is over.
+      * Respect staff and their decisions.
+Attendance & Cancellation for students (not applied to Piscine)
+Exam spots are limited:
+      * Registered students who do not attend will receive 2 hours of Community Service.
+      * Students who cancel less than 24 hours before the exam will be monitored for repeat behavior.
+      * Always notify the staff via the #bocal Slack channel as soon as possible if you cannot attend.
+
+
+      3. Cheating and Fraud Policy
+At 42, you have the time to learn at your own pace. The full curriculum has been designed for this. Your goal is to develop your skills to get an excellent job and a sustainable career. Cheating will not educate you. 
+You have all the tools and materials at your disposal to fully succeed in your curriculum. Cheating or fraud equals running away from your responsibilities. Assume your situation and do not cheat. If you are feeling pressured and frustrated, talk with your peers, ask for help, and reach the staff if you need it.
+We have a zero-tolerance policy regarding cheating or fraud of any kind. We also consider that evaluators who are not following the rules are as guilty as the ones who are cheating on a project. An obvious cheating situation triggers a disciplinary board. It can concern the one who cheats and/or the evaluator.
+All submitted projects by the students are subject to retroactive review and auditing at any moment - there is no expiration date on cheating.
+We consider cheating during the exam: 
+      * Using a mobile phone or any electronic equipment at your workstation.
+      * Communicating with another student, or speaking out loud, in the exam room or bathrooms while the exam is running.
+      * Receiving solutions or information to solve exam exercises from anywhere except your own knowledge.
+Any instance of cheating will result in exclusion from the current exam, assignment of Community Service hours, and a required meeting with staff. Repeat offenses will escalate to the disciplinary board.
+We consider cheating during a project of the curriculum when:
+      * You turn in a project that does not compile, not work at all but has been validated during an evaluation. 
+      * Turn in another student's project. 
+      * Be evaluated on a project made by someone else (copy a project and/or do not understand it, having some files or headers from other students, ...). 
+      * As an evaluator, if you validate a project with obvious cheating from the student.
+      * Every means to set up to bypass the Moulinette, or to change the official repository of the evaluation (ex: with zsh / bash aliases).
+What happens if you cheat
+Cheating at 42 has significant repercussions for you, your peers, and the reputation of the institution. It impedes your learning and skill development, leads to unpreparedness for projects or exams, and hampers your peers' progress. Additionally, it undermines the credibility of 42, jeopardizing both your student status and the reputation of your peers.
+Infraction Type
+	Some Examples
+	Consequence for Students
+	Consequence for Pisciners
+	Academic / Minor Failure / Other student flags project as cheating
+	- Remote evaluation 
+- Multiple evaluations 
+- Missing exam"
+	Community Service (4h). The evaluator and evaluee will receive community service. The evaluation is cancelled
+	Community Service (4h). The evaluator and evaluee will receive community service. The evaluation is cancelled
+	Academic / Minor Failure
+	- Change system for evaluation with friends - Enter in the middle of the exam
+	Community Service (4h). The evaluator and evaluee loses an evaluation point and both will receive community service. + 2 strikes
+	Immediate Expulsion
+	Academic / Minor Failure / Other student flags project as cheating - Repeated
+	Academic / Minor Failure / Other student flags project as cheating - Repeated
+	Community Service (4h). The evaluator and evaluee loses an evaluation point and both will receive community service. + 1 strike
+	-
+	Project Cheating – First Offense
+	"- Using another student’s project
+- Attempting to bypass Moulinette or official repository"
+	Grade -42 + Schedule project evaluation with Bocal + 4h Community Service + 2 Strike
+	Grade -42 + Schedule project evaluation with Bocal + 4h Community Service + 1 Strike
+	Project Cheating – Repeated
+	
+
+	Grade -42 + Immediate Expulsion
+	-
+	Cheating in Exams
+	- Using phone or external communication - Receiving answers from others
+	Grade -42 8h Community Service + 2 Strikes
+	Immediate Expulsion
+	Evaluation done fraudulently
+	- Passing a project that doesn’t work - Ignoring obvious cheating
+	Community Service (4h). The evaluator and evaluee loses an evaluation point and both will receive community service. The project is graded with -42, the evaluation flagged as "Concerning situation" and the team gets closed. + 2 strikes
+	Community Service (4h). The evaluator and evaluee loses an evaluation point and both will receive community service. The project is graded with -42, the evaluation flagged as "Concerning situation" and the team gets closed. + 2 strikes
+	Evaluation done fraudulently  - Repeated
+	
+
+	Grade -42 + Immediate Expulsion
+	Grade -42 + Immediate Expulsion
+	
+
+      * Fail Staff Evaluation
+If the eval failed, and it’s not considered cheating, the following actions will be applied:
+      * 0 on project if crash.
+      * Respective Grade if failed on one of the eval points.
+      * Remove quests.
+      * Remove XP.
+
+
+      4. The Norm V4
+Various remarks about the Norm:
+      * Why do we have the Norm? => please read the Norm pdf, it does contain a full page with explanations on that.
+      * Why are there differences between the Norm pdf and the Norminette? => it's easy to understand that some requests from the norm cannot automatically be controlled, like "english names for vars and functions". Also, the high flexibility of the C coding language makes it difficult to extend the Norminette to all possible syntaxes.
+      * What should we do during an evaluation? => during an evaluation, the Norm prevails. As an evaluator and to keep the evaluations focused on the project's features, you use the Norminette, nevertheless you can and should indicate that some points of the Norm are not respected if you notice them, and this should lead to sanctions.
+________________
+
+
+
+
+Part 5: Student Journey
+      1. Common Core
+The Common Core is designed to develop the set of skills to handle Junior developer positions in companies and evolve through time, sustainably.
+It contains imperative and object-oriented programming, algorithms, system, and network programming, some graphics and web, system administration, and networking. If tech skills look important, of course, the real deal for this Common Core is to learn how to learn. This comes from the development of all soft skills: adaptation, problem-solving, collaboration, creativity, etc. All these skills give each student the freedom to make their own choices in their future life.
+      1. Holy Graph
+On the Holy Graph, the Common Core is represented by the 6 big concentric circles. The last and biggest project is ft_transcendance which completes the Common Core. The projects’ subjects are only available in English. Only during piscines will you have the PDF documents available in Portuguese.
+Sometimes, to improve the quality of the courses, the content of the projects or the projects will change. These changes are usually announced at the Community Meeting but check Slack regularly to have the most updated information.
+      2. Paced System
+The Paced System provides a structured timeline for progressing through the curriculum. It sets specific deadlines for key milestones and exams, helping you stay on track with your learning journey. You will be expected to complete projects and pass exams within the given timeframes. If deadlines are missed, adjustments may be required to ensure you’re maintaining the expected pace. This system is designed to offer a clear path forward while allowing room for planning and managing your workload effectively throughout the Common Core. It only applies to the Common Core - there is no Paced System after you complete both Exam Rank 06 and ft_trancendence. When a student's days end, their experience at 42 Lisboa or 42 Porto ends and we say they are absorbed by the Black Hole. Every student starting Pace will depend on their Learning Agreement meeting answers. 
+If you have no more days, you can repeat the course. To do this, you'll have to go through the whole admission process again, doing the games, online check, ID Check and Piscine. In order to be able to enroll, it will have to be a year since the absorption of the Black Hole.
+
+Key Features:
+      * Adaptability: Your pace adjusts after completing each milestone, making future milestones more achievable. Your pace won’t change during a milestone but will be recalculated based on your progress once it’s completed.
+      * Reduced Stress: Clear deadlines and flexible pacing reduce pressure on students.
+      * Increased Motivation: Milestones are aligned with your individual abilities, promoting consistent progress.
+Milestones:
+Milestones are key objectives in your journey, marked by the completion of projects, exams, and tasks. Each milestone has:
+      * A deadline: If you miss it, your pace slows down.
+      * Bonus Days: Completing milestones grants bonus days, which extend future deadlines. Missing a milestone at the final pace (Pace 24) may result in being "Blackholed," which would terminate your studies.
+  
+
+The deadline for your next milestone is calculated from the day you complete the current one, not from the original deadline. For example, if you finish a milestone 10 days early, your next deadline will be 10 days earlier than if you had finished it just 2 days before the deadline.
+The Pace System is a tool designed to help you understand the rhythm needed to reach your goals and give you visibility on your journey through the program. If you notice that you're progressing faster but still decide to maintain your current pace, that’s totally fine — many students do that to have more rest time or to better plan their next steps.
+However, it's good to keep in mind that choosing to stay at the same pace just to use the extra time as buffer (without a clear intention behind it) might mean missing out on an opportunity to really understand and manage your learning rhythm.
+You can find the recorded AUA session about the Paced System here, and the presentation here.
+  
+
+      3. Freeze Periods
+At 42 Lisboa and 42 Porto, you are responsible for your planning. If you want, you can suspend the days counts temporarily by activating a Freeze Period in your settings on intra. Students can use the Freezes for a maximum of 180 days, divided into 6 periods of time at most. During these breaks, you do not have access to the intranet or the school computers. You can access the campus during your Freeze. The minimum duration for any single request is 14 days
+Succeeding in the 42 course requires a different kind of commitment from that of the Piscine: the real marathon starts at your Kick-Off! To make sure you get into a healthy, steady pace of learning from the very beginning, you can’t activate the Freezes until you have successfully submitted your first 4 projects and completed Exam02. 
+This corresponds to the first 3 to 4 months of your course, but might vary depending on your pace. 
+Milestone Constraints:
+    ◦ During M2 & M3: Max 30 days and 1 occurrence per milestone.
+    ◦ During M4 & M5-M6: Max 60 days and 2 occurrences per milestone.
+Regular attendance on campus is essential for effective peer-to-peer learning and fostering a sense of community at 42. Active participation goes beyond project submissions. Falling below 20 hours per week at school, particularly at the start of the course, results in lagging behind peers, impacting individual performance, the community, and coalition dynamics.
+      4. Group Projects
+At 42, developing soft skills alongside technical ones is a key objective, often through group projects. Collaboration is essential, even when facing communication challenges or scheduling conflicts. Solving such issues together is part of the learning process. If difficulties persist, students are encouraged to seek assistance from Bocal rather than attempting to complete the project individually. Below you can find some guidelines provided  to offer direction on initiating group projects effectively:
+Finding a partner
+      * Finding a partner for you is easier the more time you spend peer-to-peering in school.
+      * Start looking for partners in advance. To get an idea of who is at about the same stage as you, besides asking around, you can use Slack, PeerFinder from 42Evaluators, or the Codam FindPeers tool.
+Tip: instead of Slacking “Who wants to do project X with me?”, ask “Is anybody about to start project X?” and suggest you have a preliminary chat before committing.
+      * Make sure you are as compatible as possible in terms of commitment, schedule, and available days.
+
+Managing the project
+         * Make sure you align with your goals, time frame, and process. Here are some ideas (it is up to you to experiment or look up project management tips and resources):
+         * Keep a project-shared journal with each person’s tasks and deadlines
+         * Send invites for your next meeting to your respective personal virtual calendars
+         * Establish rules for communication (e.g. please answer within 1 day, or follow up at least 1x week, or cancel a meeting at least 2 days in advance)
+Troubleshooting
+         * Make time regularly for both self-reflection and for checking with your partner(s) to analyze the experience and revise your plan:
+         * Is everything going according to schedule? If not, what went wrong?
+         * What could you do better?
+         * If someone is struggling in the group, have you tried to figure out what the reason might be and how you can help them?
+
+
+Worst-case scenario
+If you see that you and your partner(s) can’t really work together, you should talk with each other and cancel your registration for the project. 
+Remember that when restarting the project with a different group, you should not try to pick up with your new partner(s) at the point you left.  You can’t expect them to know everything that you’ve done until that moment. Take this as a good opportunity to teach them and build something from scratch with them.
+         5. Evaluation point sales
+When students no longer have enough days, their evaluation points go to the pool, since that user is no longer in 42. 
+It is also possible to voluntarily donate evaluation points to that pool. When a threshold of pool points is achieved, there's going to be a sale time in which students are going to be evaluated without needing to pay correction points, and the evaluators will get double correction points. 
+You will receive a broadcast on Intra two days before the start of the sale.
+         2. Learning Agreement & Balance Meetings
+         1. Learning Agreement
+The Learning Agreement meeting was designed to help students organize and better plan their time spent at 42 Lisboa and 42 Porto. You will be asked to sign a Learning Agreement with the school, where you will state that you understand the school rules and indicate the number of weekly hours you are planning to commit to 42. 
+With that in mind, the staff has proposed to do balance meetings throughout your time at 42 to challenge you to review your progress and set new personal goals. At each moment, you will be asked to set an individual goal for the next period at 42. 
+         2. Balance Meetings
+Balance Meetings are structured group sessions aimed at supporting students in their progression through key milestones.
+         * Balance Meeting 1 (Milestones 01–03): This session marks the completion of the initial four projects. It offers participants a collaborative space to reflect on their journey, share insights and challenges, and reinforce motivation through peer engagement.
+         * Essential Guide for Milestones 2-3
+
+            * Balance Meeting 2 (Milestones 04–06): Designed for students further along in their path, this meeting focuses on continued reflection, addressing current challenges, and preparing for the transition toward the job market. It encourages the exchange of strategies and peer support.
+Participation in these sessions provides valuable opportunities for self-assessment, motivation, and community building within the 42 learning experience. 
+            3. Events
+You can find the school’s events on Intra and, for 42 Lisboa, on the Google Shared Calendar [here], for 42 Porto you have them here. If you subscribe to an event, we will be counting on your presence (with food, drinks, or we told a certain guest that you were attending). If you miss the event, you might get community service hours.
+            4. ASTRA
+Hello! Please refer to the document at this link: ASTRA Student Guidelines.
+            5. Graduation
+Once you complete your Professional Experience I, you have officially graduated from the Common Core of 42. Congratulations! 
+As you know, we are fans of celebration, and our students’ graduation is definitely a moment to celebrate!! With that in mind, the 42 staff in Portugal scheduled at least a Graduation event per year.
+            6. After the Common Core  
+So, what happens once you're done with the core curriculum?
+After that, you're going to have a bunch of areas called branches in which you can specialize in different topics - like cybersecurity or web development. 
+In each branch, students work on harder projects that help them learn more about that subject. This part of the program covers advanced IT topics and includes various branches shown on the Holy Graph. Unlike the common-core, there is no BH, so you can learn at their own speed. But you will have an alumnization date, keep an eye out for that notification.
+            7. Professional Work Experience - Project
+It is a great milestone to achieve your first work experience through the 42 Curriculum! Here is some essential information to keep in mind.
+Before starting, some tips & tricks
+Before you start, understand your skills and the job market you are applying to and read the guidelines. If you have any questions or require hands-on help, do not hesitate to reach out to the bocal.
+Be prepared:
+            * Take time to update your portfolio, LinkedIn, and CV & draft a motivational letter
+            * Start early. We advise you to start preparing ahead, up to 3 months before the time you want to begin your internship. 
+            * You can apply either for current existing openings or create your dream internship.
+            * Keep applying. An average of 4 applications per week is a fair amount. Be resilient and don’t give up!
+            * Keep track of all applications you have submitted and their results.
+            * Know your value. Understand your market value and the conditions you can bargain for before you go to an interview. Then you will have the ability to bargain when it is time for it.
+            * Attend 42 workshops. During your course at 42 Lisboa and 42 Porto, we’ll be hosting a series of workshops to help you prepare for the job market: how to set up a CV, LinkedIn, portfolio; how to prepare for an interview, etc. Make sure you attend them. 
+
+
+Process overview on Internship I
+Your first step in a company is an important milestone of your 42 training. This internship entails discovering the professional world and putting your work and adaptation skills at the service of the market. This can be the first element for your resumé and the opportunity to discover your future domain of interest.
+Please keep in mind that, for the internships, you will have to do a typical job search process: you oversee this, so it is up to you where you end up.
+This section includes all information you need to know about the official 42 Lisboa and 42 Porto process for starting your Internship I. Internships I is mandatory in the 42 Lisboa and 42 Porto core curriculum, and your internship must be validated beforehand by the staff. 
+To be eligible for “Internship I,” you need to validate the Common Core: ft_transcendence & Exam Rank 06. Students can advance in the curriculum without doing their “Internship I” immediately.
+Be aware that your internship should follow the following requirements:
+            * Concept: “Internship” is used in its broadest meaning, encompassing any professional experience regardless of legal status. What you must ensure is that it is coding-related and that you’ll be applying the skills you’ve been acquiring at 42 Lisboa and 42 Porto.
+            * Duration: The internship should last between 4 months & 6 months, but you should complete at least the equivalent of hours of a full-time 4-month internship.
+            * Salary: your skills are valuable in the job market. You must be paid a salary equivalent to at least the minimum wage established in the country you are working in.
+            * Supervisor: The company should allocate you a technical supervisor who will work closely with you. This person will be responsible to evaluate your progress throughout your professional experience and report it to the school.
+            * On-site: As you have seen at 42, your learning experience is much richer when you work side by side with your colleagues. We strongly recommend that your internship be performed on-site, in an office. Though considering the current job market, remote work will be accepted.
+How is your internship validated? You should start with the intranet process
+  
+
+We estimate that this process takes up to three weeks. You should submit the internship proposal on intra. 
+
+
+How?
+            1. Find your internship opportunity.
+            2. Subscribe to the “Internship I” project.
+            3. Read the subject.
+            4. Go to the little briefcase on the intra menu and click on CREATE A NEW CONTRACT.
+            5. Select the “administration” on Intra (Internship I. Filling in every part of ‘You,’ ‘The Company,’ and 'The contract’. Make sure to have the exact information (Company name, etc.)
+            6. Make sure you have the exact information (Company name, etc.)
+            7. After filling in every field (all mandatory), click ‘SUBMIT.’
+Then, your proposal needs to be validated by the school staff, which should be completed in less than a week. Once the proposal is validated, intra will automatically generate a three-part Agreement between the company, 42 Lisboa and 42 Porto, and yourself. You should read it, print three copies, sign it by both you and the company and deliver them to the bocal (or send it to the e-mails mentioned on intra). We will verify, sign them, and send them back to you.
+This three-Party Agreement is not a legal work contract. You should make one between you and the company. Some companies will also require you to sign an NDA (non-disclosure agreement) if you will be working with confidential client information. Read the contracts carefully.
+Together with your supervisor, you will need to define your learning objectives. This is the perfect opportunity for you to reflect on what you want to accomplish, what you want to learn, and what aspects you want to grow as a developer and as a person. This will be important for your final evaluations. Keep them SMART: Specific, Measurable, Attainable, Relevant, and Time-based.
+How are you evaluated?
+There are four evaluation moments:
+2 Supervisor Evaluations: your supervisor will receive an automatic email with a link to the evaluation forms. We recommend that it is done together with you.
+            * The 1st happens halfway through the internship
+            * The 2nd happens during the final week of the internship. 
+Peer Evaluation: at the end of your internship, you will need to submit a video to be reviewed by 8 of your peers. It must have a professional side of a presentation to the board of directors of a large company (quality of the slides, the outfit, the editing, and production):
+            * 4 to 5 minutes video
+            * Describing your experience 
+            * Containing an illustrative presentation of your work
+            * With an inlay of you (bust or standing) 
+Content must also follow some rules:
+            * You will have to explain the overall context of the company, as well as the issues, the content, and the results that you have achieved.
+            * You will need to describe your involvement in the project, as well as the skills, both technical and managerial (if applicable), that you have developed during the internship. 
+Staff evaluation: at the end of the internship you should also schedule a meeting with the school’s staff to tell us in person how it went and the challenges you faced. Of course, you can also schedule a midterm meeting or whenever you feel like it.
+At the end of the whole evaluation process, you will be awarded a grade and if you are successful, you will earn 42.000 XP.
+Like any other 42 Lisboa and 42 Porto projects, if you do not reach the minimum grade, you can fail. 💡 If you have any questions, do not hesitate to ask us as early as possible to Marvin.
+            8. Alumni
+For Pushback or Alumnization status inquiries, contact your campus Pedago team directly. Emails to other addresses will not be processed. 
+2 ways to become Alumni: 
+            * Automatic Alumnization: Inactive for 8 months (no XP or company project) or after 4.5 years in the Advanced Curriculum (post-Common Core).
+            * Manual request: Students can decide to become Alumni anytime via the Alumni Launchpad (direct link: https://profile.intra.42.fr/alumni).
+Note: Students are only eligible for Alumni status after completing the Common Core. 
+Rules to be aware of:
+            * Inactivity: Students are automatically alumnized after 8 months of inactivity (no XP or company project) or after 4.5 years in the Advanced Curriculum (post-Common Core).
+            * Pushback: Students may request a delay (up to 8 months) for personal reasons, subject to campus approval.
+            * Company Project: Alumnization is postponed for the length of the internship or apprenticeship.
+            * Hard Deadline: The 4.5-year limit is strict, with exceptions only for significant issues like long-term illness or military service.
+Note: You may receive reminder emails during a company project if your internship or apprenticeship ends near the Alumnization deadline. These reminders alert you that you'll have limited time after finishing the company project to earn XP before the Automatic Alumnization.
+How it works:
+            1. If you're inactive (no XP or company project) for 4 months, you get an email reminder.
+            2. After 7 months of inactivity, a second email warning is sent.
+            3. At 8 months, you automatically become Alumni. This process pauses if you start a company project, and you can request a delay ("Pushback") for personal reasons, but the maximum time in the Advanced Curriculum is 4.5 years.
+Note: Alumnization occurs at 02:30 AM of the scheduled date (e.g. if your deadline is on January 10th, you will be alumnized at 02:30 AM of that day).
+Frequent questions:
+            * When does the countdown towards Alumnization start after Common Core? When ‘Transcendance’ and Exam rank 6 are completed.
+            * Where can I see how much time is left before my Alumnization? An Alumnization countdown appears on your intranet homepage (intra v3 only - if you are on intra v2, switch to intra v3 to see your deadline). You will also receive reminder emails as your deadline approaches, including your exact Alumnization date.
+            * Is there a limit to the number of Pushbacks allowed per student? No, Pushbacks are at the discretion of each campus Pedago. However, they must fit within the 4.5-year curriculum limit.
+            * Can I cancel a Pushback? No.
+            * At what time exactly will I be Alumnized? Alumnization occurs at 02:30 AM of the scheduled date (e.g. if your deadline is on January 10th, you will be alumnized at 02:30 AM of that day).
+            * I have been Alumnized before I could push my project. Can I get additional time? No. An Alumnization is not reversible. It follows a 8-month period during which you could have validated your project or requested a Pushback. While you can still push your project as an Alumni, you will not earn XP.
+            * What is an Alumni ban? Following a disciplinary sanction or exclusion, a campus may declare a student ineligible for Alumni status (no access to Alumni benefits or 42 resources). The student will receive an email notification of this decision and can appeal by contacting the campus Pedago.
+Resources:
+Alumni FAQ
+Global AMA: 42Advanced & Alumnization
+List of Alumni benefits
+Obtaining a RNCP certification as an Alumni
+Contacts:
+For issues regarding Alumnization, please contact your campus's Pedago team. They can assist with Pushback requests, project deadlines, and other concerns.
+For exceptional cases requiring deadline extensions, your campus Pedago will reach out to Central Pedago.
+For general inquiries or if you need further help, please email alumni@42.fr.
+________________
+Part 6: Community and Engagement
+            1. Community Meetings
+We will have a Community meeting every month. You can find the exact dates on Intra. If you have any questions in advance that might be of interest to other students, you can submit those via Slack on #general. We will try to answer them at the next community meeting.
+Community meetings can be streamed so that you can attend if you are unable to come to campus. To access the meeting, open the Google Meet link in the Community Meeting event on Google Calendar. Ask help via   marvin@42porto.com or marvin@42lisboa.com. Keep in mind that attending it in person is the preferred way. 
+            1. Ducking Ducks Pins
+It can be demotivating to feel in a constant state of work-in-progress until graduation and not have a clear sense of where you are in the course in the meantime. It is also not easy to communicate your progress outside of school - whether to potential employers or your acquaintances. 
+To address this, we are working on a system for recognizing intermediate progress in the course. It involves several projects, among them:
+            * Milestone Revamp: Making the contents of each Rank explicit of acquired skills
+            * Ducking Ducks Pins: Ceremonies (during Community Meetings) throughout the year to celebrate your advances through the course and give you the pins! 
+These are the outcomes we hope to achieve:
+            * Celebrate your progress regularly (you still have to fight for that final diploma!)
+            * Support you in communicating the value of your education clearly at all stages
+            * Motivate you to look forward to the next stage in the course
+What do you need to know?
+            * You don’t need to go to Bocal or approach the staff every time you complete a new step to ask for your pin - just come to the next Community Meeting! 
+
+
+            2. Coalitions
+Coalitions is a tool to create engagement within the school community. Each Coalition has a Master. If you have a question related to gaining or losing points or if you have any suggestions for new activities, just reach out to your Master.
+Tournament period: During the course, the Tournament starts with a new Kick-Off and ends after 5 to 6 months (before a newer Kick-Off).
+So how does one gain and lose points during the tournament?
+            * Evaluating: We are all responsible for each other. We must take the time to help our peers get stronger and better. It is also a wonderful opportunity for one to learn. Every time you perform an evaluation, your coalition will gain points. +42 
+            * Validating a project: Every time you complete a project you prove to yourself and others that arduous work pays off. Everyone wins! You can get a maximum of +420 (according to your grade). 
+            * Validating an exam: The more you learn, the further you reach! Usually, your success is not yours alone. If you pass an exam, your coalition will be rewarded. You can get a maximum of +840 (according to your grade).
+            * Being a content author: Have you noticed that something is missing? Do you want to make 42 an even better experience for everyone? If you can create a well-designed, interesting project to be added to the 42 curriculum, you for sure should be awarded! +2.100 
+            * Black Hole: In a family, we should all look out for each other. When we do not, we all lose! So, every time someone from your coalition reaches a Black Hole, your family will lose points. -420 
+            * Community Service: We must remember that our actions impact people around us, and our community. Every time you forget it and disrespect the school guidelines, you’ll get community service, and with that, you will also lose points for your coalition. -420 
+            * Cheating: When you cheat, you are robbing yourself of the opportunity to learn. Besides, when you try to deceive your community, you are showing a lack of respect for your colleagues and the staff. -420 
+            * Disciplinary board: For those special situations where you lose your common sense and disrespect your peers and the 42 community. It is not only you who loses. Your coalition loses too. -840 
+These are the pre-established ways you can gain and lose points for your coalition.  We are not blind to other altruistic (and selfish) actions. So, we reserve the right to manually assign points to those students who contribute the most to the community by launching events, cooking meals, promoting board games, etc.; as well as to manually deduct points from those who miss previously booked events, disrespecting the slack police, etc. Our imagination has no limits!
+Before the tournament ends each coalition’s performance will be evaluated as a whole, and the best-performing coalitions will be rewarded:
+            * Most XP earned: The coalition that has earned the most XP points. +4.200 pts 
+            * Best-behaved students: The coalition that had fewer community services assigned. +4.200 
+            * Most productive evaluators: The coalition that performed the most evaluations. +4.200 
+            * Fewest Black Hole students: The coalition that had the fewest students reaching the Black Hole. +4.200
+
+
+            3. Students’ Association
+The Students’ Association is regulated by the Bylaws of the Students’ Association of 42 Lisboa and 42 Porto.
+These are intended to regulate the proper functioning of the Students’ Association. 
+All students should be aware of the content of these ByLaws. 
+It will ensure that you are properly informed about when and how to participate in school life.
+Any doubts you may have should be clarified by carefully reading these ByLaws. If not, you can reach Program Operations at 42 Lisboa or 42 Porto.
+Bylaws of the Students’ Association of 42 Lisboa and 42 Porto
+Article I (Students’ Association)
+            1. This document has presented the bylaws of the Students’ Associations of 42 Lisboa and 42 Porto. The Students’ Associations are respectively located at 42 Lisboa and at 42 Porto. 
+Article II (Mission)
+            1. The mission of the Students’ Association is to promote community engagement among 42 Lisboa / 42 Porto and to improve communication between students and staff. 
+            2. The Students’ Association’s mission is to collect the students' opinions on several topics. In addition, students can present to the SA members issues they encounter, so the SA can address these issues to improve the 42 experience overall.
+            3. The Students’ Association should also take the initiative to suggest changes to the staff to improve the student's education.
+Article III (Bodies)
+            1. The bodies of the Students’ Association are
+            1. The General Assembly.
+            2. The Management Team.
+            3. The Supervisory Board.
+Article IV (Membership)
+            1. Membership is inerrant, but not exclusive, to all active 42 Lisboa & 42 Porto students.
+            2. A student is only considered as such after their Kick-Off.
+            3. Those who abandon the course or get Black Holed will no longer be considered members of the Students’ Association.
+            4. The students who activate the Freeze can still participate in the General Assembly.
+            5. The Supervisory Board is responsible for validating Membership status for all relevant intents and purposes, particularly voting processes.
+Article V (General Assembly)
+            1. The General Assembly is composed of all 42 Lisboa & 42 Porto active students.
+            2. The General Assembly must meet at least once every mandate
+            3. The duties of the General Assembly are as follows:
+            1. Elect the Management Team. Elections need to be scheduled and announced via Slack and email to all members by the Management Team and the Supervisory Board.
+            2. Vote for amendments to the current bylaws.
+            4. The rights of the General Assembly are as follows:
+            1. Review and comment on the Plan of Activities presented by the Management Team.
+            2. Contribute with suggestions for the school's community life in general and the Students’ Association functioning.
+            3. Call for the dismissal of the Management Team. 
+            4. Request an election recall, by submitting to the Supervisory Board a petition signed by at least 50% of the General Assembly’s members. 
+            5. The General Assembly deliberates with a simple majority of the votes. 
+            6. The voting process is anonymous and takes place online over 1 day.
+            7. There is no minimum number of votes for a voting process to be considered valid.
+Article VI (Management Team) 
+            1. The Management Team is composed of seven 42 Lisboa /42 Porto active students, elected as a group by the General Assembly for 6-month mandates.
+            2. When a new group is elected, a period of one month is spent with the former group, for information and guidance to be passed along.
+            3. Candidates to the Management Team should commit on a volunteer basis for a 6-month mandate plus a 1-month transition period at the end. All candidates should have at least completed the four first projects.
+            4. Candidates to the Management Team should present their application explaining their motivations to become a member of the Management Team to the Supervisory Board for approval. This should be submitted by a set date, specified by the Supervisory Board, before the election, which will be responsible for reviewing and approving it before publicly presenting it to the General Assembly.
+            5. Students can serve a maximum of two Management Teams.
+            6. The students who activate the Freeze cannot be a part of the Management Team. A student that faces the need to activate the Freeze while being a part of the Management Team is responsible for its replacement,
+            7. Candidates must apply as a group, with a total of 7 members that must fill the following roles: 
+            1. 1 Coordinator;
+            2. 1 Assistant to the Coordinator; 
+            3. 1 Treasurer;
+            4. 1 Secretary; 
+            5. 3 Vocals.
+The 3 Vocals must be able to fulfill other roles in case a member in another position activates the Freeze. 
+            8. A group needs to collect at least 24 signatures from their campus's active students to be considered a valid application. Each student can only sign once.
+            9. Supervisory Board members cannot be candidates.
+            10. Elected members should take their seats in the Management Team immediately after the elections.
+            1. In case there is only one single approved candidate group, no election shall be needed, and a motion may be made to elect the candidate by public acclamation.
+            2. The Management Team may be recalled from their office upon the decision of the Supervisory Board. 
+            11. The Management Team is responsible for:
+            1. Creating a 6-month Plan of Activities to be presented and approved by the Supervisory Board, within 15 days of the election.
+            2. Drafting a Financial Plan for the next 6-month mandate, which must be presented and approved by the Supervisory Board within 15 days of the election. 
+            3. Managing the budget assigned by the school for the Students’ Association and, whenever necessary, applying the necessary efforts to raise extra funding.
+            4. Presenting every 3 three months the financial report to be analyzed and approved by the Supervisory Board, before making it public.
+            5. The team is responsible for publicizing the events within two weeks from the date the event is scheduled for.
+            12. The Management Team is free to set its working met as long as it fulfills its mission.
+            13. The Management Team is responsible for summoning up the election every 6 months. If they fail to do so, the Supervisory Board may intervene.
+Article VII (Supervisory Board)
+            1. The Supervisory Board is composed of all members of the bocal and pedagogical team.
+            2. The responsibilities of the Supervisory Board are:
+            1. Approve the Plan of Activities and the Financial Plan.
+            2. Advise the Management Team when such is necessary.
+            3. Review and approve suggestions to the current bylaws.
+            4. Approve petitions from the General Assembly for the dissolution of the Management Team.
+            5. Call for an extraordinary election upon the dissolution of the Management Team.
+            3. One member of the Supervisory Board should meet at least once every two months with the Management Team.
+            4. The Supervisory Board can dismiss the Management Team in the following cases:
+            1. Episodes of misconduct, breaking the law, or ignoring “The Hitchhiker’s Guide to 42 Lisboa & 42 Porto”.
+            2. Formal petition submitted by the students.
+            3. Any other circumstances judged by the Supervisory Board that require action to be taken.
+
+
+Article VII (Amendments)
+            1. Proposed amendments to these bylaws shall be presented to the Supervisory Board, in writing, by email to marvin@42lisboa.com or marvin@42porto.com, at least one month before the General Assembly where the amendment will be voted upon.
+            2. Bylaw amendments will only be submitted for voting to the General Assembly after previous approval by the Supervisory Board.
+Benefits for the Student Association
+            * Benefit No. 1: Each member of the Student Association is entitled to an Achievement badge: "I belong to the Student Association of 42 Lisboa/42 Porto."
+            * Benefit No. 2: Each Student Association member is entitled to one free coffee per week, available in the Bocal room.
+            * Benefit No. 3: Each Student Association member is entitled to a classic 42 T-shirt.
+            * Benefit No. 4: The Coordinator or the Assistant to the Coordinator of the Student Association has the right to attend the monthly meeting with the 42 Lisboa/42 Porto staff, which takes place one week before the Community Meeting. During this meeting, they must present topics and the event calendar to be discussed, as well as official communications to be shared with the student community.
+            * Benefit No. 5:
+            * 5.1. Limited-seat events and events with partners or as 42 representatives: For each event organized by 42 Lisboa/42 Porto with limited seats, a reserved number of spots (typically 5% of total seats) will be allocated for the Student Association, with priority given to the Coordinator and Assistant to the Coordinator.
+            * 5.2. This rule may not apply in exceptional cases, depending on specific circumstances, and will be communicated in advance.
+            * Benefit No. 6: All Student Association members are entitled to two compensation days per month of their mandate, except for the President and Vice-President, who are entitled to three compensation days per month.
+            * 6.1. Rationale for compensation day allocation: The number of days granted corresponds to the time spent on:
+            * Preparing at least one event;
+            * Attending staff meetings to prepare the Community Meeting;
+            * Participating in and presenting the Student Association’s projects at the Community Meeting.
+            * 6.2. The allocation of compensation days is subject to the fulfillment of three conditions:
+            * Progression to the next rank from the start to the end of the mandate;
+            * Attendance at 70% of Student Association events and events where the Student Association plays an active role;
+            * Attendance at Student Association meetings.
+            * Compliance with these requirements will be verified by the Operations team during monthly meetings with Student Association members.
+            * 6.3. Due to the reasons stated above, compensation days will only be granted at the end of the mandate.
+            * Benefit No. 7: The Student Association will have a dedicated space or room on campus to be used by AE members and Clubs.
+These bylaws were adopted on the 21st of March, 2022, and most recently revised on the 20th of February, 2023.
+4. Student Clubs
+42 pedagogy is anchored to a hands-on, communitarian experience. You are encouraged to be proactive and autonomous, to collaborate with others to improve your learning experiences, and develop your skills (both soft and technical). One relevant way of accomplishing this is by taking part in Student Clubs. Groups of students who share a common interest, either social, technical, or professional may organize a Student Club. This not only helps your peers and the broader school community by turning the school into a livelier place, but also allows you to improve your entrepreneurial skills and encourages you to learn more about an area that you are fond of.
+42 Lisboa and 42 Porto strongly encourage all of you to take an active part in this, by creating, managing, and participating in Clubs.
+How to create a Club?
+N. º 1: To create a Club, you need to:
+            * 1st: Have initiative/interest.
+            * 2nd: Verify if your Club already exists by consulting the list available at the end of this page. (a) If the Club already exists, see how you can join in the next article "Join a Club”. (b) If the Club does not exist yet, please follow these steps:
+            * Virtually any Club can be created at any time or date.
+            * Prepare a statement of purpose, goals, and procedures and schedule a meeting with the Program Operations by sending an email to marvin@42lisboa.com or marvin@42porto.com  with the subject “Create Club X” so you can present the project.
+            * Together with the Program Operations, set a day on the calendar to introduce the Club to the community and find out who is interested in joining it. This date should preferentially coincide with the monthly AUA / Community Meeting.
+            * Finally, ask the Program Operations Manager to create a dedicated channel on slack for the club.
+How to Join a Club? N. º1: If the Club already exists, you can reach the Club Contact person - in person or via Slack - to find out how to join. You can check the contact person on the list available on intra.
+How to set the Club’s Contact Person? N. º 1: Every Club should have a contact person who can support it to achieve its mission. You should look for someone who knows the Club’s area of interest. N. º 2: This person should be the one who contacts the Bocal. N. º 3: This person is responsible for reaching out to the other members of the club. N. º 4: If the Club wants to change the contact person should do it democratically and inform the staff by:
+            * Sending an email to marvin@42lisboa.com or marvin@42porto.com with this information and the name of the new Contact Person elected. Ask the Program Operations to change the contact person information on Intra so everyone is aware of that change.
+Clubs Basic Rules
+Article I (Maintain the Club) As the name suggests, Student Clubs are managed by students. This means that, though the staff is available in supporting the existence of Clubs, the responsibility of maintaining any Club alive is solely from the students.
+Article II (New Members) A new member joining the Club should be treated equally to any other member.
+Article III (Intern Meetings) You should do intern meetings every month. You can keep a note of all the students who attended your meetings and the topics of the meetings. You can use Notion, Excel, Trello or any other tool for it. Student's participation in Clubs can be awarded achievements. If your Club wishes it, you can send an email to marvin@42lisboa.com or marvin@42porto.com  with that request. The request should include the following:
+            * Name for the achievement
+            * Logo for the achievement. You can find the template here.
+Be aware that we can only give achievements if the students keep an updated record of who was present in each meeting or event.
+Article IV (Evaluation of a Club) Every two months, the health of your Club needs to be accessed. You should schedule a meeting with the Program Operations Manager.
+Article V (Budget) Students looking for a support on budget should consider the following rules:
+            * No Clubs seeking an amount of financial support higher than 250€ per semester (500€/year) will be approved by the Bocal
+            * To warrant approval, the activities need to benefit the school’s community at large, and not be exclusively for the benefit of the students involved in the Club.
+            * If an item of a similar function is already available at the school, preference will be given to utilizing that instead of acquiring a new one.
+            * Clubs are strongly encouraged to develop activities that can generate additional funding.
+            * The first budget will only be approved after the Club is set and there is a meeting to approve the common goals/rules. If any goods are purchased by the school as part of the budget approved for a Club, the purchases are to be made by the school’s procurement team and all items are part of the school’s property, to be stored on campus.
+            * Items may be in use by a certain Club, but they are not the sole property of the Club, but rather of the whole school. Each time a Club wants to purchase something, ask first by emailing marvin@42lisboa.com or marvin@42porto.com with the following details: Club name; item you want to buy; motivation to buy it; price of the item you want to buy; 3 optional websites to buy the item; the status of the budget after the purchase.
+Article VI (Club’s Events)
+N. º1: The campus facilities can be used to host Club's events, upon approval from the staff. N. º2: If you want to book an event, please fill this form, with (1) Date proposal; (2) Event type; (3) Whether it is exclusive to 42 students; (4) Equipment / Facilities needed; (5) Person / Team responsible for the event. N. º3: All requests for major events must be submitted at least 2 weeks before the date proposed. N. º4: You must regularly validate the events calendar on 42 Events before submitting any request. N. º5: Events are specially created for the community: please be aware of the negative impact that your absence has and give prior notice to the contact person (or unsubscribe from Intra, when applicable) if you cannot attend. N. º6: In case the Club prepares an event and does not attend the event, its Contact Person and the remaining members who have committed to the event will have to comply with CS. N.º7: Your Club must respect the Hitchhiker’s guidelines. If not, the Club ends.
+________________
+Article VII (Closing a Club)
+N. º 1: When does a Club end?
+            * If any of the reasons for closing a Club mentioned along this Club's code occur, the Club ends.
+            * If for any other reason, the Club should be extinguished if, for example, there is no one interested in managing it or if its main purpose ceases to exist, the Club ends.
+N. º 2: How to Close a Club? 
+            * If any of the situations described in the previous number occur, send an email to marvin@42lisboa.com or marvin@42porto.com, with the Subject “Closing Club [name of the Club]”, so the staff can properly manage the Club closure.
+5. Ford Program
+            1. Ford Express
+The Ford Express is a 30-day mentorship initiative designed to support new students to integrate into the school community.
+Why the name?
+We call it the Ford Program because of the characters in The Hitchhiker's Guide to the Galaxy, the book that inspired 42’s name. In the program, Fords are more advanced students acting as mentors, and Arthurs are newer students who receive guidance.
+How can you apply?
+The program starts with every new edition of the Piscine Reloaded.
+            * To be a Ford Express: You can apply through an application form shared by the staff.
+            * To be an Arthur: New students are automatically enrolled in the program.
+Why It’s Worth It
+By participating as a Ford Express, students can:
+            * Develop leadership and mentoring skills by guiding new students through their first steps at 42.
+            * Strengthen community engagement and build a stronger sense of belonging.
+            * Enhance communication and collaboration skills by working closely with their Arthurs.
+            * Expand their network by forming connections with both new and advanced students.
+By participating as an Arthur, students can:
+            * Receive personalized guidance and support during their first 30 days at 42.
+            * Easily integrate into the community and learn the school culture more quickly.
+            * Gain insights and advice from more experienced students on projects and campus life.
+            * Build relationships and a support network that helps them stay motivated.
+            * Develop confidence and autonomy while navigating challenges with a mentor’s guidance.
+What makes you a Ford Express?
+A Ford is a student who:
+            * Spends time on campus and participates in community life.
+            * Wants to support the integration of new students into the community.
+            * Enjoys sharing knowledge and helping others.
+            * Plans to be active at 42 for at least the next 30 days;
+            * Has completed at least Rank 01 (recommended: the first four projects).
+            * Has the time to support an Arthur during their first 30 days at 42.
+What if you need to activate a Freeze or get caught by the Black Hole during the program?
+If you are a Ford and need to activate your Freeze, inform your peer and the staff. This allows us to assign your Arthur a new Ford. If you are still available and it is beneficial to maintain contact, you may continue the mentorship during Freeze. If the Ford is caught by the Black Hole, please inform the staff and request a new mentor.
+How long does the program last?
+The Ford Express lasts 30 days.
+How does the program work?
+Once Fords are registered, small families are formed, usually consisting of two Fords and their Arthurs. Pairings are assigned based on participants’ availability. Having two Fords per family ensures flexibility and that each Arthur can find time to meet their mentor.
+The 30-day duration allows Fords to provide support to their Arthurs as they integrate into the community. Fords and Arthurs have full freedom to schedule meetings and define activities, but we recommend that Fords and Arthurs meet at least once a week.
+            * Face-to-face contact is encouraged, though meetings can also be held remotely.
+            * At the end of the program, an evaluation form will be shared so participants can provide feedback and help improve the program.
+For any questions or proposals regarding the Ford Express, contact the staff via Marvin (marvin@42porto.com/marvin@42lisboa.com). This email is also the right channel to clarify doubts or suggest improvements to the program. 
+            2. Ford Program
+The Ford Program is a mentorship program between 42 students. It promotes the learning–how-to-learn process and develops powerful synergies in the community. The Ford Program aims to connect students who have the time and the willingness to help other students who would love to have a mentor and some guidelines on how to better succeed at 42. 
+It also helps newer students to easily integrate into the 42's community. The program lasts six months.
+We call it Ford Program because of the characters in the Hitchhiker's Guide to the Galaxy, the book that inspires 42's name. So we have the Ford (more advanced students) and the Arthur (less advanced students who want to have some guidance).
+How can you apply?
+You can apply to be a Ford or an Arthur through an application form shared by the staff. You can apply to be a Ford or an Arthur, independently of your Kick-Off date. This means that if you are from Kick-Off #1 but if you want to apply to be an Arthur, you can. 
+If you feel that you would like to be a mentor and at the same time also be able to receive mentoring from a colleague, you can register as Ford and Arthur in the same edition.
+What makes you a Ford?
+A Ford is a student who:
+            * Spends time on campus and participates in community life
+            * Enjoys sharing knowledge/helping others
+            * Plans to be active (or with Freeze on campus) at 42 for at least the next 5 months (this means, the student, does not plan to activate the Freeze or be caught by the BH)
+            * Has completed at least Rank 01 (recommended): the first four projects
+            * Has the time to support, at least once a week, an Arthur in their 42's journey
+What makes you an Arthur?
+Arthur is a student eager to learn and be actively involved in the 42 community. 
+Also, an Arthur enjoys the added value of a peer to peer education. An Arthur must have the time to meet, at least once a week, with his/her/their Ford, preferably in person.
+What if you need to activate a Freeze during the Program?
+If you are a Ford or Arthur, and you want to activate your Freeze, you should give your peer and the staff a two weeks notice, so that we can assign your partner a new Ford/Arthur. If you feel that you are still available during Freeze/Freeze on campus and it is beneficial to both to maintain contact, you can maintain the mentorship.
+What if I get caught by the BH?
+If your Ford or Arthur is caught by the Black Hole, please inform the staff and ask for a new peer.
+How long does the Program last?
+The program lasts 6 months. There is the possibility to change pairs after 3 months if your match is not working out. 
+Please be aware that this option should only be used if it is a mutual decision from both parties or if one of the parties is not showing up to 42.
+How does the Program work?
+You will be paired using the patronage option on intra and you will be able to evaluate each part of the journey with your peer. A new evaluation form will appear on your Intra page every 2 months, and we will organize follow-up meetings where both Ford & Arthurs can share blocks, doubts, and good practices. We recommend that Ford and Arthur meet once a week, in a place and time to be defined by each pair. Face-to-face contact should be privileged; however, meetings can also be done remotely.
+What if you realize that the program is not for you?
+It is ok to try it and realize that it is not for you.  You may withdraw from the program at any time. You will need to inform your peer and share your decision with the staff.
+
+
+Anytime you need to communicate with the staff regarding the Ford Program, you should use the email from Marvin marvin@42porto.com / marvin@42lisboa.com. 
+This is also the address you should use to clarify any doubts or make any proposals to improve the program.
+6. Achievements
+Achievements are an internal 42 insignias that students gain when meeting different goals. There are 3 ways in which students receive the achievements:
+            * Automatically triggered by the intra after doing an action.
+            * Claimed by the student presenting a reason why they deserve it, for that you can fill this form to request one.
+            * Manually assigned by the 42 Lisboa and 42 Porto staff 
+There are four kinds of achievements: 
+            * Project – related to validating projects
+            * Social – related to human interactions and wallets
+            * Scolarity – related to your student’s performance and clubs
+            * Pedagogy – related to creating projects, videos, or other content related to 42 pedagogical models. 
+Also, there are two types of achievements: static (the ones you can just win once) and evolutive which leads to ongoing achievements. 
+Moreover, achievements may also have tiers, spanning bronze, silver, gold, and platinum. 
+You can find the complete list of all 42 Lisboa and 42 Porto’s achievements on intra. If you earn a new achievement, you may also be receiving Altairian dollars in your wallet.
+
+
+7. ₳ltairian Dollar & Shop
+₳ltairian Dollar, wrongly named Wallet, is the internal money at 42. It is earned by the students when performing certain actions at school. 
+It is an individual reward, not thought to be related to group projects or events.
+Students can spend their ₳ltairian Dollars at the Shop on the intra. The amount of ₳ltairian Dollars you have can be checked on your intra page as Wallet xxx ₳.
+
+
+
+
+
+
+
+
+
+
+
+
+Part 7: Resources & Administration
+            1. Merchandising
+We have some cool merchandise available for pisciners and students to use, or keep as a souvenir.
+You can use your ₳ltairian Dollars’ at the intra shop to buy a 20% or 50% discount on an item of your choice. However, you should know that there is a limited “stock” of discounts available and that each student can only use it once. 
+To use it, you just need to validate with the bocal staff member and they will inform the responsible for selling it.
+42 Lisboa
+If you're interested in purchasing an item, message Lídia Monteiro on Slack. You may only come by the Bocal and pay once Lídia has confirmed your order. Payments can only be made through:
+            * MBWay [912 841 005] | Make your payment and show proof. In the transfer description, please write the item you are buying as well as the size and colour of it (if there is any)
+
+
+42 Porto
+If you’re interested in purchasing an item, message Rita on slack or go to Bocal. Payments can only be made through:
+            * MBWay [915 038 893] | Make your payment and show proof. In the transfer description, please write the item you are buying as well as the size and colour of it (if there is any)
+ You may only come by the Bocal and pay once Rita has confirmed your order.
+If you are participating in the Piscine, you can purchase merchandise from the 3rd week of your Piscine onwards on the above schedules.
+            2. Transfer to another 42 campus
+As you probably already know, 42 Lisboa and 42 Porto are part of a global network. We share the same values and goals: a curriculum that is free of charge, the promotion of diversity, using peer learning, and enrollment without any prior requirements. Each campus is established with firm links to the local communities of its city and aims to deliver students the '42 pedagogy' wherever they are in the world.
+After you complete the Common Core (and only then), you can request to transfer to another 42 campuses. Remember that you must finish your internship to complete your Common Core. How can you do so?
+            * You must submit your transfer request to the bocal by email.  
+            * Your request can be refused.
+            * Once your request has been approved, you must forward it to the staff of the campus you want to transfer to. You can check here all the existent campuses. To confirm how to contact the destination campus:
+            * You can check any specific guidelines in the meta article “Switching Campus” available on intra.
+            * You can look for the team’s contact details on the campus's official website.
+            * You can search for any open Slack channel who is the right person to reach.
+            * Your transfer can also be refused by the destination campus.
+            * You have to define your switch date, close all local project teams, and back up your local home directory. Each campus usually has its specific starting dates for transferred students, to avoid duplication of trimestral payment student fees to the Network.
+            * You can't be on internship, part-time (or any professional experience) at the switch date.
+            * You should be prepared to handle any logistics (visa, travel, housing, ...). You can ask the destination campus if they provide any support on this, but you should not count on it.
+All the rules above also apply to any transfer between 42 Porto and 42 Lisboa.
+            3. Visiting another campus
+When visiting another campus, it’s essential to understand that you can only access your student account on your official campus. Even for extended visits, you won’t have access to computers or personal files. If you need to work on campus, you can request permission from the staff, but you’ll need to bring your own computer. Additionally, remote evaluations are strictly prohibited at all times.
+You must never visit a campus by surprise: always contact the campus staff via email beforehand. You can look for specific staff members on the Slack world channels or their official websites.
+            * To visit 42 Porto you can email marvin@42porto.com to request permission. Please remember that staff do not work 24/7, so you must submit your request at least 2 working days before your visit.
+            * To visit 42 Lisboa you can email marvin@42lisboa.com to request permission. Please remember that staff do not work 24/7, so you must submit your request at least 2 working days before your visit.
+Regarding 42 Porto & 42 Lisboa, insurance is the same, so you will need to request permission via marvin@42lisboa.com/marvin@42porto.com to use the campus, knowing that you will need to bring your own laptop. The staff will need to pass that information to:
+            * 42 Lisboa - Security
+            * 42 Porto - Give a temporary card
+At last, if you want to collect an achievement for your visit, remember to take a cool picture of you on the visited campus (a picture where it is possible to guess where you are), and share your experience with your colleagues by posting it on Slack at the #42porto_general or #42lisboa_general, and fill this form to ask for the achievements. If you want to visit any other 42 campuses worldwide, you can check the “Visiting another campus” article available on the meta section at intra.
+            4. Benefits from being a 42 student
+            1. Santander Academy
+            2. Co-pilot Pro
+            3. Hack The Box
+42 Central Team is happy to announce that, thanks to their partnership with Hack The Box, the #1 upskilling cybersecurity platform, students from all 42 campuses can benefit from a 20% discount to access all content plans on Hack The Box Labs. This discount offer comes in the form of a coupon, which you can redeem on the Hack The Box website by following these simple steps:
+            * Create an account on Hack The Box Labs (it is recommended that you use your student.42 email address, but it is not mandatory)
+            * Go to the VIP subscription page (the offer is also valid for Pro Labs: premium labs simulating enterprise network environments. For more information, please click here);
+            * Choose a plan;
+            * At the checkout, insert 42studentvip in the coupon code bar;
+            * Complete the purchase;
+            * Please note that this offer is limited to 42 students and staff, so the code should not be shared with others!
+            4. GitHub Education Pack
+Students from all 42 campuses can have a Student Pack. To redeem it, you will need to follow these steps:
+            1. Go to the GitHub Student Developer Pack page;
+            2. Sign in or create a GitHub account;
+            3. Verify your student status with your school email or proof of enrollment;
+            4. Access your benefits, including free tools like Educative and DataCamp;
+            5. Students will have free access to premium developer tools like GitHub Pro, domains, cloud credits and more.
+e. AI Engineer - Starter Pack
+Students from all 42 campuses have access to an AI development toolkit with a compilation of tools and services:
+            * Visit the AI Engineer – Starter Pack page on GitHub Education;
+            * Sign in with your GitHub account;
+            * Claim your free access to AI resources and tools following the instructions.
+f. Stack Overflow
+You can join it in this link on intra.
+g. VivaGym
+42 in Portugal has a partnership so you can get a discount at VivaGym:
+            * Package “Flex”: It gives you access to clubs in the region you subscribe to (Zona Norte; Zona Grande Lisboa; Zona Centro). Price for 42 students 29.90€ (no loyalty program or annual fee). You can book 1 class with 36h advance notice. Includes training plans, nutrition plans, and recipes in the VivaGym app. Extensible to 3 people.
+            * Package “Prime”: It gives you access to +230 clubs across Portugal and Spain, and allows you to bring a friend to train from Friday to Sunday. Price for 42 students 33.90€ (no loyalty program or annual fee). You can book 2 classes with 48h advance notice. Includes training plans, nutrition plans, and recipes in the VivaGym app. Extensible to 3 people.
+You will need to present a proof of enrollment at the moment of your subscription. Just download the right statement from here if you are a student at Lisboa or from here if you are a student at Porto, fill it out with your personal information, and follow this link to submit it.
+You can check some detailed guidelines (in PT) here.
+h. Unidays
+Students from all 42 campuses can have exclusive student discounts up to 20% on top brands like Apple, Nike, Samsung and more:
+            * Go to the UniDays sign-up page;
+            * Create your account with your name, email and password;
+            * Verify your student status;
+            * Use your student email for instant access or upload your student ID (must show name, school and expiry date);
+            * Unlock 200+ exclusive offers for 12 months.
+
+
+i. DELL
+Students from all 42 campuses have access to a discount program for personal purchases on DELL products (5% to 25%):
+            * Go to the DELL website;
+            * Navigate to the membership program;
+            * Select the student discount option;
+            * Enter your 42 email address;
+            * Get promo codes sent to your email - Discounts range from 5% to 25%, changing every 3 months, and apply to all DELL products.
+j. Cursor
+Students from all 42 campuses have access to a free 1 year membership ($240) on Cursor.
+k. Microsoft for Startups
+On this Cloud computing services platform students from all 42 campuses have access to:
+            * 150k$ off for Microsoft Azure;
+            * 2,5k$ off for OpenAI credits.
+l. Google Cloud
+On Google Cloud computing services platform students from all 42 campuses have access to:
+            * >25k$ credits.
+
+
+            5. How to Donate 1% of Your IRS to 42
+Want to support 42 at no cost to you? You can donate 1% of your IRS tax without paying anything extra! Just follow these simple steps when filing your IRS declaration.
+Who Can Donate?
+            * All taxpayers in Portugal who file an IRS declaration can choose to allocate part of their tax to a non-profit organization like 42. This amount is taken from the tax you already owe and does not affect your refund.
+How to Donate 1% of Your IRS to 42:
+            1. Traditional IRS Declaration (Modelo 3)
+            * Go to the Finance Portal: https://www.portaldasfinancas.gov.pt
+            * Fill out your IRS declaration (Modelo 3).
+            * In the “Rosto” Annex, go to Frame 11. 
+            * Select the entity type: IPSS. 
+            * Enter the NIF: 515 722 812 (Associação 101010).
+            * Choose what you want to donate: “IRS,” “IVA,” or both (Note: donating IVA may have costs for you).
+            * Submit your declaration as usual.
+
+
+            2. Automatic IRS
+            * Go to the Finance Portal and access the “Automatic IRS” section.
+            * In the “Pre-Liquidation” section, check that you want to make a donation.
+            * Select the entity type: IPSS.
+            * Enter the NIF: 515 722 812 (Associação 101010).
+            * Choose “IRS,” “IVA,” or both.
+            * Confirm and submit your declaration.
+Why Donate 1% of Your IRS to 42?
+            * It costs you nothing – This 1% comes from the taxes you already owe, making a real impact without extra spending.
+            * ​​Give back to the community – Your contribution helps future pisciners and students experience the same transformative journey.
+            * Make a difference effortlessly – just fill in one field in your tax declaration, and you’re already contributing.
+Take action and support 42! 🚀
