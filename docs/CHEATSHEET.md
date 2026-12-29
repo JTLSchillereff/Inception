@@ -44,8 +44,6 @@ All three containers run inside the VM on bridge network `inception`. Only NGINX
 | Read logs | `sudo make logs` | Last 60 lines per service. |
 | Audit credentials | `make audit-secrets` | PASS against current local secret-file patterns in reachable committed history. |
 
-`https-check` forces the domain to VM loopback for that request: it does **not** prove browser DNS/forwarding works. The credential audit does not scan uncommitted changes or detect every unknown historical secret.
-
 ### Inspect the implementation
 
 Define this session-only shortcut; `dc` below means the full project Compose command:

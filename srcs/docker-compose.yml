@@ -1,4 +1,3 @@
-# Mandatory services; recorded VM validation is in docs/EVALUATION.md.
 name: inception
 
 services:
