@@ -1,6 +1,6 @@
 # Inception evaluation cheat sheet
 
-[Overview](#1-project-at-a-glance) · [Commands](#2-commands) · [curl checks](#curl-checks-inside-the-vm) · [Theory](#3-essential-theory) · [Defense](#4-explain-this-implementation) · [Troubleshooting](#5-troubleshooting)
+[Overview](#1-project-at-a-glance) · [Commands](#2-commands) · [curl checks](#curl-checks-inside-the-vm) · [WP-CLI pages](#create-and-edit-pages-with-wp-cli) · [Theory](#3-essential-theory) · [Defense](#4-explain-this-implementation) · [Troubleshooting](#5-troubleshooting)
 
 Study the short answers, then practice explaining them while pointing at the source. Commands below run **inside the VM**, from `/home/jleal/Inception`. Expected results are a reference, not a new validation record; dated results live in [EVALUATION.md](EVALUATION.md).
 
@@ -60,7 +60,7 @@ cd /home/jleal/Inception
 webcurl() {
     curl --silent --show-error --noproxy '*' \
         --connect-timeout 3 --max-time 10 \
-        --cacert secrets/tls_certificate.crt \
+        --cacert /home/jleal/Inception/secrets/tls_certificate.crt \
         --resolve jleal.42.fr:443:127.0.0.1 \
         --resolve jleal.42.fr:80:127.0.0.1 \
         --output /dev/null \
@@ -70,6 +70,8 @@ webcurl() {
 ```
 
 `--resolve` supplies an address for this request; it does not change system DNS. `--cacert` verifies the certificate and hostname instead of skipping verification with `-k`.
+
+You can keep this function in the **VM's** `~/.bashrc` and reload it with `source ~/.bashrc`. The absolute certificate path lets it work from any directory.
 
 #### Homepage, HTTP rejection, and WordPress routes
 
@@ -159,11 +161,76 @@ The evaluation sheet also asks for adding a comment, administrator login, and ed
 | curl **28** | Operation timed out; inspect connectivity and service logs. |
 | curl **35** | TLS handshake failed; inspect the alert. Expected for old-version probes only when it demonstrates server rejection. |
 | curl **60** | Certificate verification failed; check hostname, validity, and the trusted certificate file. |
+| curl **77** | curl cannot load the certificate file; check that the absolute `--cacert` path exists and is readable and contains a valid PEM certificate. |
 | `HTTP 000` | No HTTP response was received; use the accompanying curl error to identify why. |
 | HTTP **500** | Application error; inspect WordPress/PHP and database checks/logs. |
 | HTTP **502** / **504** | Upstream failure/timeout; inspect NGINX and PHP-FPM health, logs, and connectivity. |
 
 curl errors are distinct from HTTP statuses. This shortcut does not use `--fail`, so HTTP 403/404 remain visible as normal responses for the deliberate denial/missing-file tests. See [curl exit codes](https://curl.se/docs/manpage.html#EXIT-CODES).
+
+### Create and edit pages with WP-CLI
+
+Run these commands **inside the VM** while the stack is running. Define this shortcut once per terminal session, or keep it in the VM's `~/.bashrc`. Its absolute paths let it work from any directory. The project's `wpctl` wrapper runs WP-CLI as `www-data`; `--user=site_owner` selects the WordPress administrator account.
+
+```sh
+wpvm() {
+    sudo docker compose \
+        --env-file /home/jleal/Inception/srcs/.env \
+        -f /home/jleal/Inception/srcs/docker-compose.yml \
+        exec -T wordpress /usr/local/bin/wpctl \
+        --user=site_owner "$@"
+}
+```
+
+Create a **published** test page and save its numeric ID in the current shell:
+
+```sh
+PAGE_ID=$(wpvm post create \
+    --post_type=page \
+    --post_title='CLI test page' \
+    --post_content='inception-persistence-check' \
+    --post_status=publish \
+    --porcelain)
+
+echo "$PAGE_ID"
+```
+
+Expect a numeric page ID. Each successful `post create` invocation adds another page; use `post update` to change the existing one.
+
+Retrieve the page using the `webcurl` function above:
+
+```sh
+webcurl -L -o /tmp/inception-page.html \
+    "https://jleal.42.fr/?page_id=$PAGE_ID"
+grep -Fo 'inception-persistence-check' /tmp/inception-page.html
+```
+
+Expect **HTTP 200** and the phrase. To replace that page's content:
+
+```sh
+wpvm post update "$PAGE_ID" \
+    --post_content='inception-persistence-check: updated from the VM CLI.'
+```
+
+Expect `Success: Updated post <ID>.` Fetch the page again and check for the new text:
+
+```sh
+webcurl -L -o /tmp/inception-page.html \
+    "https://jleal.42.fr/?page_id=$PAGE_ID"
+grep -Fo 'inception-persistence-check: updated from the VM CLI.' \
+    /tmp/inception-page.html
+```
+
+To find an existing page, or recover its ID after opening a new shell or rebooting:
+
+```sh
+wpvm post list --post_type=page \
+    --fields=ID,post_title,post_status
+```
+
+Use the chosen numeric ID in `wpvm post update`, or set `PAGE_ID` to that number before reusing the curl checks. Shell variables do not survive a reboot; published pages persist in MariaDB. These CLI commands are useful for content and persistence checks; the evaluation sheet's dashboard interaction remains a separate demonstration.
+
+Official references: [create](https://developer.wordpress.org/cli/commands/post/create/), [update](https://developer.wordpress.org/cli/commands/post/update/), [list](https://developer.wordpress.org/cli/commands/post/list/).
 
 ### Inspect the implementation
 
