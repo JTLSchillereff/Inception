@@ -46,7 +46,6 @@ For study and quick lookup during evaluation, use the [evaluation cheat sheet](d
 
 | Path | Purpose |
 | --- | --- |
-| `inception_assets/` | Original reference diagrams. |
 | `USER_DOC.md`, `DEV_DOC.md` | Operator and developer procedures, with validation limits stated explicitly. |
 | `docs/ARCHITECTURE.md` | Service connections and storage layout. |
 | `docs/CHEATSHEET.md` | Compact study and evaluation reference tied to the implementation. |

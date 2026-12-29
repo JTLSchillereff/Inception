@@ -120,7 +120,7 @@ Run from the repository root in a WSL terminal:
 tar --exclude='srcs/.env' --exclude='*.key' --exclude='*.pem' \
   -cf /tmp/inception-source.tar \
   Makefile README.md USER_DOC.md DEV_DOC.md \
-  inception_assets docs srcs .gitignore secrets/README.md
+  docs srcs .gitignore secrets/README.md
 wslpath -w /tmp/inception-source.tar
 ```
 
