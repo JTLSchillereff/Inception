@@ -1,6 +1,6 @@
 # Inception evaluation cheat sheet
 
-[Overview](#1-project-at-a-glance) · [Commands](#2-commands) · [Theory](#3-essential-theory) · [Defense](#4-explain-this-implementation) · [Troubleshooting](#5-troubleshooting)
+[Overview](#1-project-at-a-glance) · [Commands](#2-commands) · [curl checks](#curl-checks-inside-the-vm) · [Theory](#3-essential-theory) · [Defense](#4-explain-this-implementation) · [Troubleshooting](#5-troubleshooting)
 
 Study the short answers, then practice explaining them while pointing at the source. Commands below run **inside the VM**, from `/home/jleal/Inception`. Expected results are a reference, not a new validation record; dated results live in [EVALUATION.md](EVALUATION.md).
 
@@ -43,6 +43,127 @@ All three containers run inside the VM on bridge network `inception`. Only NGINX
 | Check HTTPS | `make https-check` | Certificate/name verification and homepage status 200. |
 | Read logs | `sudo make logs` | Last 60 lines per service. |
 | Audit credentials | `make audit-secrets` | PASS against current local secret-file patterns in reachable committed history. |
+
+### curl checks inside the VM
+
+Run these commands **inside the VM**, from `/home/jleal/Inception`, without sudo. They test the local stack independently of the host's Chrome launcher, DNS, and host-only adapter. Passing them does not establish that the hosting machine can reach the VM.
+
+The [public evaluation-sheet mirror](https://wormav.github.io/42_eval/Cursus/Inception/index.html) checks HTTPS, inaccessible HTTP port 80, TLS support, WordPress interaction, and persistence after reboot. It is a public copy; the assigned Intra sheet and current subject take precedence. The commands below are tailored to this implementation, not commands prescribed verbatim by that sheet. Expected results are references, not newly executed tests.
+
+#### Define a temporary curl shortcut
+
+Enter this function once per terminal session. It preserves the domain for HTTP and TLS while connecting to VM loopback, explicitly trusts the project's public certificate, bypasses proxies, and limits connection/request time. It prints only the HTTP status and errors unless extra output is requested.
+
+```sh
+cd /home/jleal/Inception
+
+webcurl() {
+    curl --silent --show-error --noproxy '*' \
+        --connect-timeout 3 --max-time 10 \
+        --cacert secrets/tls_certificate.crt \
+        --resolve jleal.42.fr:443:127.0.0.1 \
+        --resolve jleal.42.fr:80:127.0.0.1 \
+        --output /dev/null \
+        --write-out 'HTTP %{http_code}\n' \
+        "$@"
+}
+```
+
+`--resolve` supplies an address for this request; it does not change system DNS. `--cacert` verifies the certificate and hostname instead of skipping verification with `-k`.
+
+#### Homepage, HTTP rejection, and WordPress routes
+
+| Check | Command | Expected result |
+| --- | --- | --- |
+| HTTPS homepage | `webcurl https://jleal.42.fr/` | **200** with certificate/name verification. |
+| HTTP port 80 | `webcurl http://jleal.42.fr/` | Connection fails, normally curl error **7** and `HTTP 000`. A redirect means port 80 is accepting connections. |
+| WordPress login | `webcurl https://jleal.42.fr/wp-login.php` | **200**. |
+| Admin without login; show headers | `webcurl -D - https://jleal.42.fr/wp-admin/` | Normally **302**, with `Location:` pointing to `wp-login.php`. |
+| Follow admin login redirect | `webcurl -L https://jleal.42.fr/wp-admin/` | Final **200** for the login page; this does not prove successful authentication. |
+| Static WordPress asset | `webcurl https://jleal.42.fr/wp-includes/css/dashicons.min.css` | **200**. |
+
+Check that the homepage contains the installed website, not the installation wizard:
+
+```sh
+webcurl -o /tmp/inception-home.html https://jleal.42.fr/
+grep -Eo '<title>[^<]+' /tmp/inception-home.html
+```
+
+Expect **200** and the configured website title, normally containing `Inception` with the example settings. Use `less /tmp/inception-home.html` to inspect the full HTML; press `q` to exit. HTTP 200 alone does not establish that the correct page was served.
+
+The existing `make https-check` is the quickest equivalent homepage check and prints `HTTPS homepage status: 200` on success.
+
+#### TLS and certificate checks
+
+Show the certificate-verification and negotiated-protocol details:
+
+```sh
+webcurl -v https://jleal.42.fr/
+```
+
+Look for `SSL connection using TLSv1.2` or `TLSv1.3`, certificate verification success, and **200**. Verbose output includes more than the usual short status.
+
+Test each permitted version exactly:
+
+```sh
+webcurl --tlsv1.2 --tls-max 1.2 https://jleal.42.fr/
+webcurl --tlsv1.3 --tls-max 1.3 https://jleal.42.fr/
+```
+
+Both should return **200** with this NGINX configuration. The maximum is necessary: `--tlsv1.2` alone permits newer versions, too; see the [curl manual](https://curl.se/docs/manpage.html#--tlsv1.2).
+
+Attempt the prohibited older versions:
+
+```sh
+webcurl --tlsv1.0 --tls-max 1.0 \
+    --ciphers 'DEFAULT:@SECLEVEL=0' \
+    https://jleal.42.fr/
+
+webcurl --tlsv1.1 --tls-max 1.1 \
+    --ciphers 'DEFAULT:@SECLEVEL=0' \
+    https://jleal.42.fr/
+```
+
+Expect failure with a server TLS protocol-version alert, usually curl error **35** and `HTTP 000`. The cipher setting lowers only the diagnostic client's OpenSSL security level for these attempts; it does not change NGINX. A client-side unsupported-protocol/cipher error, timeout, or unexpected EOF alone does not prove server rejection. The [OpenSSL probes in EVALUATION.md](EVALUATION.md#reproducible-service-configuration-and-tls-checks--passed-above) provide another way to inspect the handshake.
+
+#### Additional routing and private-file checks
+
+These checks match the project's NGINX template; they are additional implementation checks rather than explicit items in the mirrored evaluation sheet. Response bodies are discarded by `webcurl`.
+
+| Command | Expected result |
+| --- | --- |
+| `webcurl https://jleal.42.fr/wp-config.php` | **403**. |
+| `webcurl https://jleal.42.fr/wp-salts.php` | **403**. |
+| `webcurl https://jleal.42.fr/.inception-files-ready` | **403**. |
+| `webcurl https://jleal.42.fr/wp-content/uploads/inception-check.php` | **403**, even when the file does not exist; no upload is needed. |
+| `webcurl https://jleal.42.fr/inception-missing-check.php` | **404**, provided that file does not exist. |
+
+#### Edited content and persistence
+
+Create or edit a public WordPress page containing the unique text `inception-persistence-check`. Replace the placeholder below with that page's actual public URL; do not reuse historical post IDs from another VM.
+
+```sh
+webcurl -L -o /tmp/inception-page.html 'PASTE_PUBLIC_PAGE_URL_HERE'
+grep -Fo 'inception-persistence-check' /tmp/inception-page.html
+```
+
+Expect **200** and the phrase. Repeat after the planned VM reboot and project startup; the phrase should remain. For an uploaded image, request its actual media URL with `webcurl` and expect **200**; download/compare the file when content integrity must be checked.
+
+The evaluation sheet also asks for adding a comment, administrator login, and editing a page through WordPress. Read-only curl retrieval does not demonstrate those interactions or a working host browser. PHP-FPM and MariaDB are not HTTP services: use `sudo make wp-check`, `sudo make db-check`, and `sudo make wp-users` alongside these requests.
+
+#### Interpret failures
+
+| Result | Meaning / next check |
+| --- | --- |
+| curl **7** | Connection could not be established; check service state and the requested port. Expected for the port-80 test. |
+| curl **28** | Operation timed out; inspect connectivity and service logs. |
+| curl **35** | TLS handshake failed; inspect the alert. Expected for old-version probes only when it demonstrates server rejection. |
+| curl **60** | Certificate verification failed; check hostname, validity, and the trusted certificate file. |
+| `HTTP 000` | No HTTP response was received; use the accompanying curl error to identify why. |
+| HTTP **500** | Application error; inspect WordPress/PHP and database checks/logs. |
+| HTTP **502** / **504** | Upstream failure/timeout; inspect NGINX and PHP-FPM health, logs, and connectivity. |
+
+curl errors are distinct from HTTP statuses. This shortcut does not use `--fail`, so HTTP 403/404 remain visible as normal responses for the deliberate denial/missing-file tests. See [curl exit codes](https://curl.se/docs/manpage.html#EXIT-CODES).
 
 ### Inspect the implementation
 
