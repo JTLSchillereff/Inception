@@ -31,8 +31,9 @@
 .DS_Store
 __pycache__/
 
-# Supplementary Markdown; keep required guides and secret setup instructions.
+# Supplementary Markdown; keep required guides, agent and secret setup instructions.
 *.md
+!/AGENTS.md
 !/README.md
 !/USER_DOC.md
 !/DEV_DOC.md
