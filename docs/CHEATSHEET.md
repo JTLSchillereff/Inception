@@ -317,4 +317,29 @@ For a persistence demonstration, compare an existing post/upload and user roles 
 | Missing post/upload after recreation | Inspect both named-volume names/mountpoints and current database settings; preserve storage while investigating. |
 | Changed source has no effect | Was the image rebuilt and container recreated? Is the file instead preserved in the website volume? |
 
+if the script isn't running on the host machine you can run:
+
+nmcli device status
+
+sudo nmcli device connect enp0s8
+
+when lisiting active docker images we can run:
+sudo docker image ls
+
+To inspect the docker nework
+sudo docker network inspect inception
+
+In order to inspect the shared volumes you can run:
+sudo docker volume inspect inception_wordpress_data inception_mariadb_data
+
+Inspecting the db:
+sudo docker exec -it inception-mariadb-1 mariadb -u root
+
+once in mariadb:
+SHOW TABLES FROM wordpress;
+EXIT;
+
+in order to see if the main process "PID 1" is the same of the respective service for each container, run:
+sudo docker exec inception-[service]-1 cat /proc/1/comm
+
 Before submission: practice explaining the request path and one live change, obtain peer review, verify Ubuntu/42 browser access, and audit the exact submission tree/history. These remain separate from the recorded VM checks. More detail: [USER_DOC.md](../USER_DOC.md), [DEV_DOC.md](../DEV_DOC.md), [requirements](REQUIREMENTS.md), [official references](REFERENCES.md).
