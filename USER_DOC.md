@@ -1,6 +1,6 @@
 # User documentation
 
-**Status:** The mandatory stack has passing learner-provided VM evidence for custom builds, configuration, HTTPS/TLS, browser/admin access, users, named-volume locations, network/process/secret inspection, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. On 2026-11-24, the learner reported that the VM checkout is up to date with the editor version. Fresh VM configuration, health, users, HTTPS, and Windows browser checks passed on 2026-11-24. The VM credential-value scan passed across six reachable commits on 2026-11-24. Remaining preparation: Ubuntu/42 access, peer review and defense rehearsal, and an audit of the separate evaluation repository. See [the plan](docs/PLAN.md#next-session) and [validation evidence](docs/EVALUATION.md).
+**Status:** The mandatory stack has passing learner-provided VM evidence for custom builds, configuration, HTTPS/TLS, browser/admin access, users, named-volume locations, network/process/secret inspection, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. On 2026-11-24, the learner reported that the VM checkout is up to date with the editor version. Fresh VM configuration, health, users, HTTPS, and Windows browser checks passed on 2026-11-24. The VM credential-value scan passed across six reachable commits on 2026-11-24. Remaining preparation: Ubuntu/42 access, peer review and defense rehearsal, and an audit of the separate evaluation repository.
 
 ## Services
 
@@ -79,4 +79,4 @@ For NGINX, run `make https-check` inside the VM and expect `HTTPS homepage statu
 
 The learner confirmed that both the homepage and administrator dashboard loaded in the Windows browser on 2026-11-13. The learner also confirmed post/image access after forced recreation on 2026-11-18, with matching account IDs/roles and salt/upload fingerprints.
 
-If the site is unreachable, check domain resolution and VM networking first, then NGINX, PHP-FPM, and database logs. Do not delete volumes to fix an unexplained startup failure. Record confirmed fixes in [learning notes](docs/NOTES.md).
+If the site is unreachable, check domain resolution and VM networking first, then NGINX, PHP-FPM, and database logs. Do not delete volumes to fix an unexplained startup failure.

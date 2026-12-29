@@ -1,23 +1,23 @@
 # Developer documentation
 
-**Status:** The mandatory stack has passing learner-provided VM evidence for custom builds, configuration, HTTPS/TLS, browser/admin access, users, named-volume locations, network/process/secret inspection, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. On 2026-11-24, the learner reported that the VM checkout is up to date with the editor version. Fresh VM configuration, health, users, HTTPS, and Windows browser checks passed on 2026-11-24. The VM credential-value scan passed across six reachable commits on 2026-11-24. Remaining preparation: Ubuntu/42 access, peer review and defense rehearsal, and an audit of the separate evaluation repository. See [the plan](docs/PLAN.md#next-session) and [validation evidence](docs/EVALUATION.md).
+**Status:** The mandatory stack has passing learner-provided VM evidence for custom builds, configuration, HTTPS/TLS, browser/admin access, users, named-volume locations, network/process/secret inspection, persistence through recreation, automatic crash recovery, and tested routing/private-file protection. On 2026-11-24, the learner reported that the VM checkout is up to date with the editor version. Fresh VM configuration, health, users, HTTPS, and Windows browser checks passed on 2026-11-24. The VM credential-value scan passed across six reachable commits on 2026-11-24. Remaining preparation: Ubuntu/42 access, peer review and defense rehearsal, and an audit of the separate evaluation repository.
 
 ## Environment from scratch
 
-1. Provision a Linux VM and record its distribution, networking mode, reachable IP, and Docker/Compose versions in [decisions](docs/DECISIONS.md). Install Docker Engine, the Compose plugin, Make, and the tools needed for TLS checks using documentation for that VM distribution.
-2. Use the confirmed 42 login `jleal` (confirmed explicitly by the learner on 2026-11-10). The target VM reports Debian 12 Bookworm, user `jleal`, and active SSH and Docker services. The learner supplied Docker Engine 29.9.3 and Compose v5.7.0 output; see [evaluation evidence](docs/EVALUATION.md).
-3. Use the selected `debian:12-slim` base. Official release/tag information and the learner's successful VM pull digest are recorded in [decisions](docs/DECISIONS.md). All three custom image builds completed in supplied VM output; recheck the release requirement if implementation crosses a new stable Debian release.
+1. Provision a Linux VM. Install Docker Engine, the Compose plugin, Make, and the tools needed for TLS checks using documentation for that VM distribution.
+2. Use the confirmed 42 login `jleal` (confirmed explicitly by the learner on 2026-11-10). The target VM reports Debian 12 Bookworm, user `jleal`, and active SSH and Docker services. The learner supplied Docker Engine 29.9.3 and Compose v5.7.0 output.
+3. Use the selected `debian:12-slim` base. All three custom image builds completed in supplied VM output; recheck the release requirement if implementation crosses a new stable Debian release.
 4. Copy the sanitized example locally if absent: `cp -n srcs/.env.example srcs/.env`. Existing VM settings already include the new service's required public variables; no replacement of `.env` is needed. Compose passes database settings to MariaDB and database/domain/website-user settings to WordPress. `DATA_PATH` documents the VM layout; the daemon configuration determines actual volume backing.
 5. Run `make secrets` as `jleal`, as described in [secrets/README.md](secrets/README.md). The generator creates four files and preserves existing values. On the current VM it adds website passwords while retaining database credentials. Keep real files out of Git and build contexts.
    Run `make tls` as `jleal` to generate the ignored TLS pair before NGINX startup. Use a literal hostname for `DOMAIN_NAME` (optional quotes/comments are accepted); the TLS helper does not execute dotenv content or expand shell expressions.
-6. Reproduce the Docker `data-root` configuration beneath `/home/jleal/data` on the VM using the storage setup below. The learner has confirmed the active root as `/home/jleal/data/docker`; see the [storage decision](docs/DECISIONS.md). Both named-volume paths and their retention through recreation have supplied passing runtime evidence; see [evaluation evidence](docs/EVALUATION.md).
+6. Reproduce the Docker `data-root` configuration beneath `/home/jleal/data` on the VM using the storage setup below. The learner has confirmed the active root as `/home/jleal/data/docker`. Both named-volume paths and their retention through recreation have supplied passing runtime evidence.
 7. Configure `jleal.42.fr` to resolve to the VM from the browser machine. Document the chosen TLS certificate procedure.
 
 Do not provision host directories, modify host resolution, or install system packages by running this document as a script. These steps depend on the target VM.
 
 ## Docker installation on the fresh Debian 12 VM
 
-**Status: installed and checked by the learner on 2026-11-10.** Supplied output shows Docker Engine 29.9.3, Compose v5.7.0, and Docker state `active`; see [evaluation evidence](docs/EVALUATION.md). The following procedure is retained for reproducing the setup. Run these commands interactively inside the Debian VM through SSH. This follows the [official Docker Debian installation procedure](https://docs.docker.com/engine/install/debian/), checked on 2026-11-10. It assumes the fresh VM described above, with no conflicting Docker/containerd packages installed. Stop and inspect any error before proceeding.
+**Status: installed and checked by the learner on 2026-11-10.** Supplied output shows Docker Engine 29.9.3, Compose v5.7.0, and Docker state `active`. The following procedure is retained for reproducing the setup. Run these commands interactively inside the Debian VM through SSH. This follows the [official Docker Debian installation procedure](https://docs.docker.com/engine/install/debian/), checked on 2026-11-10. It assumes the fresh VM described above, with no conflicting Docker/containerd packages installed. Stop and inspect any error before proceeding.
 
 Install the package-signing key:
 
@@ -108,18 +108,18 @@ git status --short --branch
 git pull --ff-only
 ```
 
-Review and resolve any local VM changes before pulling; do not discard them to force synchronization. A failed fast-forward requires inspecting the branch difference. Documentation-only pulls need no service rebuild. For implementation updates, run the relevant build/configuration/runtime checks inside the VM and record their results in `docs/EVALUATION.md`. Pulling source does not itself rebuild or restart the stack.
+Review and resolve any local VM changes before pulling; do not discard them to force synchronization. A failed fast-forward requires inspecting the branch difference. Documentation-only pulls need no service rebuild. For implementation updates, run the relevant build/configuration/runtime checks inside the VM. Pulling source does not itself rebuild or restart the stack.
 
 ## Initial source transfer from WSL to the VM (historical)
 
-**Historical procedure:** this archive bootstrapped the VM before Git was configured. Both environments now have usable checkouts; use the Git workflow above for subsequent updates. The VM working directory is `/home/jleal/Inception`; see [evaluation evidence](docs/EVALUATION.md). The command below selects known source/reference paths and omits real environment configuration, key files, and the rest of `secrets/`. Use an archive and a separate PowerShell file transfer so SSH authentication has an interactive terminal. Extracting source updates preserves excluded local configuration and credentials.
+**Historical procedure:** this archive bootstrapped the VM before Git was configured. Both environments now have usable checkouts; use the Git workflow above for subsequent updates. The VM working directory is `/home/jleal/Inception`. The command below selects known source/reference paths and omits real environment configuration, key files, and the rest of `secrets/`. Use an archive and a separate PowerShell file transfer so SSH authentication has an interactive terminal. Extracting source updates preserves excluded local configuration and credentials.
 
 Run from the repository root in a WSL terminal:
 
 ```sh
 tar --exclude='srcs/.env' --exclude='*.key' --exclude='*.pem' \
   -cf /tmp/inception-source.tar \
-  Makefile README.md USER_DOC.md DEV_DOC.md AGENTS.md inception.md \
+  Makefile README.md USER_DOC.md DEV_DOC.md \
   inception_assets docs srcs .gitignore secrets/README.md
 wslpath -w /tmp/inception-source.tar
 ```
@@ -143,7 +143,7 @@ Windows can access WSL files using their Windows network paths; see [Microsoft's
 
 ## Initial environment and base pull inside the VM
 
-**Status: learner reported both commands returning successfully on 2026-11-10.** The base pull digest is recorded in [evaluation evidence](docs/EVALUATION.md). Reproduction commands from `/home/jleal/Inception` in the Debian SSH session:
+**Status: learner reported both commands returning successfully on 2026-11-10.** Reproduction commands from `/home/jleal/Inception` in the Debian SSH session:
 
 ```sh
 cp -n srcs/.env.example srcs/.env
@@ -210,7 +210,7 @@ The Makefile passes `--env-file srcs/.env` to Compose. Compose substitutes the p
 
 The database volume mounts at `/var/lib/mysql`; the new website volume mounts at `/var/www/html`. NGINX shares website storage read-only. Database initialization writes `.inception-initialized` only after creating accounts and stopping the temporary server cleanly. WordPress uses `.inception-files-ready` after seeding code/configuration/salts and `.inception-install-complete` after initial site/user setup. Later starts retain existing data and accounts. Incomplete/unrecognized state fails for investigation rather than resetting files. Do not add markers manually or delete persisted data as a routine fix. A new WordPress image does not overwrite the existing site's files; explicit core updates are a separate maintenance operation.
 
-The learner confirmed `inception_wordpress_data` at `/home/jleal/data/docker/volumes/inception_wordpress_data/_data`, with driver `local` and options `null`. On 2026-11-18, stop/start and forced recreation recovered health and retained account IDs/roles and salt/upload fingerprints. The learner confirmed post/image access afterward. See [the supplied evidence and reproduction commands](docs/EVALUATION.md). NGINX mounts the same website volume read-only; neither its image nor the startup script writes into that volume.
+The learner confirmed `inception_wordpress_data` at `/home/jleal/data/docker/volumes/inception_wordpress_data/_data`, with driver `local` and options `null`. On 2026-11-18, stop/start and forced recreation recovered health and retained account IDs/roles and salt/upload fingerprints. The learner confirmed post/image access afterward. NGINX mounts the same website volume read-only; neither its image nor the startup script writes into that volume.
 
 ## NGINX and HTTPS setup
 
@@ -226,6 +226,6 @@ Both stores must be Docker named volumes with data under `/home/jleal/data` on t
 
 ## Validation
 
-Follow [the evaluation checklist](docs/EVALUATION.md). Record commands, environment versions, expected results, and actual outcomes without secret values. No runtime checks have run in the initial editor environment because Docker is unavailable on PATH. The editor Git limitation was resolved on 2026-11-24; status, history, and diffs can now be inspected here. VM pulls and runtime validation remain separate checks.
+Run the Compose configuration, service health, account, and HTTPS checks described above inside the VM. Record commands, environment versions, expected results, and actual outcomes without secret values. No runtime checks have run in the initial editor environment because Docker is unavailable on PATH. The editor Git limitation was resolved on 2026-11-24; status, history, and diffs can now be inspected here. VM pulls and runtime validation remain separate checks.
 
 For the current-credential history check, run `make audit-secrets` inside the VM. It scans all commits reachable through local refs using secret-file patterns and displays matching filenames only. See [secret audit scope and exit codes](secrets/README.md). When checking a separate submission checkout, its copy of the helper can read the existing VM secret directory as an optional argument; do not copy credentials into submission source.

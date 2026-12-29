@@ -1,6 +1,6 @@
 # Proposed architecture
 
-All three service sources and Compose orchestration now exist. Supplied VM output confirms MariaDB and WordPress health, SQL/FastCGI, website users, both volume paths, and database crash recovery. NGINX/HTTPS and complete-stack validation remain pending. See the [original diagram](../inception_assets/infrastructure.png) and [subject](../inception.md).
+All three service sources and Compose orchestration now exist. Supplied VM output confirms MariaDB and WordPress health, SQL/FastCGI, website users, both volume paths, and database crash recovery. NGINX/HTTPS and complete-stack validation remain pending. See the [original diagram](../inception_assets/infrastructure.png).
 
 ```mermaid
 flowchart LR

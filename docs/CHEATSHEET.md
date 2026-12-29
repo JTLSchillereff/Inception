@@ -2,7 +2,7 @@
 
 [Overview](#1-project-at-a-glance) · [Commands](#2-commands) · [curl checks](#curl-checks-inside-the-vm) · [WP-CLI pages](#create-and-edit-pages-with-wp-cli) · [Theory](#3-essential-theory) · [Defense](#4-explain-this-implementation) · [Troubleshooting](#5-troubleshooting)
 
-Study the short answers, then practice explaining them while pointing at the source. Commands below run **inside the VM**, from `/home/jleal/Inception`. Expected results are a reference, not a new validation record; dated results live in [EVALUATION.md](EVALUATION.md).
+Study the short answers, then practice explaining them while pointing at the source. Commands below run **inside the VM**, from `/home/jleal/Inception`. Expected results are a reference, not a new validation record.
 
 ## 1. Project at a glance
 
@@ -126,7 +126,7 @@ webcurl --tlsv1.1 --tls-max 1.1 \
     https://jleal.42.fr/
 ```
 
-Expect failure with a server TLS protocol-version alert, usually curl error **35** and `HTTP 000`. The cipher setting lowers only the diagnostic client's OpenSSL security level for these attempts; it does not change NGINX. A client-side unsupported-protocol/cipher error, timeout, or unexpected EOF alone does not prove server rejection. The [OpenSSL probes in EVALUATION.md](EVALUATION.md#reproducible-service-configuration-and-tls-checks--passed-above) provide another way to inspect the handshake.
+Expect failure with a server TLS protocol-version alert, usually curl error **35** and `HTTP 000`. The cipher setting lowers only the diagnostic client's OpenSSL security level for these attempts; it does not change NGINX. A client-side unsupported-protocol/cipher error, timeout, or unexpected EOF alone does not prove server rejection.
 
 #### Additional routing and private-file checks
 
@@ -264,7 +264,7 @@ Expect configuration checks to succeed; PID 1 names `nginx`, `php-fpm8.2`, `mari
 | `sudo make down` | Remove project containers/network; retain the named volumes. |
 | `dc up --no-build --pull never --force-recreate --wait --wait-timeout 120` | Recreate containers from existing images, keeping volumes. |
 
-For a persistence demonstration, compare an existing post/upload and user roles before/after recreation. Use the full [validation procedure](EVALUATION.md) for controlled crash tests and TLS protocol probes. Do not remove volumes or use broad Docker cleanup as a reset.
+For a persistence demonstration, compare an existing post/upload and user roles before/after recreation. Do not remove volumes or use broad Docker cleanup as a reset.
 
 `make secrets` and `make tls` create missing local inputs or validate existing ones; they preserve valid existing files. Setup details: [DEV_DOC.md](../DEV_DOC.md). Standalone Make `start`, `restart`, `down`, and `logs` have source/dry-run review, but no separate supplied VM execution record.
 
@@ -288,7 +288,7 @@ For a persistence demonstration, compare an existing post/upload and user roles 
 
 ## 4. Explain this implementation
 
-- **Why these images?** Each service has a custom Dockerfile using `debian:12-slim`, the recorded penultimate-stable choice checked on 2026-11-10. No prebuilt application images or `latest`. Recheck the release requirement before submission if Debian stable changes; see [DECISIONS.md](DECISIONS.md).
+- **Why these images?** Each service has a custom Dockerfile using `debian:12-slim`, the recorded penultimate-stable choice checked on 2026-11-10. No prebuilt application images or `latest`. Recheck the release requirement before submission if Debian stable changes.
 - **First startup?** MariaDB initializes empty storage, creates the database/SQL accounts, then records completion. WordPress seeds empty website storage, creates persistent salts, waits for SQL, installs the site and two users. NGINX renders its domain template, validates configuration, and starts. All entrypoints finish with `exec`.
 - **Later startup?** Initialization markers preserve existing data, salts and accounts. Unexpected nonempty storage without the relevant marker fails for investigation. Changing bootstrap password files does not rotate existing accounts.
 - **Why share website storage?** NGINX needs static files and PHP paths matching PHP-FPM. Its mount is read-only because it only serves them; WordPress needs write access for uploads.
@@ -317,4 +317,4 @@ For a persistence demonstration, compare an existing post/upload and user roles 
 | Missing post/upload after recreation | Inspect both named-volume names/mountpoints and current database settings; preserve storage while investigating. |
 | Changed source has no effect | Was the image rebuilt and container recreated? Is the file instead preserved in the website volume? |
 
-Before submission: practice explaining the request path and one live change, obtain peer review, verify Ubuntu/42 browser access, and audit the exact submission tree/history. These remain separate from the recorded VM checks. More detail: [USER_DOC.md](../USER_DOC.md), [DEV_DOC.md](../DEV_DOC.md), [requirements](REQUIREMENTS.md), [official references](REFERENCES.md).
+Before submission: practice explaining the request path and one live change, obtain peer review, verify Ubuntu/42 browser access, and audit the exact submission tree/history. These remain separate from the recorded VM checks. More detail: [USER_DOC.md](../USER_DOC.md), [DEV_DOC.md](../DEV_DOC.md).
