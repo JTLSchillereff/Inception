@@ -40,3 +40,7 @@ __pycache__/
 !/USER_DOC.md
 !/DEV_DOC.md
 !/secrets/README.md
+
+# Local subject references; keep both files out of the submission repository.
+/docs/en.subject.pdf
+/docs/en.subject.md
