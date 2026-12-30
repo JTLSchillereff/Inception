@@ -61,7 +61,7 @@ At 42 on Ubuntu, map the domain to a directly reachable guest address, for examp
 
 ## Credentials
 
-Nonconfidential configuration lives in ignored `srcs/.env`. `make secrets` generates database password files and `secrets/wp_admin_password.txt` plus `secrets/wp_user_password.txt`, each containing 64 random hexadecimal characters with mode 0600. Existing files are preserved. Compose grants each service its required files; see [secret setup](secrets/README.md). Never put their contents in this guide, screenshots, or issue reports.
+Nonconfidential configuration lives in ignored `srcs/.env`. For a fresh checkout, create it from the tracked [environment example](srcs/.env.example) with `cp -n srcs/.env.example srcs/.env` from the repository root inside the VM, then review its values before startup. Existing local settings are preserved. `make secrets` generates database password files and `secrets/wp_admin_password.txt` plus `secrets/wp_user_password.txt`, each containing 64 random hexadecimal characters with mode 0600. Existing files are preserved. Compose grants each service its required files; see [secret setup](secrets/README.md). Never put their contents in this guide, screenshots, or issue reports.
 
 WordPress first-start setup creates an administrator and another user. The example settings select `site_owner` as administrator and `site_reader` as subscriber. Administrator names containing `admin` in any case are rejected. Database accounts are separate from these website accounts. Initial emails are local example values; outgoing email is not configured. Existing website accounts, password changes, content, and authentication salts are preserved on later starts.
 

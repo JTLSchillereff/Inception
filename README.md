@@ -12,7 +12,7 @@ Inception is a system administration project that runs a WordPress website using
 
 Docker Engine, Compose, the Docker data root, and source transfer to `/home/jleal/Inception` are confirmed by learner-provided checks. The selected container base is `debian:12-slim`, with official release evidence checked on 2026-11-10. All three custom image builds and both named-volume locations have supplied VM evidence. The required website domain is `jleal.42.fr` and the VM data path is `/home/jleal/data`.
 
-Use the [Git synchronization workflow](DEV_DOC.md#synchronizing-the-editor-checkout-and-vm) to commit/push reviewed editor changes and pull them into the existing VM checkout. Prepare local configuration as described in [DEV_DOC.md](DEV_DOC.md), then run from `/home/jleal/Inception`:
+Use the [Git synchronization workflow](DEV_DOC.md#synchronizing-the-editor-checkout-and-vm) to commit/push reviewed editor changes and pull them into the existing VM checkout. The tracked [environment example](srcs/.env.example) contains public settings only. Inside the VM, copy it with `cp -n srcs/.env.example srcs/.env` and review the local values as described in [DEV_DOC.md](DEV_DOC.md). Keep passwords and private keys in ignored `secrets/` files. Then run from `/home/jleal/Inception`:
 
 ```sh
 make secrets
@@ -57,6 +57,8 @@ For study and quick lookup during evaluation, use the [evaluation cheat sheet](d
 Start with the official [Docker Compose documentation](https://docs.docker.com/compose/), [Docker build practices](https://docs.docker.com/build/building/best-practices/), [NGINX TLS module](https://nginx.org/en/docs/http/ngx_http_ssl_module.html), and [PHP-FPM manual](https://www.php.net/manual/en/install.fpm.php).
 
 ### AI use
+
+AI reviewed the environment example against the local subject reference and Compose configuration, clarified setup comments, and checked variable coverage and Git exclusions. These source checks do not establish new VM runtime results.
 
 AI drafted the evaluation cheat sheet from the project source and recorded evidence; its command examples are references, not new VM validation.
 
