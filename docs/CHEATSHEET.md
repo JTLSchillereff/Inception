@@ -339,7 +339,11 @@ once in mariadb:
 SHOW TABLES FROM wordpress;
 EXIT;
 
+command to clean everything up before eval:
+docker stop $(docker ps -qa); docker rm $(docker ps -qa); docker rmi -f $(docker images -qa); docker volume rm $(docker volume ls -q); docker network rm $(docker network ls -q) 2>/dev/null
+
 in order to see if the main process "PID 1" is the same of the respective service for each container, run:
 sudo docker exec inception-[service]-1 cat /proc/1/comm
 
 Before submission: practice explaining the request path and one live change, obtain peer review, verify Ubuntu/42 browser access, and audit the exact submission tree/history. These remain separate from the recorded VM checks. More detail: [USER_DOC.md](../USER_DOC.md), [DEV_DOC.md](../DEV_DOC.md), [requirements](REQUIREMENTS.md), [official references](REFERENCES.md).
+
