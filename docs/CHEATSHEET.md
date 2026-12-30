@@ -339,6 +339,9 @@ once in mariadb:
 SHOW TABLES FROM wordpress;
 EXIT;
 
+command to clean everything up before eval:
+docker stop $(docker ps -qa); docker rm $(docker ps -qa); docker rmi -f $(docker images -qa); docker volume rm $(docker volume ls -q); docker network rm $(docker network ls -q) 2>/dev/null
+
 in order to see if the main process "PID 1" is the same of the respective service for each container, run:
 sudo docker exec inception-[service]-1 cat /proc/1/comm
 
