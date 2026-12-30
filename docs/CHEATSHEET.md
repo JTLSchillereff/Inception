@@ -345,4 +345,16 @@ docker stop $(docker ps -qa); docker rm $(docker ps -qa); docker rmi -f $(docker
 in order to see if the main process "PID 1" is the same of the respective service for each container, run:
 sudo docker exec inception-[service]-1 cat /proc/1/comm
 
-Before submission: practice explaining the request path and one live change, obtain peer review, verify Ubuntu/42 browser access, and audit the exact submission tree/history. These remain separate from the recorded VM checks. More detail: [USER_DOC.md](../USER_DOC.md), [DEV_DOC.md](../DEV_DOC.md).
+Commadn to run on school PC to allow chrome to access the wp website and bypass the self signed lisence issue:
+
+chrome-allow(){
+set -eu
+
+	VM_IP="${1:-192.168.56.101}"
+
+	exec google-chrome \
+    	--user-data-dir=/tmp/inception-chrome-jleal \
+    	--host-resolver-rules="MAP jleal.42.fr ${VM_IP}" \
+    	https://jleal.42.fr/
+}
+
