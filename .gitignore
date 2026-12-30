@@ -30,9 +30,4 @@
 __pycache__/
 
 # Supplementary Markdown; keep required guides, agent and secret setup instructions.
-*.md
 !/AGENTS.md
-!/README.md
-!/USER_DOC.md
-!/DEV_DOC.md
-!/secrets/README.md
